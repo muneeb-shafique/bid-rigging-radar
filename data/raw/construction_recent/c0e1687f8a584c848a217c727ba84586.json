@@ -1,0 +1,217 @@
+{
+  "description": "",
+  "date": "2026-12-22T17:05:31.918442+02:00",
+  "dateModified": "2026-12-22T17:05:31.918442+02:00",
+  "dateCreated": "2026-12-22T16:57:13.179989+02:00",
+  "tenderID": "UA-2026-12-22-022221-a",
+  "status": "complete",
+  "owner": "e-lot.com.ua",
+  "title": "Поточний ремонт мереж електропостачання в будівлі комунального закладу \"Комплексна дитячо-юнацька спортивна школа №9 Харківської міської ради\" за адресою: м. Харків, вулиця Чугуївська, 35 (додаткові кошти)",
+  "mainProcurementCategory": "services",
+  "procurementMethod": "limited",
+  "plans": [
+    {
+      "id": "e0f0f296764240ae8c8547860e67c714"
+    }
+  ],
+  "contractChangeRationaleTypes": {
+    "durationExtension": {
+      "description_en": "Extension of the period of the procurement contract duration and the term of obligations fulfilment regarding the transfer of goods, implementation of works and provision of services in case of documented objective circumstances that led to such extension, including circumstances of force majeure, delays in funding of procuring entitys expenditures, provided that such changes will not increase the sum of money specified in the procurement contract",
+      "title_en": "Clause 4, Part 5, Article 41",
+      "description_uk": "Продовження строку дії договору про закупівлю та строку виконання зобов’язань щодо передачі товару, виконання робіт, надання послуг у разі виникнення документально підтверджених об’єктивних обставин, що спричинили таке продовження, у тому числі обставин непереборної сили, затримки фінансування витрат замовника, за умови що такі зміни не призведуть до збільшення суми, визначеної в договорі про закупівлю",
+      "title_uk": "Пункт 4 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "fiscalYearExtension": {
+      "description_en": "Еffect of the procurement contract may be extended for a period sufficient for conduction of the procurement procedure/simplified procurement at the beginning of the next year in volume that does not exceed 20% of the sum specified in the initial procurement contract concluded in the previous year, if expenditures for achieving this goal are approved in the prescribed manner",
+      "title_en": "Part 6 of Article 41",
+      "description_uk": "Дія договору про закупівлю може бути продовжена на строк, достатній для проведення процедури закупівлі/спрощеної закупівлі на початку наступного року в обсязі, що не перевищує 20 відсотків суми, визначеної в початковому договорі про закупівлю, укладеному в попередньому році, якщо видатки на досягнення цієї цілі затверджено в установленому порядку",
+      "title_uk": "Частина 6 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "priceClarification": {
+      "description_en": "Drawing up a contract price, specified in accordance with the approved project documentation for the purchase contract, specified in paragraph three of part one of this article",
+      "title_en": "Clause 2, Part 7, Article 41",
+      "description_uk": "Складання договірної ціни, уточненої відповідно до затвердженої проектної документації до договору про закупівлю, зазначеного в абзаці третьому частини першої цієї статті",
+      "title_uk": "Пункт 2 частини 7 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "itemPriceVariation": {
+      "description_en": "An increase in the price per unit of goods by up to 10 percent in proportion to the increase in the market price of such goods in the event of fluctuations in the market price of such goods, provided that such a change does not lead to an increase in the amount specified in the procurement contract; - no more than once every 90 days from the date of signing the procurement contract/making changes to such a contract regarding an increase in the price per unit of goods. The restriction on the timing of changes in the price per unit of goods does not apply in cases of changes in the terms of the contract for the procurement of gasoline and diesel fuel, natural gas, and electricity",
+      "title_en": "Clause 2, Part 5, Article 41",
+      "description_uk": "Збільшення ціни за одиницю товару до 10 відсотків пропорційно збільшенню ціни такого товару на ринку у разі коливання ціни такого товару на ринку за умови, що така зміна не призведе до збільшення суми, визначеної в договорі про закупівлю, - не частіше ніж один раз на 90 днів з моменту підписання договору про закупівлю/внесення змін до такого договору щодо збільшення ціни за одиницю товару. Обмеження щодо строків зміни ціни за одиницю товару не застосовується у випадках зміни умов договору про закупівлю бензину та дизельного пального, природного газу та електричної енергії",
+      "title_uk": "Пункт 2 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "priceReduction": {
+      "description_en": "Аpproval of price changes in the procurement contract in the direction of reduction (without changing the quantity (volume) and quality of goods, works and services), including in case of fluctuations in the price of goods on the market",
+      "title_en": "Clause 5, Part 5, Article 41",
+      "description_uk": "Погодження зміни ціни в договорі про закупівлю в бік зменшення (без зміни кількості (обсягу) та якості товарів, робіт і послуг), у тому числі у разі коливання ціни товару на ринку",
+      "title_uk": "Пункт 5 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "qualityImprovement": {
+      "description_en": "Іmprovement of the item's quality, provided that such improvement will not increase the sum of money specified in the procurement contract",
+      "title_en": "Clause 3, Part 5, Article 41",
+      "description_uk": "Покращення якості предмета закупівлі, за умови що таке покращення не призведе до збільшення суми, визначеної в договорі про закупівлю",
+      "title_uk": "Пункт 3 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "taxRate": {
+      "description_en": "Changes in the price in the purchase contract due to changes in tax and duty rates and/or changes in the conditions for granting tax benefits - in proportion to the change in such rates and/or tax benefits",
+      "title_en": "Clause 6, Part 5, Article 41",
+      "description_uk": "Зміни ціни в договорі про закупівлю у зв’язку зі зміною ставок податків і зборів та/або зміною умов щодо надання пільг з оподаткування - пропорційно до зміни таких ставок та/або пільг з оподаткування",
+      "title_uk": "Пункт 6 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "thirdParty": {
+      "description_en": "Changes in the consumer price index established in accordance with the legislation by state statistics bodies, changes in foreign currency exchange rates, changes in stock market quotes or Platts, ARGUS indicators of regulated prices (tariffs) and standards applied in the procurement contract, if the procurement contract establishes the procedure for changing the price",
+      "title_en": "Clause 7, Part 5, Article 41",
+      "description_uk": "Зміни встановленого згідно із законодавством органами державної статистики індексу споживчих цін, зміни курсу іноземної валюти, зміни біржових котирувань або показників Platts, ARGUS регульованих цін (тарифів) і нормативів, що застосовуються в договорі про закупівлю, у разі встановлення в договорі про закупівлю порядку зміни ціни",
+      "title_uk": "Пункт 7 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "volumeCuts": {
+      "description_en": "Reduction of the procurement's volume, particularly taking into account the actual expenditures of the procuring entity",
+      "title_en": "Clause 1, Part 5, Article 41",
+      "description_uk": "Зменшення обсягів закупівлі, зокрема з урахуванням фактичного обсягу видатків замовника",
+      "title_uk": "Пункт 1 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    }
+  },
+  "items": [
+    {
+      "id": "b483fa5e6cf2d6ceada9021edcdae5b5",
+      "description": "Поточний ремонт мереж електропостачання в будівлі комунального закладу \"Комплексна дитячо-юнацька спортивна школа №9 Харківської міської ради\" за адресою: м. Харків, вулиця Чугуївська, 35 (додаткові кошти)",
+      "unit": {
+        "name": "послуга",
+        "code": "E48"
+      },
+      "quantity": 1.0,
+      "classification": {
+        "description": "Електромонтажні роботи",
+        "scheme": "ДК021",
+        "id": "45310000-3"
+      },
+      "deliveryDate": {
+        "endDate": "2026-12-25T23:59:59+02:00"
+      },
+      "deliveryAddress": {
+        "streetAddress": "вул. Чугуївська, 35",
+        "locality": "Харків",
+        "region": "Харківська область",
+        "postalCode": "",
+        "countryName": "Україна"
+      }
+    }
+  ],
+  "procurementMethodType": "reporting",
+  "procuringEntity": {
+    "name": "Управління освіти адміністрації Основ'янського району Харківської міської ради",
+    "name_en": "Management of  Education of the Administration of the Osnovianskyi District of the Kharkiv City Council",
+    "identifier": {
+      "scheme": "UA-EDR",
+      "id": "02146280",
+      "legalName": "Управління освіти адміністрації Основ'янського району Харківської міської ради",
+      "legalName_en": "Management of  Education of the Administration of the Osnovianskyi District of the Kharkiv City Council"
+    },
+    "address": {
+      "streetAddress": "проспект Героїв Харкова, буд. 38",
+      "locality": "Харків",
+      "region": "Харківська область",
+      "postalCode": "61001",
+      "countryName": "Україна"
+    },
+    "contactPoint": {
+      "name": "Єсіна Ольга Юріївна",
+      "name_en": "Esina Olga",
+      "email": "o.esina@ukr.net",
+      "telephone": "380577252791"
+    },
+    "kind": "authority"
+  },
+  "value": {
+    "amount": 20740.7,
+    "currency": "UAH",
+    "valueAddedTaxIncluded": false
+  },
+  "awards": [
+    {
+      "id": "1730b374fcee457b8f9771bfa20573cd",
+      "status": "active",
+      "date": "2026-12-22T16:57:15.564403+02:00",
+      "subcontractingDetails": "",
+      "qualified": true,
+      "suppliers": [
+        {
+          "name": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"АТОМЕНЕРГОКОМ\"",
+          "identifier": {
+            "scheme": "UA-EDR",
+            "id": "44730330",
+            "legalName": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"АТОМЕНЕРГОКОМ\""
+          },
+          "address": {
+            "streetAddress": "Украіна Харків пров.Лосівський б.4-в кв.80",
+            "locality": "Харків",
+            "region": "Харківська область",
+            "postalCode": "61011",
+            "countryName": "Україна"
+          },
+          "scale": "mid",
+          "contactPoint": {
+            "name": "Бурда Олександр Вікторович",
+            "email": "atomenergocom@ukr.net",
+            "telephone": "380676134442"
+          }
+        }
+      ],
+      "value": {
+        "amount": 20740.7,
+        "currency": "UAH",
+        "valueAddedTaxIncluded": false
+      }
+    }
+  ],
+  "contracts": [
+    {
+      "id": "c3da1c9f0486456ea9ed31bfe548413a",
+      "status": "active",
+      "awardID": "1730b374fcee457b8f9771bfa20573cd",
+      "date": "2026-12-22T17:05:31.918442+02:00",
+      "contractID": "UA-2026-12-22-022221-a-a1",
+      "title": "Поточний ремонт мереж електропостачання в будівлі комунального закладу \"Комплексна дитячо-юнацька спортивна школа №9 Харківської міської ради\" за адресою: м. Харків, вулиця Чугуївська, 35 (додаткові кошти)",
+      "description": "",
+      "value": {
+        "amount": 20740.7,
+        "currency": "UAH",
+        "valueAddedTaxIncluded": true,
+        "amountNet": 17283.92
+      }
+    }
+  ],
+  "documents": [
+    {
+      "confidentiality": "public",
+      "hash": "md5:9926b64b2d5f6aeb5c2a394096a8d042",
+      "title": "sign.p7s",
+      "format": "application/pkcs7-signature",
+      "url": "https://public-docs.prozorro.gov.ua/get/b0b34d4c115d4b41b659e9790730e04f?Signature=jl63FkexZLwLJHmLM7Bsz4tLT1fO5dCwJSQcdQ9C62TFtipAVBdgYQwhDJcecu1L%2FfLy%2FABXtb7qdl4MGCcWDQ%3D%3D&KeyID=52462340",
+      "documentOf": "tender",
+      "language": "uk",
+      "id": "1f92aca5c6ce4eb69a839a61236af1b4",
+      "datePublished": "2026-12-22T17:05:19.346702+02:00",
+      "dateModified": "2026-12-22T17:05:19.346702+02:00",
+      "author": "tender_owner"
+    }
+  ],
+  "id": "c0e1687f8a584c848a217c727ba84586"
+}

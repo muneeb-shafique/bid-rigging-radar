@@ -1,0 +1,8 @@
+[
+  {"tender_id": "T001", "bidder_ids": ["company-a", "company-b", "company-c"]},
+  {"tender_id": "T002", "bidder_ids": ["company-a", "company-b"]},
+  {"tender_id": "T003", "bidder_ids": ["company-a", "company-b", "company-d"]},
+  {"tender_id": "T004", "bidder_ids": ["company-a", "company-c"]},
+  {"tender_id": "T005", "bidder_ids": ["company-b", "company-d"]},
+  {"tender_id": "T006", "bidder_ids": ["company-c", "company-d"]}
+]

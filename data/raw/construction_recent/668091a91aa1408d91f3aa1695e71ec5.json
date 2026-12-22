@@ -1,0 +1,231 @@
+{
+  "description": "",
+  "date": "2026-12-22T17:12:11.826865+02:00",
+  "dateModified": "2026-12-22T17:12:11.826865+02:00",
+  "dateCreated": "2026-12-22T17:11:02.442898+02:00",
+  "tenderID": "UA-2026-12-22-022654-a",
+  "documents": [
+    {
+      "confidentiality": "public",
+      "description": "SHA1:9e6f178ba4f005bba45c997a7a159fbba36030ae;SHA2-384:fe4b46ff08d72058eab023eb1901b53f1c7230acee167cd8d826747a9ad0da74eaa59f7c90a8688bc2f429a8f92bf284;Antivirus: ESET Antivirus",
+      "relatedItem": "668091a91aa1408d91f3aa1695e71ec5",
+      "id": "0309a3140b17492e946da93a9665a28a",
+      "datePublished": "2026-12-22T17:11:04.653654+02:00",
+      "hash": "md5:563af4aaa41688263c3400b390ea5973",
+      "title": "ХОМА ВОЛОДИМИР РОМАНОВИЧ (2).pdf",
+      "format": "application/pdf",
+      "url": "https://public-docs.prozorro.gov.ua/get/14b0c5bcea144e83aa72f2f1ea67a3e2?Signature=WHPMM4u6M6kGLxs7SjNEpSaQZz9L2aqHImb77G0Tybodg1TGPIeUa3gPzTQjQ1mkPe9wxLzmYG0xB1rtLpjyAQ%3D%3D&KeyID=52462340",
+      "documentOf": "tender",
+      "dateModified": "2026-12-22T17:11:04.653654+02:00",
+      "author": "tender_owner",
+      "language": "uk"
+    },
+    {
+      "confidentiality": "public",
+      "documentType": "notice",
+      "description": "SHA1:e6178a02ab7ceaecdd899801e993ffe6ea6bfa6c;SHA2-384:586d7433bbcacd8d3e4e42e6358cc4d3ce753d71cfd0c759d95f6c15ab2e2e48e4d782b88b7dbe6d90714fab44b53972;Antivirus: ESET Antivirus",
+      "id": "ce57c1ed854246609247cb426ab287d2",
+      "datePublished": "2026-12-22T17:12:06.598352+02:00",
+      "hash": "md5:df0fd0d0a14095a40e2a58fed7ef2846",
+      "title": "sign.p7s",
+      "format": "application/pkcs7-signature",
+      "url": "https://public-docs.prozorro.gov.ua/get/51ac352f24034e93bb3a317315aedb2b?Signature=CRZzQbc1IpETJ9HyrdHL4q2URi%2BsECUhxxlksbikAR7qQ5U%2ByWv2BKfzb9F3l8LOTglmH59%2FkET8g3f0SFoZCw%3D%3D&KeyID=52462340",
+      "documentOf": "tender",
+      "dateModified": "2026-12-22T17:12:06.834227+02:00",
+      "author": "tender_owner",
+      "language": "uk"
+    }
+  ],
+  "status": "complete",
+  "owner": "prom.ua",
+  "title": "Капітальний ремонт внутрішнього протипожежного водопроводу та пожежних гідрантів в Середній загальноосвітній школі № 22 ім. В. Стефаника м. Львова, що знаходиться за адресою: Україна, Львівська область, м. Львів, Шевченківський район, вул. Хімічна, 7 (ДК 021:2015 — 45400000-1 — Завершальні будівельні роботи)",
+  "mainProcurementCategory": "works",
+  "procurementMethod": "limited",
+  "plans": [
+    {
+      "id": "872aad771aaa4b3a9213f3e5d1dff0df"
+    }
+  ],
+  "contractChangeRationaleTypes": {
+    "durationExtension": {
+      "description_en": "Extension of the period of the procurement contract duration and the term of obligations fulfilment regarding the transfer of goods, implementation of works and provision of services in case of documented objective circumstances that led to such extension, including circumstances of force majeure, delays in funding of procuring entitys expenditures, provided that such changes will not increase the sum of money specified in the procurement contract",
+      "title_en": "Clause 4, Part 5, Article 41",
+      "description_uk": "Продовження строку дії договору про закупівлю та строку виконання зобов’язань щодо передачі товару, виконання робіт, надання послуг у разі виникнення документально підтверджених об’єктивних обставин, що спричинили таке продовження, у тому числі обставин непереборної сили, затримки фінансування витрат замовника, за умови що такі зміни не призведуть до збільшення суми, визначеної в договорі про закупівлю",
+      "title_uk": "Пункт 4 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "fiscalYearExtension": {
+      "description_en": "Еffect of the procurement contract may be extended for a period sufficient for conduction of the procurement procedure/simplified procurement at the beginning of the next year in volume that does not exceed 20% of the sum specified in the initial procurement contract concluded in the previous year, if expenditures for achieving this goal are approved in the prescribed manner",
+      "title_en": "Part 6 of Article 41",
+      "description_uk": "Дія договору про закупівлю може бути продовжена на строк, достатній для проведення процедури закупівлі/спрощеної закупівлі на початку наступного року в обсязі, що не перевищує 20 відсотків суми, визначеної в початковому договорі про закупівлю, укладеному в попередньому році, якщо видатки на досягнення цієї цілі затверджено в установленому порядку",
+      "title_uk": "Частина 6 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "priceClarification": {
+      "description_en": "Drawing up a contract price, specified in accordance with the approved project documentation for the purchase contract, specified in paragraph three of part one of this article",
+      "title_en": "Clause 2, Part 7, Article 41",
+      "description_uk": "Складання договірної ціни, уточненої відповідно до затвердженої проектної документації до договору про закупівлю, зазначеного в абзаці третьому частини першої цієї статті",
+      "title_uk": "Пункт 2 частини 7 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "itemPriceVariation": {
+      "description_en": "An increase in the price per unit of goods by up to 10 percent in proportion to the increase in the market price of such goods in the event of fluctuations in the market price of such goods, provided that such a change does not lead to an increase in the amount specified in the procurement contract; - no more than once every 90 days from the date of signing the procurement contract/making changes to such a contract regarding an increase in the price per unit of goods. The restriction on the timing of changes in the price per unit of goods does not apply in cases of changes in the terms of the contract for the procurement of gasoline and diesel fuel, natural gas, and electricity",
+      "title_en": "Clause 2, Part 5, Article 41",
+      "description_uk": "Збільшення ціни за одиницю товару до 10 відсотків пропорційно збільшенню ціни такого товару на ринку у разі коливання ціни такого товару на ринку за умови, що така зміна не призведе до збільшення суми, визначеної в договорі про закупівлю, - не частіше ніж один раз на 90 днів з моменту підписання договору про закупівлю/внесення змін до такого договору щодо збільшення ціни за одиницю товару. Обмеження щодо строків зміни ціни за одиницю товару не застосовується у випадках зміни умов договору про закупівлю бензину та дизельного пального, природного газу та електричної енергії",
+      "title_uk": "Пункт 2 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "priceReduction": {
+      "description_en": "Аpproval of price changes in the procurement contract in the direction of reduction (without changing the quantity (volume) and quality of goods, works and services), including in case of fluctuations in the price of goods on the market",
+      "title_en": "Clause 5, Part 5, Article 41",
+      "description_uk": "Погодження зміни ціни в договорі про закупівлю в бік зменшення (без зміни кількості (обсягу) та якості товарів, робіт і послуг), у тому числі у разі коливання ціни товару на ринку",
+      "title_uk": "Пункт 5 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "qualityImprovement": {
+      "description_en": "Іmprovement of the item's quality, provided that such improvement will not increase the sum of money specified in the procurement contract",
+      "title_en": "Clause 3, Part 5, Article 41",
+      "description_uk": "Покращення якості предмета закупівлі, за умови що таке покращення не призведе до збільшення суми, визначеної в договорі про закупівлю",
+      "title_uk": "Пункт 3 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "taxRate": {
+      "description_en": "Changes in the price in the purchase contract due to changes in tax and duty rates and/or changes in the conditions for granting tax benefits - in proportion to the change in such rates and/or tax benefits",
+      "title_en": "Clause 6, Part 5, Article 41",
+      "description_uk": "Зміни ціни в договорі про закупівлю у зв’язку зі зміною ставок податків і зборів та/або зміною умов щодо надання пільг з оподаткування - пропорційно до зміни таких ставок та/або пільг з оподаткування",
+      "title_uk": "Пункт 6 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "thirdParty": {
+      "description_en": "Changes in the consumer price index established in accordance with the legislation by state statistics bodies, changes in foreign currency exchange rates, changes in stock market quotes or Platts, ARGUS indicators of regulated prices (tariffs) and standards applied in the procurement contract, if the procurement contract establishes the procedure for changing the price",
+      "title_en": "Clause 7, Part 5, Article 41",
+      "description_uk": "Зміни встановленого згідно із законодавством органами державної статистики індексу споживчих цін, зміни курсу іноземної валюти, зміни біржових котирувань або показників Platts, ARGUS регульованих цін (тарифів) і нормативів, що застосовуються в договорі про закупівлю, у разі встановлення в договорі про закупівлю порядку зміни ціни",
+      "title_uk": "Пункт 7 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "volumeCuts": {
+      "description_en": "Reduction of the procurement's volume, particularly taking into account the actual expenditures of the procuring entity",
+      "title_en": "Clause 1, Part 5, Article 41",
+      "description_uk": "Зменшення обсягів закупівлі, зокрема з урахуванням фактичного обсягу видатків замовника",
+      "title_uk": "Пункт 1 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    }
+  },
+  "items": [
+    {
+      "id": "1a2dd3e6304845799d2ae0b2ff44db01",
+      "description": "Капітальний ремонт внутрішнього протипожежного водопроводу та пожежних гідрантів в Середній загальноосвітній школі № 22 ім. В. Стефаника м. Львова, що знаходиться за адресою: Україна, Львівська область, м. Львів, Шевченківський район, вул. Хімічна, 7 ",
+      "unit": {
+        "name": "робота",
+        "code": "E51"
+      },
+      "quantity": 1.0,
+      "classification": {
+        "description": "Завершальні будівельні роботи",
+        "scheme": "ДК021",
+        "id": "45400000-1"
+      },
+      "deliveryDate": {
+        "startDate": "2026-12-22T00:00:00+02:00",
+        "endDate": "2026-12-31T00:00:00+02:00"
+      },
+      "deliveryAddress": {
+        "streetAddress": "Хімічна, 7",
+        "locality": "Львів",
+        "region": "Львівська область",
+        "countryName": "Україна"
+      }
+    }
+  ],
+  "procurementMethodType": "reporting",
+  "procuringEntity": {
+    "name": "СЕРЕДНЯ ЗАГАЛЬНООСВІТНЯ ШКОЛА №22 ІМ.В.СТЕФАНИКА М.ЛЬВОВА",
+    "identifier": {
+      "scheme": "UA-EDR",
+      "id": "23888548",
+      "legalName": "СЕРЕДНЯ ЗАГАЛЬНООСВІТНЯ ШКОЛА №22 ІМ.В.СТЕФАНИКА М.ЛЬВОВА",
+      "uri": "http://www.school22.lviv.sch.in.ua/"
+    },
+    "address": {
+      "streetAddress": "Львівська обл.,  Вулиця Хімічна, будинок 7",
+      "locality": "місто Львів",
+      "region": "Львівська область",
+      "postalCode": "79058",
+      "countryName": "Україна"
+    },
+    "contactPoint": {
+      "name": "Ігор Климишин",
+      "email": "school22.prozorro@gmail.com",
+      "telephone": "+380322520221",
+      "url": "http://www.school22.lviv.sch.in.ua/"
+    },
+    "kind": "general"
+  },
+  "value": {
+    "amount": 984311.0,
+    "currency": "UAH",
+    "valueAddedTaxIncluded": false
+  },
+  "awards": [
+    {
+      "id": "21eb476579074f93aff6525cbc8b2d4b",
+      "status": "active",
+      "date": "2026-12-22T17:12:07.746594+02:00",
+      "qualified": true,
+      "suppliers": [
+        {
+          "name": "ФОП ХОМА ВОЛОДИМИР РОМАНОВИЧ",
+          "identifier": {
+            "scheme": "UA-EDR",
+            "id": "2884506076",
+            "legalName": "ФОП ХОМА ВОЛОДИМИР РОМАНОВИЧ"
+          },
+          "address": {
+            "streetAddress": "Шептицький р-н місто Радехів вул.Шухевича будинок 18 квартира 9",
+            "locality": "Шептицький р-н місто Радехів",
+            "region": "Львівська область",
+            "postalCode": "80200",
+            "countryName": "Україна"
+          },
+          "scale": "sme",
+          "contactPoint": {
+            "name": "",
+            "telephone": "0974363993"
+          }
+        }
+      ],
+      "value": {
+        "amount": 984311.0,
+        "currency": "UAH",
+        "valueAddedTaxIncluded": false
+      }
+    }
+  ],
+  "contracts": [
+    {
+      "id": "0311b360040f400e845f74a21bbcdf49",
+      "status": "active",
+      "awardID": "21eb476579074f93aff6525cbc8b2d4b",
+      "date": "2026-12-22T17:12:11.826865+02:00",
+      "contractID": "UA-2026-12-22-022654-a-a1",
+      "title": "Капітальний ремонт внутрішнього протипожежного водопроводу та пожежних гідрантів в Середній загальноосвітній школі № 22 ім. В. Стефаника м. Львова, що знаходиться за адресою: Україна, Львівська область, м. Львів, Шевченківський район, вул. Хімічна, 7 (ДК 021:2015 — 45400000-1 — Завершальні будівельні роботи)",
+      "description": "",
+      "value": {
+        "amount": 984311.0,
+        "currency": "UAH",
+        "valueAddedTaxIncluded": false,
+        "amountNet": 984311.0
+      }
+    }
+  ],
+  "id": "668091a91aa1408d91f3aa1695e71ec5"
+}

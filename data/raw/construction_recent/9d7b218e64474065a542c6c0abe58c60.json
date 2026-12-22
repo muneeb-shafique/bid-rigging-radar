@@ -1,0 +1,230 @@
+{
+  "description": "",
+  "date": "2026-12-22T17:06:41.921458+02:00",
+  "dateModified": "2026-12-22T17:06:42.408525+02:00",
+  "dateCreated": "2026-12-22T17:05:42.614828+02:00",
+  "tenderID": "UA-2026-12-22-022481-a",
+  "documents": [
+    {
+      "confidentiality": "public",
+      "description": "SHA1:acbf2eda7df351119c865f9ea2a629c05e849be9;SHA2-384:f665ad702307671ec9b9604198792ccf0834c63f0141438524ad1d1cfe5dd33b7c4e021dfdb78a311473db315c634929;Antivirus: ESET Antivirus",
+      "relatedItem": "9d7b218e64474065a542c6c0abe58c60",
+      "id": "494786c9db944ceaaad7550ed1dadf73",
+      "datePublished": "2026-12-22T17:05:44.043184+02:00",
+      "hash": "md5:2a0061a770c43ee286d5fb773fd05c1c",
+      "title": "Довідка_з_ЄДР_42729784_ТОВ_ІНТЕРРОУД_2026-12-22_15-32.pdf",
+      "format": "application/pdf",
+      "url": "https://public-docs.prozorro.gov.ua/get/5130d9806a8a454b8b32d61d49ec94cd?Signature=ZlPmYbWzZRhTf4qJXT5BRalVdCsJ3O%2FCh1MCvP63F4y2B0qhR3Rz0SsjCCxcSCQNKiujtp%2F0AzgCCmHJixe9AQ%3D%3D&KeyID=52462340",
+      "documentOf": "tender",
+      "dateModified": "2026-12-22T17:05:44.043184+02:00",
+      "author": "tender_owner",
+      "language": "uk"
+    },
+    {
+      "confidentiality": "public",
+      "documentType": "notice",
+      "description": "SHA1:cef98704b3b7dd3ccedcc347ff1a525bbc008cbf;SHA2-384:3dc9e5751354694e6e1d886e59f7aa47f5aabce6bb925684cd653b837960f029318f0b11b82ff16fde5659233743ae02;Antivirus: ESET Antivirus",
+      "id": "35a1401fbbf24027a552033a771d11fe",
+      "datePublished": "2026-12-22T17:06:41.471532+02:00",
+      "hash": "md5:579dab0745e5a992033eaa8e0faa346b",
+      "title": "sign.p7s",
+      "format": "application/pkcs7-signature",
+      "url": "https://public-docs.prozorro.gov.ua/get/ac671ec0ab1640f3aed217c467b35ca5?Signature=14X8QQtHVcj4uG2%2B%2F%2FWM7t2IB2aCx0cnzHOqaFHnAnY4TmqAP55EvmFbbW%2F72cEmmrMJ9upPPs79jjGnuUqbCw%3D%3D&KeyID=52462340",
+      "documentOf": "tender",
+      "dateModified": "2026-12-22T17:06:41.668135+02:00",
+      "author": "tender_owner",
+      "language": "uk"
+    }
+  ],
+  "status": "active",
+  "owner": "prom.ua",
+  "title": "Поточний ремонт дорожнього покриття по вулиці Лесі Українки в с.Піддубці Підгайцівської сільської ради  Луцького району Волинської області (код ДК 45230000-8 – Будівництво трубопроводів, ліній зв’язку та електропередач, шосе, доріг, аеродромів і залізничних доріг; вирівнювання поверхонь)",
+  "mainProcurementCategory": "services",
+  "procurementMethod": "limited",
+  "plans": [
+    {
+      "id": "3de4affe30aa43408fa2bdd7328b8e1b"
+    }
+  ],
+  "contractChangeRationaleTypes": {
+    "durationExtension": {
+      "description_en": "Extension of the period of the procurement contract duration and the term of obligations fulfilment regarding the transfer of goods, implementation of works and provision of services in case of documented objective circumstances that led to such extension, including circumstances of force majeure, delays in funding of procuring entitys expenditures, provided that such changes will not increase the sum of money specified in the procurement contract",
+      "title_en": "Clause 4, Part 5, Article 41",
+      "description_uk": "Продовження строку дії договору про закупівлю та строку виконання зобов’язань щодо передачі товару, виконання робіт, надання послуг у разі виникнення документально підтверджених об’єктивних обставин, що спричинили таке продовження, у тому числі обставин непереборної сили, затримки фінансування витрат замовника, за умови що такі зміни не призведуть до збільшення суми, визначеної в договорі про закупівлю",
+      "title_uk": "Пункт 4 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "fiscalYearExtension": {
+      "description_en": "Еffect of the procurement contract may be extended for a period sufficient for conduction of the procurement procedure/simplified procurement at the beginning of the next year in volume that does not exceed 20% of the sum specified in the initial procurement contract concluded in the previous year, if expenditures for achieving this goal are approved in the prescribed manner",
+      "title_en": "Part 6 of Article 41",
+      "description_uk": "Дія договору про закупівлю може бути продовжена на строк, достатній для проведення процедури закупівлі/спрощеної закупівлі на початку наступного року в обсязі, що не перевищує 20 відсотків суми, визначеної в початковому договорі про закупівлю, укладеному в попередньому році, якщо видатки на досягнення цієї цілі затверджено в установленому порядку",
+      "title_uk": "Частина 6 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "priceClarification": {
+      "description_en": "Drawing up a contract price, specified in accordance with the approved project documentation for the purchase contract, specified in paragraph three of part one of this article",
+      "title_en": "Clause 2, Part 7, Article 41",
+      "description_uk": "Складання договірної ціни, уточненої відповідно до затвердженої проектної документації до договору про закупівлю, зазначеного в абзаці третьому частини першої цієї статті",
+      "title_uk": "Пункт 2 частини 7 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "itemPriceVariation": {
+      "description_en": "An increase in the price per unit of goods by up to 10 percent in proportion to the increase in the market price of such goods in the event of fluctuations in the market price of such goods, provided that such a change does not lead to an increase in the amount specified in the procurement contract; - no more than once every 90 days from the date of signing the procurement contract/making changes to such a contract regarding an increase in the price per unit of goods. The restriction on the timing of changes in the price per unit of goods does not apply in cases of changes in the terms of the contract for the procurement of gasoline and diesel fuel, natural gas, and electricity",
+      "title_en": "Clause 2, Part 5, Article 41",
+      "description_uk": "Збільшення ціни за одиницю товару до 10 відсотків пропорційно збільшенню ціни такого товару на ринку у разі коливання ціни такого товару на ринку за умови, що така зміна не призведе до збільшення суми, визначеної в договорі про закупівлю, - не частіше ніж один раз на 90 днів з моменту підписання договору про закупівлю/внесення змін до такого договору щодо збільшення ціни за одиницю товару. Обмеження щодо строків зміни ціни за одиницю товару не застосовується у випадках зміни умов договору про закупівлю бензину та дизельного пального, природного газу та електричної енергії",
+      "title_uk": "Пункт 2 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "priceReduction": {
+      "description_en": "Аpproval of price changes in the procurement contract in the direction of reduction (without changing the quantity (volume) and quality of goods, works and services), including in case of fluctuations in the price of goods on the market",
+      "title_en": "Clause 5, Part 5, Article 41",
+      "description_uk": "Погодження зміни ціни в договорі про закупівлю в бік зменшення (без зміни кількості (обсягу) та якості товарів, робіт і послуг), у тому числі у разі коливання ціни товару на ринку",
+      "title_uk": "Пункт 5 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "qualityImprovement": {
+      "description_en": "Іmprovement of the item's quality, provided that such improvement will not increase the sum of money specified in the procurement contract",
+      "title_en": "Clause 3, Part 5, Article 41",
+      "description_uk": "Покращення якості предмета закупівлі, за умови що таке покращення не призведе до збільшення суми, визначеної в договорі про закупівлю",
+      "title_uk": "Пункт 3 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "taxRate": {
+      "description_en": "Changes in the price in the purchase contract due to changes in tax and duty rates and/or changes in the conditions for granting tax benefits - in proportion to the change in such rates and/or tax benefits",
+      "title_en": "Clause 6, Part 5, Article 41",
+      "description_uk": "Зміни ціни в договорі про закупівлю у зв’язку зі зміною ставок податків і зборів та/або зміною умов щодо надання пільг з оподаткування - пропорційно до зміни таких ставок та/або пільг з оподаткування",
+      "title_uk": "Пункт 6 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "thirdParty": {
+      "description_en": "Changes in the consumer price index established in accordance with the legislation by state statistics bodies, changes in foreign currency exchange rates, changes in stock market quotes or Platts, ARGUS indicators of regulated prices (tariffs) and standards applied in the procurement contract, if the procurement contract establishes the procedure for changing the price",
+      "title_en": "Clause 7, Part 5, Article 41",
+      "description_uk": "Зміни встановленого згідно із законодавством органами державної статистики індексу споживчих цін, зміни курсу іноземної валюти, зміни біржових котирувань або показників Platts, ARGUS регульованих цін (тарифів) і нормативів, що застосовуються в договорі про закупівлю, у разі встановлення в договорі про закупівлю порядку зміни ціни",
+      "title_uk": "Пункт 7 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "volumeCuts": {
+      "description_en": "Reduction of the procurement's volume, particularly taking into account the actual expenditures of the procuring entity",
+      "title_en": "Clause 1, Part 5, Article 41",
+      "description_uk": "Зменшення обсягів закупівлі, зокрема з урахуванням фактичного обсягу видатків замовника",
+      "title_uk": "Пункт 1 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    }
+  },
+  "items": [
+    {
+      "id": "b0a6e20463764fc5bff7eb0a7620dd6d",
+      "description": "Поточний ремонт дорожнього покриття по вулиці Лесі Українки в с.Піддубці Підгайцівської сільської ради  Луцького району Волинської області (код ДК 45230000-8 – Будівництво трубопроводів, ліній зв’язку та електропередач, шосе, доріг, аеродромів і залізничних доріг; вирівнювання поверхонь)",
+      "unit": {
+        "name": "послуга",
+        "code": "E48"
+      },
+      "quantity": 1.0,
+      "classification": {
+        "description": "Будівництво трубопроводів, ліній зв’язку та електропередач, шосе, доріг, аеродромів і залізничних доріг; вирівнювання поверхонь",
+        "scheme": "ДК021",
+        "id": "45230000-8"
+      },
+      "deliveryDate": {
+        "startDate": "2026-12-18T00:00:00+02:00",
+        "endDate": "2026-12-31T00:00:00+02:00"
+      },
+      "deliveryAddress": {
+        "streetAddress": "Лесі Українки",
+        "locality": "Піддубці",
+        "region": "Волинська область",
+        "postalCode": "45635",
+        "countryName": "Україна"
+      }
+    }
+  ],
+  "procurementMethodType": "reporting",
+  "procuringEntity": {
+    "name": "ВІДДІЛ КАПІТАЛЬНОГО БУДІВНИЦТВА ТА ІНВЕСТИЦІЙНОЇ ДІЯЛЬНОСТІ ПІДГАЙЦІВСЬКОЇ СІЛЬСЬКОЇ РАДИ",
+    "identifier": {
+      "scheme": "UA-EDR",
+      "id": "45550574",
+      "legalName": "ВІДДІЛ КАПІТАЛЬНОГО БУДІВНИЦТВА ТА ІНВЕСТИЦІЙНОЇ ДІЯЛЬНОСТІ ПІДГАЙЦІВСЬКОЇ СІЛЬСЬКОЇ РАДИ"
+    },
+    "address": {
+      "streetAddress": "вул.Шкільна будинок 30",
+      "locality": "Луцький р-н, село Підгайці ",
+      "region": "Волинська область",
+      "postalCode": "45602",
+      "countryName": "Україна"
+    },
+    "contactPoint": {
+      "name": "Олена Сидорчук",
+      "email": "osvkb@ukr.net",
+      "telephone": "+380938298738"
+    },
+    "kind": "authority"
+  },
+  "value": {
+    "amount": 199987.91,
+    "currency": "UAH",
+    "valueAddedTaxIncluded": true
+  },
+  "awards": [
+    {
+      "id": "7e8bdc9d7f414672a579a9c5e3af57b4",
+      "status": "active",
+      "date": "2026-12-22T17:06:42.408525+02:00",
+      "qualified": true,
+      "suppliers": [
+        {
+          "name": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"ІНТЕРРОУД\"",
+          "identifier": {
+            "scheme": "UA-EDR",
+            "id": "42729784",
+            "legalName": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"ІНТЕРРОУД\""
+          },
+          "address": {
+            "streetAddress": "Луцький р-н місто Луцьк вул.Романа князя будинок 9 квартира 40",
+            "locality": "місто Луцьк ",
+            "region": "Волинська область",
+            "postalCode": "43002",
+            "countryName": "Україна"
+          },
+          "scale": "mid",
+          "contactPoint": {
+            "name": "",
+            "telephone": "+380503786980"
+          }
+        }
+      ],
+      "value": {
+        "amount": 199987.91,
+        "currency": "UAH",
+        "valueAddedTaxIncluded": true
+      }
+    }
+  ],
+  "contracts": [
+    {
+      "id": "45a20873c71e4371af02d90dc4a1c4a0",
+      "status": "pending",
+      "awardID": "7e8bdc9d7f414672a579a9c5e3af57b4",
+      "date": "2026-12-22T17:06:42.408525+02:00",
+      "contractID": "UA-2026-12-22-022481-a-a1",
+      "title": "Поточний ремонт дорожнього покриття по вулиці Лесі Українки в с.Піддубці Підгайцівської сільської ради  Луцького району Волинської області (код ДК 45230000-8 – Будівництво трубопроводів, ліній зв’язку та електропередач, шосе, доріг, аеродромів і залізничних доріг; вирівнювання поверхонь)",
+      "description": "",
+      "value": {
+        "amount": 199987.91,
+        "currency": "UAH",
+        "valueAddedTaxIncluded": true,
+        "amountNet": 199987.91
+      }
+    }
+  ],
+  "id": "9d7b218e64474065a542c6c0abe58c60"
+}

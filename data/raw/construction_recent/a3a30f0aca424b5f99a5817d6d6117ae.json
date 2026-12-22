@@ -1,0 +1,241 @@
+{
+  "date": "2026-12-22T17:29:13.364756+02:00",
+  "dateModified": "2026-12-22T17:29:13.364756+02:00",
+  "dateCreated": "2026-12-22T17:08:56.554667+02:00",
+  "tenderID": "UA-2026-12-22-022588-a",
+  "status": "complete",
+  "owner": "netcast.com.ua",
+  "title": "КАПІТАЛЬНИЙ РЕМОНТ ІНЖЕНЕРНИХ МЕРЕЖ ДЛЯ ПІДКЛЮЧЕННЯ ГЕНЕРАТОРА ДО ІНЖЕНЕРНОЇ СИСТЕМИ БУДІВЛІ КОМУНАЛЬНОГО НЕКОМЕРЦІЙНОГО ПІДПРИЄМСТВА «ЦЕНТР ПЕРВИННОЇ МЕДИКО-САНІТАРНОЇ ДОПОМОГИ №1» ПОДІЛЬСЬКОГО РАЙОНУ М. КИЄВА ЗА АДРЕСОЮ: М. КИЇВ, ВУЛ. ВОЛОСЬКА, 47»; код ДК 021:2015 - 45310000-3 - Електромонтажні роботи",
+  "mainProcurementCategory": "works",
+  "procurementMethod": "limited",
+  "plans": [
+    {
+      "id": "5d4e49742fb9473da5dad81d2c9ba756"
+    }
+  ],
+  "contractChangeRationaleTypes": {
+    "durationExtension": {
+      "description_en": "Extension of the period of the procurement contract duration and the term of obligations fulfilment regarding the transfer of goods, implementation of works and provision of services in case of documented objective circumstances that led to such extension, including circumstances of force majeure, delays in funding of procuring entitys expenditures, provided that such changes will not increase the sum of money specified in the procurement contract",
+      "title_en": "Clause 4, Part 5, Article 41",
+      "description_uk": "Продовження строку дії договору про закупівлю та строку виконання зобов’язань щодо передачі товару, виконання робіт, надання послуг у разі виникнення документально підтверджених об’єктивних обставин, що спричинили таке продовження, у тому числі обставин непереборної сили, затримки фінансування витрат замовника, за умови що такі зміни не призведуть до збільшення суми, визначеної в договорі про закупівлю",
+      "title_uk": "Пункт 4 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "fiscalYearExtension": {
+      "description_en": "Еffect of the procurement contract may be extended for a period sufficient for conduction of the procurement procedure/simplified procurement at the beginning of the next year in volume that does not exceed 20% of the sum specified in the initial procurement contract concluded in the previous year, if expenditures for achieving this goal are approved in the prescribed manner",
+      "title_en": "Part 6 of Article 41",
+      "description_uk": "Дія договору про закупівлю може бути продовжена на строк, достатній для проведення процедури закупівлі/спрощеної закупівлі на початку наступного року в обсязі, що не перевищує 20 відсотків суми, визначеної в початковому договорі про закупівлю, укладеному в попередньому році, якщо видатки на досягнення цієї цілі затверджено в установленому порядку",
+      "title_uk": "Частина 6 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "priceClarification": {
+      "description_en": "Drawing up a contract price, specified in accordance with the approved project documentation for the purchase contract, specified in paragraph three of part one of this article",
+      "title_en": "Clause 2, Part 7, Article 41",
+      "description_uk": "Складання договірної ціни, уточненої відповідно до затвердженої проектної документації до договору про закупівлю, зазначеного в абзаці третьому частини першої цієї статті",
+      "title_uk": "Пункт 2 частини 7 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "itemPriceVariation": {
+      "description_en": "An increase in the price per unit of goods by up to 10 percent in proportion to the increase in the market price of such goods in the event of fluctuations in the market price of such goods, provided that such a change does not lead to an increase in the amount specified in the procurement contract; - no more than once every 90 days from the date of signing the procurement contract/making changes to such a contract regarding an increase in the price per unit of goods. The restriction on the timing of changes in the price per unit of goods does not apply in cases of changes in the terms of the contract for the procurement of gasoline and diesel fuel, natural gas, and electricity",
+      "title_en": "Clause 2, Part 5, Article 41",
+      "description_uk": "Збільшення ціни за одиницю товару до 10 відсотків пропорційно збільшенню ціни такого товару на ринку у разі коливання ціни такого товару на ринку за умови, що така зміна не призведе до збільшення суми, визначеної в договорі про закупівлю, - не частіше ніж один раз на 90 днів з моменту підписання договору про закупівлю/внесення змін до такого договору щодо збільшення ціни за одиницю товару. Обмеження щодо строків зміни ціни за одиницю товару не застосовується у випадках зміни умов договору про закупівлю бензину та дизельного пального, природного газу та електричної енергії",
+      "title_uk": "Пункт 2 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "priceReduction": {
+      "description_en": "Аpproval of price changes in the procurement contract in the direction of reduction (without changing the quantity (volume) and quality of goods, works and services), including in case of fluctuations in the price of goods on the market",
+      "title_en": "Clause 5, Part 5, Article 41",
+      "description_uk": "Погодження зміни ціни в договорі про закупівлю в бік зменшення (без зміни кількості (обсягу) та якості товарів, робіт і послуг), у тому числі у разі коливання ціни товару на ринку",
+      "title_uk": "Пункт 5 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "qualityImprovement": {
+      "description_en": "Іmprovement of the item's quality, provided that such improvement will not increase the sum of money specified in the procurement contract",
+      "title_en": "Clause 3, Part 5, Article 41",
+      "description_uk": "Покращення якості предмета закупівлі, за умови що таке покращення не призведе до збільшення суми, визначеної в договорі про закупівлю",
+      "title_uk": "Пункт 3 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "taxRate": {
+      "description_en": "Changes in the price in the purchase contract due to changes in tax and duty rates and/or changes in the conditions for granting tax benefits - in proportion to the change in such rates and/or tax benefits",
+      "title_en": "Clause 6, Part 5, Article 41",
+      "description_uk": "Зміни ціни в договорі про закупівлю у зв’язку зі зміною ставок податків і зборів та/або зміною умов щодо надання пільг з оподаткування - пропорційно до зміни таких ставок та/або пільг з оподаткування",
+      "title_uk": "Пункт 6 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "thirdParty": {
+      "description_en": "Changes in the consumer price index established in accordance with the legislation by state statistics bodies, changes in foreign currency exchange rates, changes in stock market quotes or Platts, ARGUS indicators of regulated prices (tariffs) and standards applied in the procurement contract, if the procurement contract establishes the procedure for changing the price",
+      "title_en": "Clause 7, Part 5, Article 41",
+      "description_uk": "Зміни встановленого згідно із законодавством органами державної статистики індексу споживчих цін, зміни курсу іноземної валюти, зміни біржових котирувань або показників Platts, ARGUS регульованих цін (тарифів) і нормативів, що застосовуються в договорі про закупівлю, у разі встановлення в договорі про закупівлю порядку зміни ціни",
+      "title_uk": "Пункт 7 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "volumeCuts": {
+      "description_en": "Reduction of the procurement's volume, particularly taking into account the actual expenditures of the procuring entity",
+      "title_en": "Clause 1, Part 5, Article 41",
+      "description_uk": "Зменшення обсягів закупівлі, зокрема з урахуванням фактичного обсягу видатків замовника",
+      "title_uk": "Пункт 1 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    }
+  },
+  "milestones": [
+    {
+      "id": "885125467d6346c29777a7f4ebeb0d66",
+      "title": "executionOfWorks",
+      "type": "financing",
+      "code": "postpayment",
+      "percentage": 100.0,
+      "duration": {
+        "days": 5,
+        "type": "working"
+      },
+      "sequenceNumber": 1
+    },
+    {
+      "id": "f1ff448d4e6b449da1f148ae4a8b5f9e",
+      "title": "signingTheContract",
+      "type": "delivery",
+      "code": "standard",
+      "percentage": 100.0,
+      "duration": {
+        "days": 3,
+        "type": "working"
+      },
+      "sequenceNumber": 2
+    }
+  ],
+  "items": [
+    {
+      "id": "583661d5671a5c2e73d1deba0531fdbd",
+      "description": "КАПІТАЛЬНИЙ РЕМОНТ ІНЖЕНЕРНИХ МЕРЕЖ ДЛЯ ПІДКЛЮЧЕННЯ ГЕНЕРАТОРА ДО ІНЖЕНЕРНОЇ СИСТЕМИ БУДІВЛІ КОМУНАЛЬНОГО НЕКОМЕРЦІЙНОГО ПІДПРИЄМСТВА «ЦЕНТР ПЕРВИННОЇ МЕДИКО-САНІТАРНОЇ ДОПОМОГИ №1» ПОДІЛЬСЬКОГО РАЙОНУ М. КИЄВА ЗА АДРЕСОЮ: М. КИЇВ, ВУЛ. ВОЛОСЬКА, 47»; код ДК 021:2015 - 45310000-3 - Електромонтажні роботи",
+      "unit": {
+        "name": "робота",
+        "code": "E51"
+      },
+      "quantity": 1.0,
+      "classification": {
+        "description": "Електромонтажні роботи",
+        "scheme": "ДК021",
+        "id": "45310000-3"
+      },
+      "deliveryDate": {
+        "endDate": "2026-12-24T17:13:56+02:00"
+      },
+      "deliveryAddress": {
+        "streetAddress": "вул. Волоська, 47",
+        "locality": "Київ",
+        "region": "м. Київ",
+        "postalCode": "04070",
+        "countryName": "Україна"
+      }
+    }
+  ],
+  "procurementMethodType": "reporting",
+  "procuringEntity": {
+    "name": "КНП \"Центр первинної медико-санітарної допомоги №1\"Подільського району м. Києва",
+    "identifier": {
+      "scheme": "UA-EDR",
+      "id": "38946268",
+      "legalName": "КНП \"Центр первинної медико-санітарної допомоги №1\"Подільського району м. Києва"
+    },
+    "address": {
+      "streetAddress": "вул.Волоська 47",
+      "locality": "Київ",
+      "region": "м. Київ",
+      "postalCode": "04070",
+      "countryName": "Україна"
+    },
+    "contactPoint": {
+      "name": "Терещенко Тетяна Олександрівна",
+      "name_en": "  ",
+      "name_ru": "  ",
+      "email": "cpmsd1_plan@ukr.net",
+      "telephone": "+380444824767"
+    },
+    "kind": "general"
+  },
+  "value": {
+    "amount": 176287.2,
+    "currency": "UAH",
+    "valueAddedTaxIncluded": true
+  },
+  "awards": [
+    {
+      "id": "183e3a39e2944965b3b96345ebb38310",
+      "status": "active",
+      "date": "2026-12-22T17:12:45.273366+02:00",
+      "qualified": true,
+      "suppliers": [
+        {
+          "name": "ТОВ \"ПРОБІЛДГРУП\"",
+          "identifier": {
+            "scheme": "UA-EDR",
+            "id": "45016728"
+          },
+          "address": {
+            "streetAddress": "м. Київ, вул. Рейтарська, 17 нежитлове приміщення 14, офіс 4",
+            "locality": "Київ",
+            "region": "м. Київ",
+            "postalCode": "01054",
+            "countryName": "Україна"
+          },
+          "scale": "sme",
+          "contactPoint": {
+            "name": "Бублик Марія-Маргарита",
+            "telephone": "+380675379814"
+          }
+        }
+      ],
+      "value": {
+        "amount": 176287.2,
+        "currency": "UAH",
+        "valueAddedTaxIncluded": true
+      }
+    }
+  ],
+  "contracts": [
+    {
+      "id": "bde2b6200fe444a19505d569778e125d",
+      "status": "active",
+      "awardID": "183e3a39e2944965b3b96345ebb38310",
+      "date": "2026-12-22T17:29:13.364756+02:00",
+      "contractID": "UA-2026-12-22-022588-a-a1",
+      "title": "КАПІТАЛЬНИЙ РЕМОНТ ІНЖЕНЕРНИХ МЕРЕЖ ДЛЯ ПІДКЛЮЧЕННЯ ГЕНЕРАТОРА ДО ІНЖЕНЕРНОЇ СИСТЕМИ БУДІВЛІ КОМУНАЛЬНОГО НЕКОМЕРЦІЙНОГО ПІДПРИЄМСТВА «ЦЕНТР ПЕРВИННОЇ МЕДИКО-САНІТАРНОЇ ДОПОМОГИ №1» ПОДІЛЬСЬКОГО РАЙОНУ М. КИЄВА ЗА АДРЕСОЮ: М. КИЇВ, ВУЛ. ВОЛОСЬКА, 47»; код ДК 021:2015 - 45310000-3 - Електромонтажні роботи",
+      "value": {
+        "amount": 176287.2,
+        "currency": "UAH",
+        "valueAddedTaxIncluded": true,
+        "amountNet": 146906.0
+      }
+    }
+  ],
+  "documents": [
+    {
+      "confidentiality": "public",
+      "documentType": "notice",
+      "title_en": "sign.p7s",
+      "title_ru": "sign.p7s",
+      "description": "SHA1: f09191dd2d3a36c628057a6e763313500822143e",
+      "hash": "md5:00313c5fb549221d3cfa54ef3123d8eb",
+      "title": "sign.p7s",
+      "format": "application/pkcs7-signature",
+      "url": "https://public-docs.prozorro.gov.ua/get/8427ff47d7304d68b8ac08a3e15866f0?Signature=pU4OKrTEcKTXr0mhRGizTlxBMwfGHYZVv3073zWYVGoJQ8BqcN3lGdTe%2BDz8JII%2BBVNIKPYFsYZMQbjZ4L1cBg%3D%3D&KeyID=52462340",
+      "documentOf": "tender",
+      "language": "uk",
+      "id": "018ccfa54e9546edbdc08002e0f8f263",
+      "datePublished": "2026-12-22T17:27:02.918402+02:00",
+      "dateModified": "2026-12-22T17:27:02.918402+02:00",
+      "author": "tender_owner"
+    }
+  ],
+  "id": "a3a30f0aca424b5f99a5817d6d6117ae"
+}

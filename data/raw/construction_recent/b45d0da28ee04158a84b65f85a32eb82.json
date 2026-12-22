@@ -1,0 +1,245 @@
+{
+  "description": "",
+  "date": "2026-12-22T17:10:38.245568+02:00",
+  "dateModified": "2026-12-22T17:10:38.245568+02:00",
+  "dateCreated": "2026-12-22T17:04:01.655944+02:00",
+  "tenderID": "UA-2026-12-22-022440-a",
+  "documents": [
+    {
+      "confidentiality": "public",
+      "description": "SHA1:f3c450417a690542bcd98c993af985c863a07450;SHA2-384:0d013b1fa0a7822fb53346a04c3de7c82478b41cb9dff6cdefebd90042a0a49c206f07c0697615b6f56e7ac1ff5673a9;Antivirus: ESET Antivirus",
+      "relatedItem": "b45d0da28ee04158a84b65f85a32eb82",
+      "id": "b8b6addf05e144cda18c8280ef45f2ba",
+      "datePublished": "2026-12-22T17:08:58.422364+02:00",
+      "hash": "md5:422f2bdffe71d971c1c868e23a10a32a",
+      "title": "Інформація про кінцевого бенефіціарного власника.pdf",
+      "format": "application/pdf",
+      "url": "https://public-docs.prozorro.gov.ua/get/bce6b6b5faa9433abb2a575274a3698d?Signature=Tbpbzgo9YjC%2FRfyYQ7O9wOPcBZB%2F0bzVDFFGgVX%2BTVmjpegG8Pi6mxN05BV9grrwrJptYnudR30OGEI4KjmwAg%3D%3D&KeyID=52462340",
+      "documentOf": "tender",
+      "dateModified": "2026-12-22T17:08:58.422364+02:00",
+      "author": "tender_owner",
+      "language": "uk"
+    },
+    {
+      "confidentiality": "public",
+      "description": "SHA1:d742390d370b2f13c518e27d01b30b4da89995b5;SHA2-384:58d742841ce7d55ab4998e318acc287be0659024cffe5d43ca70a4c597e217f590142b73d12b891ca49cf9a3218ff667;Antivirus: ESET Antivirus",
+      "relatedItem": "b45d0da28ee04158a84b65f85a32eb82",
+      "id": "967a606ca5f246ff9a5b30282cb9216a",
+      "datePublished": "2026-12-22T17:08:58.422364+02:00",
+      "hash": "md5:f9acb96c9950905a8a2350268fc5c650",
+      "title": "Договір 300-2610.pdf",
+      "format": "application/pdf",
+      "url": "https://public-docs.prozorro.gov.ua/get/027c4fe7866d4e03850de1da9dcb4eba?Signature=CYvJ9WDe90NU36PWfMeMmTIM8lNOiDM4k1OLaPtFDkwCTPR6DGJV3VSMln49%2B6IZhLmaM3vqQx29D3w6RNJHCw%3D%3D&KeyID=52462340",
+      "documentOf": "tender",
+      "dateModified": "2026-12-22T17:08:58.422364+02:00",
+      "author": "tender_owner",
+      "language": "uk"
+    },
+    {
+      "confidentiality": "public",
+      "documentType": "notice",
+      "description": "SHA1:cddf1e00ae4d29a0ff7706780a6acd9149270bc5;SHA2-384:5d811960605d2c8d4810d333e4dd7a280f57c204edb70f98fe1ac42f39e156cf78d6ada48b86317c6787c1d6ed30b68b;Antivirus: ESET Antivirus",
+      "id": "85e3ee8121a34194b969e42bc319b678",
+      "datePublished": "2026-12-22T17:10:27.986020+02:00",
+      "hash": "md5:d24066b6d99b42d35ccc98b1563cba50",
+      "title": "sign.p7s",
+      "format": "application/pkcs7-signature",
+      "url": "https://public-docs.prozorro.gov.ua/get/414824ad15e6431695e0b1d7d645ed7b?Signature=srfSnI2UF87Gz2SdIYeBSHWExCNDTZ5LTeyJ2DNB90XvyJWeSjcj3VpKR1JCSER%2Bz8WcEH3%2FDmOGcqXMXdekCg%3D%3D&KeyID=52462340",
+      "documentOf": "tender",
+      "dateModified": "2026-12-22T17:10:28.213726+02:00",
+      "author": "tender_owner",
+      "language": "uk"
+    }
+  ],
+  "status": "complete",
+  "owner": "prom.ua",
+  "title": "Послуги зі встановлення та налаштування системи резервного живлення в адміністративному будинку літ. А-6 за адресою: м.Рівне, Просвіти майдан, будинок 1 за кодом ДК 021:2015:45310000-3 Електромонтажні роботи.",
+  "mainProcurementCategory": "services",
+  "procurementMethod": "limited",
+  "plans": [
+    {
+      "id": "41bf87e0da8c4c0ab9b370340afab259"
+    }
+  ],
+  "contractChangeRationaleTypes": {
+    "durationExtension": {
+      "description_en": "Extension of the period of the procurement contract duration and the term of obligations fulfilment regarding the transfer of goods, implementation of works and provision of services in case of documented objective circumstances that led to such extension, including circumstances of force majeure, delays in funding of procuring entitys expenditures, provided that such changes will not increase the sum of money specified in the procurement contract",
+      "title_en": "Clause 4, Part 5, Article 41",
+      "description_uk": "Продовження строку дії договору про закупівлю та строку виконання зобов’язань щодо передачі товару, виконання робіт, надання послуг у разі виникнення документально підтверджених об’єктивних обставин, що спричинили таке продовження, у тому числі обставин непереборної сили, затримки фінансування витрат замовника, за умови що такі зміни не призведуть до збільшення суми, визначеної в договорі про закупівлю",
+      "title_uk": "Пункт 4 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "fiscalYearExtension": {
+      "description_en": "Еffect of the procurement contract may be extended for a period sufficient for conduction of the procurement procedure/simplified procurement at the beginning of the next year in volume that does not exceed 20% of the sum specified in the initial procurement contract concluded in the previous year, if expenditures for achieving this goal are approved in the prescribed manner",
+      "title_en": "Part 6 of Article 41",
+      "description_uk": "Дія договору про закупівлю може бути продовжена на строк, достатній для проведення процедури закупівлі/спрощеної закупівлі на початку наступного року в обсязі, що не перевищує 20 відсотків суми, визначеної в початковому договорі про закупівлю, укладеному в попередньому році, якщо видатки на досягнення цієї цілі затверджено в установленому порядку",
+      "title_uk": "Частина 6 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "priceClarification": {
+      "description_en": "Drawing up a contract price, specified in accordance with the approved project documentation for the purchase contract, specified in paragraph three of part one of this article",
+      "title_en": "Clause 2, Part 7, Article 41",
+      "description_uk": "Складання договірної ціни, уточненої відповідно до затвердженої проектної документації до договору про закупівлю, зазначеного в абзаці третьому частини першої цієї статті",
+      "title_uk": "Пункт 2 частини 7 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "itemPriceVariation": {
+      "description_en": "An increase in the price per unit of goods by up to 10 percent in proportion to the increase in the market price of such goods in the event of fluctuations in the market price of such goods, provided that such a change does not lead to an increase in the amount specified in the procurement contract; - no more than once every 90 days from the date of signing the procurement contract/making changes to such a contract regarding an increase in the price per unit of goods. The restriction on the timing of changes in the price per unit of goods does not apply in cases of changes in the terms of the contract for the procurement of gasoline and diesel fuel, natural gas, and electricity",
+      "title_en": "Clause 2, Part 5, Article 41",
+      "description_uk": "Збільшення ціни за одиницю товару до 10 відсотків пропорційно збільшенню ціни такого товару на ринку у разі коливання ціни такого товару на ринку за умови, що така зміна не призведе до збільшення суми, визначеної в договорі про закупівлю, - не частіше ніж один раз на 90 днів з моменту підписання договору про закупівлю/внесення змін до такого договору щодо збільшення ціни за одиницю товару. Обмеження щодо строків зміни ціни за одиницю товару не застосовується у випадках зміни умов договору про закупівлю бензину та дизельного пального, природного газу та електричної енергії",
+      "title_uk": "Пункт 2 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "priceReduction": {
+      "description_en": "Аpproval of price changes in the procurement contract in the direction of reduction (without changing the quantity (volume) and quality of goods, works and services), including in case of fluctuations in the price of goods on the market",
+      "title_en": "Clause 5, Part 5, Article 41",
+      "description_uk": "Погодження зміни ціни в договорі про закупівлю в бік зменшення (без зміни кількості (обсягу) та якості товарів, робіт і послуг), у тому числі у разі коливання ціни товару на ринку",
+      "title_uk": "Пункт 5 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "qualityImprovement": {
+      "description_en": "Іmprovement of the item's quality, provided that such improvement will not increase the sum of money specified in the procurement contract",
+      "title_en": "Clause 3, Part 5, Article 41",
+      "description_uk": "Покращення якості предмета закупівлі, за умови що таке покращення не призведе до збільшення суми, визначеної в договорі про закупівлю",
+      "title_uk": "Пункт 3 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "taxRate": {
+      "description_en": "Changes in the price in the purchase contract due to changes in tax and duty rates and/or changes in the conditions for granting tax benefits - in proportion to the change in such rates and/or tax benefits",
+      "title_en": "Clause 6, Part 5, Article 41",
+      "description_uk": "Зміни ціни в договорі про закупівлю у зв’язку зі зміною ставок податків і зборів та/або зміною умов щодо надання пільг з оподаткування - пропорційно до зміни таких ставок та/або пільг з оподаткування",
+      "title_uk": "Пункт 6 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "thirdParty": {
+      "description_en": "Changes in the consumer price index established in accordance with the legislation by state statistics bodies, changes in foreign currency exchange rates, changes in stock market quotes or Platts, ARGUS indicators of regulated prices (tariffs) and standards applied in the procurement contract, if the procurement contract establishes the procedure for changing the price",
+      "title_en": "Clause 7, Part 5, Article 41",
+      "description_uk": "Зміни встановленого згідно із законодавством органами державної статистики індексу споживчих цін, зміни курсу іноземної валюти, зміни біржових котирувань або показників Platts, ARGUS регульованих цін (тарифів) і нормативів, що застосовуються в договорі про закупівлю, у разі встановлення в договорі про закупівлю порядку зміни ціни",
+      "title_uk": "Пункт 7 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "volumeCuts": {
+      "description_en": "Reduction of the procurement's volume, particularly taking into account the actual expenditures of the procuring entity",
+      "title_en": "Clause 1, Part 5, Article 41",
+      "description_uk": "Зменшення обсягів закупівлі, зокрема з урахуванням фактичного обсягу видатків замовника",
+      "title_uk": "Пункт 1 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    }
+  },
+  "items": [
+    {
+      "id": "f98dd29ffa9c48b8965d4c7e0cc138c2",
+      "description": "Послуги зі встановлення та налаштування системи резервного живлення в адміністративному будинку літ. А-6 за адресою: м.Рівне, Просвіти майдан, будинок 1",
+      "unit": {
+        "name": "послуга",
+        "value": {
+          "amount": 66666.67,
+          "currency": "UAH",
+          "valueAddedTaxIncluded": false
+        },
+        "code": "E48"
+      },
+      "quantity": 1.0,
+      "classification": {
+        "description": "Електромонтажні роботи",
+        "scheme": "ДК021",
+        "id": "45310000-3"
+      },
+      "deliveryDate": {
+        "endDate": "2026-12-31T00:00:00+02:00"
+      },
+      "deliveryAddress": {
+        "streetAddress": "майдан Просвіти, 1",
+        "locality": "Рівне",
+        "region": "Рівненська область",
+        "postalCode": "33028",
+        "countryName": "Україна"
+      }
+    }
+  ],
+  "procurementMethodType": "reporting",
+  "procuringEntity": {
+    "name": "КОМУНАЛЬНЕ ПІДПРИЄМСТВО \"УПРАВЛІННЯ МАЙНОВИМ КОМПЛЕКСОМ\" РІВНЕНСЬКОЇ ОБЛАСНОЇ РАДИ\t",
+    "identifier": {
+      "scheme": "UA-EDR",
+      "id": "33724010",
+      "legalName": "КОМУНАЛЬНЕ ПІДПРИЄМСТВО \"УПРАВЛІННЯ МАЙНОВИМ КОМПЛЕКСОМ\" РІВНЕНСЬКОЇ ОБЛАСНОЇ РАДИ\t"
+    },
+    "address": {
+      "streetAddress": "Майдан Просвіти, 1",
+      "locality": "м. Рівне",
+      "region": "Рівненська область",
+      "postalCode": "33028",
+      "countryName": "Україна"
+    },
+    "contactPoint": {
+      "name": "Ірина  Своріна",
+      "email": "svorinairina@ukr.net",
+      "telephone": "+380362695294"
+    },
+    "kind": "general"
+  },
+  "value": {
+    "amount": 80000.0,
+    "currency": "UAH",
+    "valueAddedTaxIncluded": true
+  },
+  "awards": [
+    {
+      "id": "5252dc1c6df64c8ea9c7e9cbbf1adf2e",
+      "status": "active",
+      "date": "2026-12-22T17:10:29.329314+02:00",
+      "qualified": true,
+      "suppliers": [
+        {
+          "name": "КОМУНАЛЬНИЙ ЗАКЛАД \"РЕГІОНАЛЬНИЙ ІНФОРМАЦІЙНО - КОМП'ЮТЕРНИЙ ЦЕНТР\" РІВНЕНСЬКОЇ ОБЛАСНОЇ РАДИ",
+          "identifier": {
+            "scheme": "UA-EDR",
+            "id": "25797844",
+            "legalName": "КОМУНАЛЬНИЙ ЗАКЛАД \"РЕГІОНАЛЬНИЙ ІНФОРМАЦІЙНО - КОМП'ЮТЕРНИЙ ЦЕНТР\" РІВНЕНСЬКОЇ ОБЛАСНОЇ РАДИ"
+          },
+          "address": {
+            "streetAddress": "ВУЛИЦЯ СЛОВАЦЬКОГО будинок 14",
+            "locality": "місто Рівне",
+            "region": "Рівненська область",
+            "postalCode": "33028",
+            "countryName": "Україна"
+          },
+          "scale": "sme"
+        }
+      ],
+      "value": {
+        "amount": 80000.0,
+        "currency": "UAH",
+        "valueAddedTaxIncluded": true
+      }
+    }
+  ],
+  "contracts": [
+    {
+      "id": "db0358e419574cc9b709cb79ced0f44d",
+      "status": "active",
+      "awardID": "5252dc1c6df64c8ea9c7e9cbbf1adf2e",
+      "date": "2026-12-22T17:10:38.245568+02:00",
+      "contractID": "UA-2026-12-22-022440-a-a1",
+      "title": "Послуги зі встановлення та налаштування системи резервного живлення в адміністративному будинку літ. А-6 за адресою: м.Рівне, Просвіти майдан, будинок 1 за кодом ДК 021:2015:45310000-3 Електромонтажні роботи.",
+      "description": "",
+      "value": {
+        "amount": 80000.0,
+        "currency": "UAH",
+        "valueAddedTaxIncluded": true,
+        "amountNet": 66666.67
+      }
+    }
+  ],
+  "id": "b45d0da28ee04158a84b65f85a32eb82"
+}

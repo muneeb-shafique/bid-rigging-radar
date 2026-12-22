@@ -1,0 +1,315 @@
+{
+  "description": "",
+  "date": "2026-12-22T16:45:30.460137+02:00",
+  "dateModified": "2026-12-22T16:45:30.460137+02:00",
+  "dateCreated": "2026-12-22T16:44:20.095560+02:00",
+  "tenderID": "UA-2026-12-22-021723-a",
+  "documents": [
+    {
+      "confidentiality": "public",
+      "documentType": "notice",
+      "description": "SHA1:c4fda911dcb844f286a16426980b2513bff4fc0d;SHA2-384:a5d53e2819e888a62d5b97c05538a71460f83bff33ade572530d6a3e6c14f89590e0af419e5dcb1f1b8c90f2d55a2200;Antivirus: ESET Antivirus",
+      "id": "80a341741833464189816348d56a10a5",
+      "datePublished": "2026-12-22T16:45:25.104768+02:00",
+      "hash": "md5:f81fee3f8d74a506e61ee994c1c33b40",
+      "title": "sign.p7s",
+      "format": "application/pkcs7-signature",
+      "url": "https://public-docs.prozorro.gov.ua/get/0c73c0544fcb468c96840cdb5dd26e21?Signature=GFCur0xy9KPer2JVVObCRNKwjNCpaOdKvKg6vReVmwOKq1SA56wvIv6d%2Bsa8vUZ7aVLb%2B0nkMco5Jgyy5Y92CQ%3D%3D&KeyID=52462340",
+      "documentOf": "tender",
+      "dateModified": "2026-12-22T16:45:25.391079+02:00",
+      "author": "tender_owner",
+      "language": "uk"
+    }
+  ],
+  "status": "complete",
+  "owner": "prom.ua",
+  "title": "Послуги з поточного ремонту та оздоблення стін актової зали по договору ЦПХ",
+  "mainProcurementCategory": "services",
+  "procurementMethod": "limited",
+  "plans": [
+    {
+      "id": "29f5f82e24ed40e7a627027a50ee94bd"
+    }
+  ],
+  "contractChangeRationaleTypes": {
+    "durationExtension": {
+      "description_en": "Extension of the period of the procurement contract duration and the term of obligations fulfilment regarding the transfer of goods, implementation of works and provision of services in case of documented objective circumstances that led to such extension, including circumstances of force majeure, delays in funding of procuring entitys expenditures, provided that such changes will not increase the sum of money specified in the procurement contract",
+      "title_en": "Clause 4, Part 5, Article 41",
+      "description_uk": "Продовження строку дії договору про закупівлю та строку виконання зобов’язань щодо передачі товару, виконання робіт, надання послуг у разі виникнення документально підтверджених об’єктивних обставин, що спричинили таке продовження, у тому числі обставин непереборної сили, затримки фінансування витрат замовника, за умови що такі зміни не призведуть до збільшення суми, визначеної в договорі про закупівлю",
+      "title_uk": "Пункт 4 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "fiscalYearExtension": {
+      "description_en": "Еffect of the procurement contract may be extended for a period sufficient for conduction of the procurement procedure/simplified procurement at the beginning of the next year in volume that does not exceed 20% of the sum specified in the initial procurement contract concluded in the previous year, if expenditures for achieving this goal are approved in the prescribed manner",
+      "title_en": "Part 6 of Article 41",
+      "description_uk": "Дія договору про закупівлю може бути продовжена на строк, достатній для проведення процедури закупівлі/спрощеної закупівлі на початку наступного року в обсязі, що не перевищує 20 відсотків суми, визначеної в початковому договорі про закупівлю, укладеному в попередньому році, якщо видатки на досягнення цієї цілі затверджено в установленому порядку",
+      "title_uk": "Частина 6 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "priceClarification": {
+      "description_en": "Drawing up a contract price, specified in accordance with the approved project documentation for the purchase contract, specified in paragraph three of part one of this article",
+      "title_en": "Clause 2, Part 7, Article 41",
+      "description_uk": "Складання договірної ціни, уточненої відповідно до затвердженої проектної документації до договору про закупівлю, зазначеного в абзаці третьому частини першої цієї статті",
+      "title_uk": "Пункт 2 частини 7 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "itemPriceVariation": {
+      "description_en": "An increase in the price per unit of goods by up to 10 percent in proportion to the increase in the market price of such goods in the event of fluctuations in the market price of such goods, provided that such a change does not lead to an increase in the amount specified in the procurement contract; - no more than once every 90 days from the date of signing the procurement contract/making changes to such a contract regarding an increase in the price per unit of goods. The restriction on the timing of changes in the price per unit of goods does not apply in cases of changes in the terms of the contract for the procurement of gasoline and diesel fuel, natural gas, and electricity",
+      "title_en": "Clause 2, Part 5, Article 41",
+      "description_uk": "Збільшення ціни за одиницю товару до 10 відсотків пропорційно збільшенню ціни такого товару на ринку у разі коливання ціни такого товару на ринку за умови, що така зміна не призведе до збільшення суми, визначеної в договорі про закупівлю, - не частіше ніж один раз на 90 днів з моменту підписання договору про закупівлю/внесення змін до такого договору щодо збільшення ціни за одиницю товару. Обмеження щодо строків зміни ціни за одиницю товару не застосовується у випадках зміни умов договору про закупівлю бензину та дизельного пального, природного газу та електричної енергії",
+      "title_uk": "Пункт 2 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "priceReduction": {
+      "description_en": "Аpproval of price changes in the procurement contract in the direction of reduction (without changing the quantity (volume) and quality of goods, works and services), including in case of fluctuations in the price of goods on the market",
+      "title_en": "Clause 5, Part 5, Article 41",
+      "description_uk": "Погодження зміни ціни в договорі про закупівлю в бік зменшення (без зміни кількості (обсягу) та якості товарів, робіт і послуг), у тому числі у разі коливання ціни товару на ринку",
+      "title_uk": "Пункт 5 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "qualityImprovement": {
+      "description_en": "Іmprovement of the item's quality, provided that such improvement will not increase the sum of money specified in the procurement contract",
+      "title_en": "Clause 3, Part 5, Article 41",
+      "description_uk": "Покращення якості предмета закупівлі, за умови що таке покращення не призведе до збільшення суми, визначеної в договорі про закупівлю",
+      "title_uk": "Пункт 3 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "taxRate": {
+      "description_en": "Changes in the price in the purchase contract due to changes in tax and duty rates and/or changes in the conditions for granting tax benefits - in proportion to the change in such rates and/or tax benefits",
+      "title_en": "Clause 6, Part 5, Article 41",
+      "description_uk": "Зміни ціни в договорі про закупівлю у зв’язку зі зміною ставок податків і зборів та/або зміною умов щодо надання пільг з оподаткування - пропорційно до зміни таких ставок та/або пільг з оподаткування",
+      "title_uk": "Пункт 6 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "thirdParty": {
+      "description_en": "Changes in the consumer price index established in accordance with the legislation by state statistics bodies, changes in foreign currency exchange rates, changes in stock market quotes or Platts, ARGUS indicators of regulated prices (tariffs) and standards applied in the procurement contract, if the procurement contract establishes the procedure for changing the price",
+      "title_en": "Clause 7, Part 5, Article 41",
+      "description_uk": "Зміни встановленого згідно із законодавством органами державної статистики індексу споживчих цін, зміни курсу іноземної валюти, зміни біржових котирувань або показників Platts, ARGUS регульованих цін (тарифів) і нормативів, що застосовуються в договорі про закупівлю, у разі встановлення в договорі про закупівлю порядку зміни ціни",
+      "title_uk": "Пункт 7 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "volumeCuts": {
+      "description_en": "Reduction of the procurement's volume, particularly taking into account the actual expenditures of the procuring entity",
+      "title_en": "Clause 1, Part 5, Article 41",
+      "description_uk": "Зменшення обсягів закупівлі, зокрема з урахуванням фактичного обсягу видатків замовника",
+      "title_uk": "Пункт 1 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    }
+  },
+  "items": [
+    {
+      "id": "f1d3118f6b3c44539dd5d43e2c000b57",
+      "description": "демонтаж старої фарби зі стін",
+      "unit": {
+        "name": "метр квадратний",
+        "code": "MTK"
+      },
+      "quantity": 76.548,
+      "classification": {
+        "description": "Штукатурні роботи",
+        "scheme": "ДК021",
+        "id": "45410000-4"
+      },
+      "deliveryDate": {
+        "startDate": "2026-12-16T00:00:00+02:00",
+        "endDate": "2026-12-31T00:00:00+02:00"
+      },
+      "deliveryAddress": {
+        "streetAddress": "вул Б.Хмельницького,9",
+        "locality": "селище Попільня",
+        "region": "Житомирська область",
+        "postalCode": "13501",
+        "countryName": "Україна"
+      }
+    },
+    {
+      "id": "2c92496657e34befac0672871b7edfc1",
+      "description": "грунтування стін у два шари",
+      "unit": {
+        "name": "метр квадратний",
+        "code": "MTK"
+      },
+      "quantity": 76.548,
+      "classification": {
+        "description": "Штукатурні роботи",
+        "scheme": "ДК021",
+        "id": "45410000-4"
+      },
+      "deliveryDate": {
+        "startDate": "2026-12-16T00:00:00+02:00",
+        "endDate": "2026-12-31T00:00:00+02:00"
+      },
+      "deliveryAddress": {
+        "streetAddress": "вул Б.Хмельницького,9",
+        "locality": "селище Попільня",
+        "region": "Житомирська область",
+        "postalCode": "13501",
+        "countryName": "Україна"
+      }
+    },
+    {
+      "id": "020051ffc1c3481bb831ae652b4b782d",
+      "description": "монтаж армувальної сітки на стіни",
+      "unit": {
+        "name": "метр квадратний",
+        "code": "MTK"
+      },
+      "quantity": 76.548,
+      "classification": {
+        "description": "Штукатурні роботи",
+        "scheme": "ДК021",
+        "id": "45410000-4"
+      },
+      "deliveryDate": {
+        "startDate": "2026-12-16T00:00:00+02:00",
+        "endDate": "2026-12-31T00:00:00+02:00"
+      },
+      "deliveryAddress": {
+        "streetAddress": "вул Б.Хмельницького,9",
+        "locality": "селище Попільня",
+        "region": "Житомирська область",
+        "postalCode": "13501",
+        "countryName": "Україна"
+      }
+    },
+    {
+      "id": "83d504db4671493b8848f26ce1eb73e8",
+      "description": "штукатурка стін по маяках та базове вирівнювання",
+      "unit": {
+        "name": "метр квадратний",
+        "code": "MTK"
+      },
+      "quantity": 76.548,
+      "classification": {
+        "description": "Штукатурні роботи",
+        "scheme": "ДК021",
+        "id": "45410000-4"
+      },
+      "deliveryDate": {
+        "startDate": "2026-12-16T00:00:00+02:00",
+        "endDate": "2026-12-31T00:00:00+02:00"
+      },
+      "deliveryAddress": {
+        "streetAddress": "вул Б.Хмельницького,9",
+        "locality": "селище Попільня",
+        "region": "Житомирська область",
+        "postalCode": "13501",
+        "countryName": "Україна"
+      }
+    },
+    {
+      "id": "a133fb738e424063b1437805c91d864a",
+      "description": "декоративна штукатурка стін(баранчик) із грунтуванням",
+      "unit": {
+        "name": "метр квадратний",
+        "code": "MTK"
+      },
+      "quantity": 76.548,
+      "classification": {
+        "description": "Штукатурні роботи",
+        "scheme": "ДК021",
+        "id": "45410000-4"
+      },
+      "deliveryDate": {
+        "startDate": "2026-12-16T00:00:00+02:00",
+        "endDate": "2026-12-31T00:00:00+02:00"
+      },
+      "deliveryAddress": {
+        "streetAddress": "вул Б.Хмельницького,9",
+        "locality": "селище Попільня",
+        "region": "Житомирська область",
+        "postalCode": "13501",
+        "countryName": "Україна"
+      }
+    }
+  ],
+  "procurementMethodType": "reporting",
+  "procuringEntity": {
+    "name": "НАВЧАЛЬНИЙ ЗАКЛАД \"Попільнянська мистецька школа ім. Касяна Євченка\" Попільнянської селищної ради",
+    "identifier": {
+      "scheme": "UA-EDR",
+      "id": "26480380",
+      "legalName": "НАВЧАЛЬНИЙ ЗАКЛАД \"Попільнянська мистецька школа ім. Касяна Євченка\" Попільнянської селищної ради"
+    },
+    "address": {
+      "streetAddress": "вул. Богдана Хмельницького, 9",
+      "locality": "Попільнянський район, селище міського типу Попільня",
+      "region": "Житомирська область",
+      "postalCode": "13501",
+      "countryName": "Україна"
+    },
+    "contactPoint": {
+      "name": "Ольга Баляр",
+      "email": "olichka128@gmail.com",
+      "telephone": "+380679552401"
+    },
+    "kind": "general"
+  },
+  "value": {
+    "amount": 73146.98,
+    "currency": "UAH",
+    "valueAddedTaxIncluded": false
+  },
+  "awards": [
+    {
+      "id": "637290c8c0dd4ae29da8603af38341f2",
+      "status": "active",
+      "date": "2026-12-22T16:45:26.380042+02:00",
+      "qualified": true,
+      "suppliers": [
+        {
+          "name": "Олішевський Дмитро Олександрович",
+          "identifier": {
+            "scheme": "UA-EDR",
+            "id": "3036015516",
+            "legalName": "Олішевський Дмитро Олександрович"
+          },
+          "address": {
+            "streetAddress": "вул.Ватутіна,8",
+            "locality": "смт Попільня",
+            "region": "Житомирська область",
+            "postalCode": "",
+            "countryName": "Україна"
+          },
+          "scale": "not specified",
+          "contactPoint": {
+            "name": "",
+            "telephone": "+380960023489"
+          }
+        }
+      ],
+      "value": {
+        "amount": 73146.98,
+        "currency": "UAH",
+        "valueAddedTaxIncluded": false
+      }
+    }
+  ],
+  "contracts": [
+    {
+      "id": "4df37dd75a02422ebf8dcc968e22d8c5",
+      "status": "active",
+      "awardID": "637290c8c0dd4ae29da8603af38341f2",
+      "date": "2026-12-22T16:45:30.460137+02:00",
+      "contractID": "UA-2026-12-22-021723-a-a1",
+      "title": "Послуги з поточного ремонту та оздоблення стін актової зали по договору ЦПХ",
+      "description": "",
+      "value": {
+        "amount": 73146.98,
+        "currency": "UAH",
+        "valueAddedTaxIncluded": false,
+        "amountNet": 73146.98
+      }
+    }
+  ],
+  "id": "e455c794321a4c2b8181e84593ae8100"
+}

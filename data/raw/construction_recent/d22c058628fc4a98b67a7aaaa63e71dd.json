@@ -1,0 +1,356 @@
+{
+  "date": "2026-12-22T17:07:23.968290+02:00",
+  "dateModified": "2026-12-22T17:12:21.955863+02:00",
+  "dateCreated": "2026-12-22T17:06:25.951356+02:00",
+  "tenderID": "UA-2026-12-22-022505-a",
+  "documents": [
+    {
+      "confidentiality": "public",
+      "documentType": "notice",
+      "title_en": "sign.p7s",
+      "title_ru": "sign.p7s",
+      "description": "SHA1: 27a95d0dfe98aa7e79d1555031617295b42ef86c",
+      "id": "6d2ca4662212468fa6bb82a74d3ee773",
+      "datePublished": "2026-12-22T17:07:21.131549+02:00",
+      "hash": "md5:8c10f7d95a896f49ffc3abeb323e3bd8",
+      "title": "sign.p7s",
+      "format": "application/pkcs7-signature",
+      "url": "https://public-docs.prozorro.gov.ua/get/10cc06a273a84c8295cc69f4630219c4?Signature=rGiJ26t4RJO10qU2UX%2BiX7bwXOmaciRwvGpdJ8Mt4Ol9tAr52pvgV0xxS6AVCbrbWd61Cr6xQBRY3s43iqZWCQ%3D%3D&KeyID=52462340",
+      "documentOf": "tender",
+      "dateModified": "2026-12-22T17:07:21.131549+02:00",
+      "author": "tender_owner",
+      "language": "uk"
+    }
+  ],
+  "status": "active",
+  "owner": "netcast.com.ua",
+  "title": "Реконструкція будівлі Дошкільного навчального закладу «Вербиченька» без зміни її зовнішньої конфігурації та функціонального призначення, яку пошкоджено внаслідок збройної агресії РФ, що знаходиться за адресою: Одеська область, Одеський район, с. Нова Дофінівка, вул. Центральна, 59",
+  "mainProcurementCategory": "works",
+  "procurementMethod": "limited",
+  "plans": [
+    {
+      "id": "b1cad5fe05074ebabc410102283f9cc7"
+    }
+  ],
+  "contractChangeRationaleTypes": {
+    "durationExtension": {
+      "description_en": "Еxtension of the period of the procurement contract duration and the term of obligations fulfilment regarding the transfer of goods, implementation of works and provision of services in case of documented objective circumstances that led to such extension, including circumstances of force majeure, delays in funding of procuring entitys expenditures, provided that such changes will not increase the sum of money specified in the procurement contract",
+      "title_en": "Subparagraph 4 of paragraph 19",
+      "description_uk": "Продовження строку дії договору про закупівлю та/або строку виконання зобов’язань щодо передачі товару, виконання робіт, надання послуг у разі виникнення документально підтверджених об’єктивних обставин, що спричинили таке продовження, у тому числі обставин непереборної сили, затримки фінансування витрат замовника, за умови, що такі зміни не призведуть до збільшення суми, визначеної в договорі про закупівлю",
+      "title_uk": "Підпункт 4 пункту 19",
+      "uri": "https://zakon.rada.gov.ua/laws/show/1178-2022-%D0%BF/conv#n426",
+      "scheme": "DECREE1178"
+    },
+    "fiscalYearExtension": {
+      "description_en": "The validity of the procurement contract may be extended for a period sufficient to conduct the procurement/simplified procurement procedure at the beginning of the following year in an amount not exceeding 20 percent of the amount specified in the initial procurement contract concluded in the previous year, if the expenditures to achieve this goal have been approved in accordance with the established procedure",
+      "title_en": "Subparagraph 8 of paragraph 19",
+      "description_uk": "Дія договору про закупівлю може бути продовжена на строк, достатній для проведення процедури закупівлі/спрощеної закупівлі на початку наступного року в обсязі, що не перевищує 20 відсотків суми, визначеної в початковому договорі про закупівлю, укладеному в попередньому році, якщо видатки на досягнення цієї цілі затверджено в установленому порядку",
+      "title_uk": "Підпункт 8 пункту 19",
+      "uri": "https://zakon.rada.gov.ua/laws/show/1178-2022-%D0%BF/conv#n426",
+      "scheme": "DECREE1178"
+    },
+    "itemPriceChange": {
+      "description_en": "An increase in the price per unit of goods agreed by the parties by no more than 10 percent in proportion to the fluctuation in the price of such goods on the market that occurred from the date of conclusion of the procurement contract (in the event of an increase in the price per unit of goods under this subparagraph for the first time) or from the date of the last amendment to the procurement contract in terms of price changes (in the event of an increase in the price per unit of goods under this subparagraph for the second and subsequent times), subject to documentary confirmation of such fluctuations. Such amendments to the procurement contract may be made no earlier than 90 days from the date of signing the procurement contract or making amendments to it regarding an increase in the unit price of the goods, provided that such amendments do not lead to an increase in the amount specified in the procurement contract. The restriction on the timing of amendments to the procurement contract regarding an increase in the unit price of goods shall not apply in the event of a change in the terms of the procurement contract for gasoline and diesel fuel, natural gas, and electricity. The restriction on increasing the unit price by no more than 10 percent applies to each individual case of increasing the unit price (without limiting the number of changes). The changed unit price shall not exceed 50 percent of the unit price specified in the initial procurement contract",
+      "title_en": "Subparagraph 2 of paragraph 19",
+      "description_uk": "Узгодженого сторонами збільшення ціни за одиницю товару не більше ніж на 10 відсотків пропорційно коливанню ціни такого товару на ринку, що відбулося з дня укладення договору про закупівлю (у разі збільшення ціни за одиницю товару за цим підпунктом вперше) або з дня останнього внесення змін до договору про закупівлю в частині зміни ціни (у разі збільшення ціни за одиницю товару за цим підпунктом вдруге і далі), за умови документального підтвердження такого коливання. Такі зміни до договору про закупівлю можуть бути внесені не раніше 90 днів з дня підписання договору про закупівлю або внесення до нього змін щодо збільшення ціни за одиницю товару за умови, що такі зміни не призведуть до збільшення суми, визначеної в договорі про закупівлю. Обмеження стосовно строків внесення змін до договору про закупівлю щодо збільшення ціни за одиницю товару не застосовується у разі зміни умов договору про закупівлю бензину та дизельного пального, природного газу та електричної енергії. Обмеження щодо збільшення ціни за одиницю товару не більше ніж на 10 відсотків застосовується щодо кожного окремого випадку збільшення ціни за одиницю товару (без обмеження кількості змін). Змінена ціна за одиницю товару не повинна перевищувати 50 відсотків ціни за одиницю товару, що передбачена в початковому договорі про закупівлю",
+      "title_uk": "Підпункт 2 пункту 19",
+      "uri": "https://zakon.rada.gov.ua/laws/show/1178-2022-%D0%BF/conv#n426",
+      "scheme": "DECREE1178"
+    },
+    "priceReductionWithoutQuantity": {
+      "description_en": "Approval of a price change in a procurement contract in a downward direction (without changing the quantity (volume) and quality of goods, works and services), including in the event of fluctuations in the price of goods on the market",
+      "title_en": "Subparagraph 5 of paragraph 19",
+      "description_uk": "Погодження зміни ціни в договорі про закупівлю в бік зменшення (без зміни кількості (обсягу) та якості товарів, робіт і послуг), у тому числі у разі коливання ціни товару на ринку",
+      "title_uk": "Підпункт 5 пункту 19",
+      "uri": "https://zakon.rada.gov.ua/laws/show/1178-2022-%D0%BF/conv#n426",
+      "scheme": "DECREE1178"
+    },
+    "qualityImprovement": {
+      "description_en": "Іmprovement of the item's quality, provided that such improvement will not increase the sum of money specified in the procurement contract",
+      "title_en": "Subparagraph 3 of paragraph 19",
+      "description_uk": "Покращення якості предмета закупівлі за умови, що таке покращення не призведе до збільшення суми, визначеної в договорі про закупівлю",
+      "title_uk": "Підпункт 3 пункту 19",
+      "uri": "https://zakon.rada.gov.ua/laws/show/1178-2022-%D0%BF/conv#n426",
+      "scheme": "DECREE1178"
+    },
+    "taxationSystem": {
+      "description_en": "Changes in the price in the purchase contract due to changes in tax and duty rates and/or changes in the conditions for granting tax benefits - in proportion to the change in such rates and/or tax benefits, as well as in connection with changes in the taxation system in proportion to the change in the tax burden as a result of changes in the taxation system",
+      "title_en": "Subparagraph 6 of paragraph 19",
+      "description_uk": "Зміни ціни в договорі про закупівлю у зв’язку з зміною ставок податків і зборів та/або зміною умов щодо надання пільг з оподаткування - пропорційно до зміни таких ставок та/або пільг з оподаткування, а також у зв’язку із зміною системи оподаткування пропорційно до зміни податкового навантаження внаслідок зміни системи оподаткування",
+      "title_uk": "Підпункт 6 пункту 19",
+      "uri": "https://zakon.rada.gov.ua/laws/show/1178-2022-%D0%BF/conv#n426",
+      "scheme": "DECREE1178"
+    },
+    "externalIndicators": {
+      "description_en": "Changes in the consumer price index established by state statistics agencies in accordance with the law; changes in foreign exchange rates; changes in stock market quotations or indicators from international price agencies, the list of which is determined by the Cabinet of Ministers of Ukraine; regulated prices (tariffs), standards, and weighted average prices for electricity on the \"day-ahead\" market, as applied in the procurement contract, if the procurement contract establishes a procedure for price adjustments",
+      "title_en": "Subparagraph 7 of paragraph 19",
+      "description_uk": "Зміни встановленого згідно із законодавством органами державної статистики індексу споживчих цін, зміни курсу іноземної валюти, зміни біржових котирувань або показників міжнародних цінових агентств, перелік яких визначається Кабінетом Міністрів України, регульованих цін (тарифів), нормативів, середньозважених цін на електроенергію на ринку \"на добу наперед\", що застосовуються в договорі про закупівлю, у разі встановлення в договорі про закупівлю порядку зміни ціни",
+      "title_uk": "Підпункт 7 пункту 19",
+      "uri": "https://zakon.rada.gov.ua/laws/show/1178-2022-%D0%BF/conv#n426",
+      "scheme": "DECREE1178"
+    },
+    "volumeCuts": {
+      "description_en": "Reduction of the procurement's volume, particularly taking into account the actual expenditures of the procuring entity",
+      "title_en": "Subparagraph 1 of paragraph 19",
+      "description_uk": "Зменшення обсягів закупівлі, зокрема з урахуванням фактичного обсягу видатків замовника",
+      "title_uk": "Підпункт 1 пункту 19",
+      "uri": "https://zakon.rada.gov.ua/laws/show/1178-2022-%D0%BF/conv#n426",
+      "scheme": "DECREE1178"
+    },
+    "restoration": {
+      "description_en": "Reduction in the volume of procurement and/or price under contracts for construction works of real estate objects in accordance with the Resolution of the Cabinet of Ministers of Ukraine dated April 25, 2023, No. 382 \"On the implementation of an experimental project for the restoration of settlements affected by the armed aggression of the Russian Federation\" (Official Bulletin of Ukraine, 2023, No. 46, Article 2466), if the development of project documentation is entrusted to the contractor, after the expert review and approval of the project documentation in accordance with the procedure established by law",
+      "title_en": "Subparagraph 9 of paragraph 19",
+      "description_uk": "Зменшення обсягів закупівлі та/або ціни згідно з договорами про закупівлю робіт з будівництва об’єктів нерухомого майна відповідно до постанови Кабінету Міністрів України від 25 квітня 2023 р. № 382 \"Про реалізацію експериментального проекту щодо відновлення населених пунктів, які постраждали внаслідок збройної агресії Російської Федерації\" (Офіційний вісник України, 2023 р., № 46, ст. 2466), якщо розроблення проектної документації покладено на підрядника, після проведення експертизи та затвердження проектної документації в установленому законодавством порядку",
+      "title_uk": "Підпункт 9 пункту 19",
+      "uri": "https://zakon.rada.gov.ua/laws/show/1178-2022-%D0%BF/conv#n426",
+      "scheme": "DECREE1178"
+    },
+    "projectDocumentation": {
+      "description_en": "Calculation of the contract price, specified (agreed) in accordance with the approved project documentation to the procurement contract specified in the third paragraph of part one of Article 41 of the Law. Such notification shall be accompanied by the specified contract price (including documents containing information on prices for material resources) in machine-readable format",
+      "title_en": "Paragraph 16 of Clause 20",
+      "description_uk": "Складення договірної ціни, уточненої (узгодженої) відповідно до затвердженої проектної документації до договору про закупівлю, зазначеного в абзаці третьому частини першої статті 41 Закону. До такого повідомлення додається уточнена договірна ціна (у тому числі документи, що містять інформацію про ціни на матеріальні ресурси) у машинозчитувальному форматі",
+      "title_uk": "Абзац 16 пункту 20",
+      "uri": "https://zakon.rada.gov.ua/laws/show/1178-2022-%D0%BF/conv#n426",
+      "scheme": "DECREE1178"
+    },
+    "emergencyReconstruction": {
+      "description_en": "The procurement of goods, works, and services for/from construction, repair, and other engineering and technical measures to protect facilities is carried out: critical infrastructure of the fuel and energy sector critical infrastructure; the life support systems sector of critical infrastructure as part of the implementation of a pilot project in accordance with Resolution No. 142 of the Cabinet of Ministers of Ukraine dated February 7, 2025, \"On the implementation of a pilot project for new construction, reconstruction, major repairs, repair, and other engineering and technical measures to protect critical infrastructure facilities in the fuel and energy sector of critical infrastructure\" (Official Gazette of Ukraine, 2025, No. 20, p. 1335) under procurement contracts concluded before March 1, 2026",
+      "title_en": "Subparagraph 13 of paragraph 13",
+      "description_uk": "Здійснюється закупівля товарів, робіт та послуг для/з будівництва, ремонту та інших інженерно-технічних заходів із захисту об’єктів: критичної інфраструктури паливно-енергетичного сектору критичної інфраструктури; сектору систем життєзабезпечення критичної інфраструктури в рамках реалізації експериментального проекту відповідно до постанови Кабінету Міністрів України від 7 лютого 2025 р. № 142 \"Про реалізацію експериментального проекту щодо нового будівництва, реконструкції, капітального ремонту, ремонту та інших інженерно-технічних заходів із захисту об’єктів критичної інфраструктури паливно-енергетичного сектору критичної інфраструктури\" (Офіційний вісник України, 2025 р., № 20, ст. 1335) за договорами про закупівлю, які укладаються до 1 березня 2026 року",
+      "title_uk": "Підпункт 13 пункту 13",
+      "uri": "https://zakon.rada.gov.ua/laws/show/1178-2022-%D0%BF/conv#n426",
+      "scheme": "DECREE1178"
+    },
+    "infrastructureProtection": {
+      "description_en": "The procurement of goods, works, and services for measures aimed at ensuring the protection of facilities belonging to enterprises, institutions, and organizations in the electric power, nuclear, coal, oil and gas industries, as well as critical infrastructure facilities in the railway transport subsector of the transport and postal sector, including for the organization of protection of their employees in terms of construction, creation, and arrangement of civil defense structures, for the restoration of such facilities destroyed or damaged as a result of the armed aggression of the Russian Federation, as well as for the implementation of priority emergency repair work on railway infrastructure facilities and the repair of traction and rolling stock",
+      "title_en": "Subparagraph 15 of paragraph 13",
+      "description_uk": "Здійснюється закупівля товарів, робіт і послуг для проведення заходів, спрямованих на забезпечення захисту об’єктів підприємств, установ та організацій електроенергетичного, ядерно-промислового, вугільно-промислового, нафтогазового комплексів та об’єктів критичної інфраструктури підсектору залізничного транспорту сектору транспорту і пошти, у тому числі для організації захисту їх працівників у частині будівництва, створення та облаштування об’єктів фонду захисних споруд цивільного захисту, для відновлення зруйнованих або пошкоджених внаслідок збройної агресії Російської Федерації таких об’єктів, а також для проведення першочергових аварійно-відбудовних робіт на об’єктах залізничної інфраструктури та ремонту тягового і рухомого складу",
+      "title_uk": "Підпункт 15 пункту 13",
+      "uri": "https://zakon.rada.gov.ua/laws/show/1178-2022-%D0%BF/conv#n426",
+      "scheme": "DECREE1178"
+    },
+    "externalCofinancing": {
+      "description_en": "Co-financing in the amount of not less than 75 percent of the price of the procurement contract concluded by the electricity transmission system operator, using funds from loans, credits, and grants provided in accordance with Ukraine's international agreements by the organizations specified in the second part of Article 6 of the Law, with the subsequent application of the rules and procedures established by the organization providing such co-financing",
+      "title_en": "Subparagraph 10 of paragraph 19",
+      "description_uk": "Співфінансування в обсязі не менш як 75 відсотків ціни договору про закупівлю, укладеного оператором системи передачі електричної енергії, за кошти кредитів, позик, грантів, що надаються відповідно до міжнародних договорів України організаціями, зазначеними у другій частині статті 6 Закону, із подальшим застосуванням правил і процедур, встановлених організацією, що здійснює таке співфінансування",
+      "title_uk": "Підпункт 10 пункту 19",
+      "uri": "https://zakon.rada.gov.ua/laws/show/1178-2022-%D0%BF/conv#n426",
+      "scheme": "DECREE1178"
+    },
+    "emergencyElectricitySupply": {
+      "description_en": "Changes in purchase volumes, prices, and other terms of the contract for the supply of electricity, effective as of the date of entry into force of Resolution of the Cabinet of Ministers of Ukraine No. 44 dated January 17, 2026, \"On Amendments to Clause 19 of the Specifics of Public Procurement of Goods, Works, and Services for Customers Provided for by the Law of Ukraine \"On Public Procurement,\" for the period of the legal regime of martial law in Ukraine and for 90 days from the date of its termination or cancellation,\" in order to comply with the requirements set forth in paragraph 6 of Resolution of the Cabinet of Ministers of Ukraine No. 39 dated January 15, 2026, \"Certain Issues of Overcoming the Consequences of a State-Level Emergency in Electric Power Systems,\" as amended by Resolution of the Cabinet of Ministers of Ukraine No. 43 dated January 17, 2026",
+      "title_en": "Subparagraph 11 of paragraph 19",
+      "description_uk": "Зміни обсягів закупівлі, ціни та інших умов договору про закупівлю на постачання електричної енергії, чинного на дату набрання чинності постановою Кабінету Міністрів України від 17 січня 2026 р. № 44 \"Про внесення зміни до пункту 19 особливостей здійснення публічних закупівель товарів, робіт і послуг для замовників, передбачених Законом України \"Про публічні закупівлі\", на період дії правового режиму воєнного стану в Україні та протягом 90 днів з дня його припинення або скасування\", для виконання вимог, визначених пунктом 6 постанови Кабінету Міністрів України від 15 січня 2026 р. № 39 \"Деякі питання подолання наслідків надзвичайної ситуації державного рівня в електроенергетичних системах\", - із змінами, внесеними постановою Кабінету Міністрів України від 17 січня 2026 р. № 43",
+      "title_uk": "Підпункт 11 пункту 19",
+      "uri": "https://zakon.rada.gov.ua/laws/show/1178-2022-%D0%BF/conv#n426",
+      "scheme": "DECREE1178"
+    },
+    "culturalProjectAmendments": {
+      "description_en": "Amendments to the terms of the contract for the procurement of services related to the production (creation) cultural and artistic projects or works, concluded based on the results of artistic competitions in accordance with Resolution No. 404 of the Cabinet of Ministers of Ukraine dated March 25, 2026, \"Certain Issues Regarding the Organization and Conduct of Artistic Competitions for the Selection of Cultural and Artistic Projects Aimed at Implementing the Initiative of the President of Ukraine to Create a Ukrainian Cultural Product\" (Official Gazette of Ukraine, 2026, No. 32, Art. 2187), regarding the reallocation of expenditures among individual budget line items within the total amount of budgetary funding, the increase in the artistic competition winner’s own contribution under co-financing terms without changing the scope of the procurement, as well as regarding changes to the amount and structure of the budget line items provided for in the cost estimate, and the adjustment of the total estimated cost of a cultural and artistic project or work by changing such co-financing, provided that the amount of budgetary funding under the contract does not increase",
+      "title_en": "Subparagraph 13 of paragraph 19",
+      "description_uk": "Зміни умов договору про закупівлю послуг з виробництва (створення) культурно-мистецьких проектів або творів, укладеного за результатами проведення мистецьких конкурсів відповідно до постанови Кабінету Міністрів України від 25 березня 2026 р. № 404 \"Деякі питання організації та проведення мистецьких конкурсів з відбору культурномистецьких проектів, спрямованих на реалізацію ініціативи Президента України із створення українського культурного продукту\" (Офіційний вісник України, 2026 р., № 32, ст. 2187), в частині перерозподілу витрат між окремими статтями (позиціями) кошторису в межах загальної суми бюджетного фінансування, збільшення власної частки переможця мистецького конкурсу на умовах співфінансування без зміни обсягу предмета закупівлі, а також в частині зміни розміру, структури статей витрат, передбачених кошторисом, і коригування загальної кошторисної вартості культурно-мистецького проекту або твору за рахунок зміни такого співфінансування за умови, що сума бюджетного фінансування за договором не збільшується",
+      "title_uk": "Підпункт 13 пункту 19",
+      "uri": "https://zakon.rada.gov.ua/laws/show/1178-2022-%D0%BF/conv#n426",
+      "scheme": "DECREE1178"
+    }
+  },
+  "milestones": [
+    {
+      "id": "041e93ffe95249dcb6178246129a0199",
+      "title": "executionOfWorks",
+      "type": "financing",
+      "code": "postpayment",
+      "percentage": 100.0,
+      "duration": {
+        "days": 25,
+        "type": "calendar"
+      },
+      "sequenceNumber": 1,
+      "relatedLot": "5aa3747858393e25434368b458be2340"
+    },
+    {
+      "id": "763b9d259da144128f97cfe3301a6c78",
+      "title": "signingTheContract",
+      "description": "договором не передбачено",
+      "type": "delivery",
+      "code": "standard",
+      "percentage": 100.0,
+      "duration": {
+        "days": 25,
+        "type": "calendar"
+      },
+      "sequenceNumber": 2,
+      "relatedLot": "5aa3747858393e25434368b458be2340"
+    }
+  ],
+  "items": [
+    {
+      "id": "d44b2e712e5e278f09f676839c6e95fe",
+      "description": "Реконструкція будівлі Дошкільного навчального закладу «Вербиченька» без зміни її зовнішньої конфігурації та функціонального призначення, яку пошкоджено внаслідок збройної агресії РФ, що знаходиться за адресою: Одеська область, Одеський район, с. Нова Дофінівка, вул. Центральна, 59",
+      "unit": {
+        "name": "робота",
+        "code": "E51"
+      },
+      "quantity": 1.0,
+      "classification": {
+        "description": "Інші завершальні будівельні роботи",
+        "scheme": "ДК021",
+        "id": "45450000-6"
+      },
+      "deliveryDate": {
+        "endDate": "2027-06-30T17:11:25+03:00"
+      },
+      "deliveryAddress": {
+        "streetAddress": "вул. Центральна, буд. 59",
+        "locality": "Нова Дофінівка",
+        "region": "Одеська область",
+        "postalCode": "67572",
+        "countryName": "Україна"
+      },
+      "relatedLot": "5aa3747858393e25434368b458be2340"
+    }
+  ],
+  "procurementMethodType": "negotiation",
+  "procuringEntity": {
+    "name": "Управління капітального будівництва Фонтанської сільської ради Одеського району Одеської області",
+    "identifier": {
+      "scheme": "UA-EDR",
+      "id": "44211502",
+      "legalName": "Управління капітального будівництва Фонтанської сільської ради Одеського району Одеської області"
+    },
+    "address": {
+      "streetAddress": "вул. Степна, буд. 4",
+      "locality": "Фонтанка",
+      "region": "Одеська область",
+      "postalCode": "67571",
+      "countryName": "Україна"
+    },
+    "contactPoint": {
+      "name": "Лукьянов Ігор Олександрович",
+      "name_en": "  ",
+      "name_ru": "  ",
+      "email": "ykb_f@ukr.net",
+      "telephone": "+380970216564"
+    },
+    "kind": "general"
+  },
+  "value": {
+    "currency": "UAH",
+    "valueAddedTaxIncluded": false,
+    "amount": 4477668.71
+  },
+  "causeDetails": {
+    "code": "additionalConstruction",
+    "title": "Підпункт 5 пункту 13",
+    "title_en": "Sub-clause 5 of clause 13",
+    "scheme": "DECREE1178",
+    "description": "Обґрунтування підстави для здійснення:\r\nВідповідно до статті 64 Конституції України, в умовах воєнного або надзвичайного стану тимчасово можуть встановлюватись окремі обмеження прав і свобод із обов’язковим зазначенням строку дії цих обмежень.\r\nВідповідно до Указу Президента України № 64 від 24.02.2022 року (зі змінами) було введено правовий режим воєнного стану та триває по теперішній час.\r\nВідповідно до пункту 4 Указу Президента України № 64 від 24.02.2022 року Кабінету Міністрів України постановлено невідкладно: 1) ввести в дію план запровадження та забезпечення заходів правового режиму воєнного стану в Україні; 2) забезпечити фінансування та вжити в межах повноважень інших заходів, пов’язаних із запровадженням правового режиму воєнного стану на території України.\r\nВідповідно до статті 12-1 Закону України «Про правовий режим воєнного стану», Кабінет Міністрів України в разі введення воєнного стану в Україні або окремих її місцевостях: 1) працює відповідно до Регламенту Кабінету Міністрів України в умовах воєнного стану; 2) розробляє та вводить в дію План запровадження та забезпечення заходів правового режиму воєнного стану в окремих місцевостях України з урахуванням загроз та особливостей конкретної ситуації, яка склалась; 3) організовує та здійснює керівництво центральними та іншими органами виконавчої влади в умовах воєнного стану; 4) після початку збройного конфлікту здійснює заходи щодо створення відповідно до норм міжнародного гуманітарного права безпечних зон, організованих у спосіб, який дає змогу забезпечити захист цивільних осіб; 5) визначає особливості здійснення оборонних та публічних закупівель із забезпеченням захищеності державних замовників і замовників від воєнних загроз.\r\nВідповідно до абзацу 7 пункту 5 частини 1 статті 20 Закону України «Про Кабінет Міністрів України», Кабінет Міністрів України у сфері національної безпеки та обороноздатності здійснює керівництво єдиною системою цивільного захисту України, мобілізаційною підготовкою національної економіки та переведенням її на режим роботи в умовах надзвичайного чи воєнного стану.\r\nВідповідно до пункту 3-7 Розділу Х «Прикінцеві та перехідні положення» Закону України «Про публічні закупівлі», Установити, що на період дії правового режиму воєнного стану в Україні та протягом 90 днів з дня його припинення або скасування особливості здійснення закупівель товарів, робіт і послуг для замовників, передбачених цим Законом, визначаються Кабінетом Міністрів України із забезпеченням захищеності таких замовників від воєнних загроз.\r\nВідповідно до Постанови Кабінету Міністрів України № 1178 від 12.10.2022 року прийняті Особливості здійснення публічних закупівель товарів, робіт і послуг для замовників, передбачених Законом України «Про публічні закупівлі», на період дії правового режиму воєнного стану в Україні та протягом 90 днів з дня його припинення або скасування» (надалі - Особливості).\r\nВідповідно до положень пункту 13 Особливостей, «Переговорна процедура закупівлі, відповідно до якої замовник укладає договір про закупівлю після проведення переговорів щодо ціни та інших умов договору про закупівлю з одним або кількома учасниками процедури закупівлі, застосовується замовником як виняток у разі: 5) коли в замовника після укладення договору про закупівлю виникла необхідність у закупівлі додаткових робіт чи послуг, пов’язаних з предметом закупівлі основного договору про закупівлю, у того самого виконавця робіт/надавача послуг. Можливість і умови виконання таких додаткових робіт чи надання послуг можуть бути передбачені в основному договорі про закупівлю, укладеному за результатами проведення процедури закупівлі. Закупівля додаткових робіт чи послуг у того самого виконавця робіт/надавача послуг здійснюється протягом трьох років після укладення договору про закупівлю, якщо загальна вартість таких робіт чи послуг не перевищує 50 відсотків ціни основного договору про закупівлю без урахування податку на додану вартість, укладеного за результатами проведення процедури закупівлі».\r\nЗамовником було укладено договір № 21/11 від 21.11.2025 року з Приватне підприємство «СТРОЙГАЗСЕРВІС» щодо закупівлі Реконструкція будівлі Дошкільного навчального закладу «Вербиченька» без зміни її зовнішньої конфігурації та функціонального призначення, яку пошкоджено внаслідок збройної агресії РФ, що знаходиться за адресою: Одеська область, Одеський район, с. Нова Дофінівка, вул. Центральна, 59.\r\nДля подальшого виконання робіт/послуг Реконструкція будівлі Дошкільного навчального закладу «Вербиченька» без зміни її зовнішньої конфігурації та функціонального призначення, яку пошкоджено внаслідок збройної агресії РФ, що знаходиться за адресою: Одеська область, Одеський район, с. Нова Дофінівка, вул. Центральна, 59 та реалізації об'єкта в повному обсязі виникла необхідність у закупівлі додаткових робіт/послуг, пов’язаних з предметом закупівлі основного договору, а саме: додаткові об’єми робіт/послуг тощо.\r\nДодаткові роботи/послуги, необхідність в виконанні яких виникла в процесі виконання робіт/послуг за основним договором, поєднанні між собою у технологічному процесі, виконуються в межах одного будівельного майданчика у рамках одного об’єкта. Разом з цим, зміна підрядника для виконання зазначених робіт/послуг може призвести до проблем технічного характеру, зокрема до несумісності робіт/послуг з вже розпочатими і виконаними будівельними роботами/послугами, що знаходяться на різних стадіях виконання та потребують завершення, а також може призвести до неможливості виконання гарантійних зобов’язань, які передбачені законодавством та договором. Виходячи з наведеного у Управління капітального будівництва Фонтанської сільської ради Одеського району Одеської області виникла необхідність у закупівлі додаткових робіт/послуг, пов’язаних з предметом закупівлі основного договору, в того самого виконавця робіт/послуг, а саме необхідність укладання договору на виконання додаткових робіт/послуг з Приватне підприємство «СТРОЙГАЗСЕРВІС».\r\nВиконання основного договору про закупівлю № 21/11 від 21.11.2025 року з Приватне підприємство «СТРОЙГАЗСЕРВІС» ще триває, поточна вартість договору складає 14 914 456,14 грн. Зазначене підтверджує, що закупівля додаткових робіт/послуг у того самого виконавця робіт/послуг здійснюється протягом трьох років після укладення договору про закупівлю та загальна вартість таких робіт/послуг не перевищує 50 відсотків ціни основного договору про закупівлю, укладеного за результатами проведення закупівлі.\r\nВраховуючи наведене та те, що законодавцем прямо передбачена можливість закупівлі без застосування відкритих торгів та/або електронного каталогу для вказаної закупівлі, з причин необхідності у закупівлі додаткових робіт/послуг, пов’язаних з предметом закупівлі основного договору, в того самого виконавця робіт/послуг протягом трьох років, якщо загальна вартість таких робіт/послуг не перевищує 50 відсотків ціни основного договору, Замовником приймається рішення закупівлі додаткових робіт/послуг, з урахуванням норм діючого законодавства, шляхом здійснення закупівлі без застосування відкритих торгів.\r\nЗ метою дотримання принципів ефективності закупівлі в умовах воєнного стану Замовником прийнято рішення про застосування під час здійснення закупівлі виключення, встановленого підпунктом 5 пункту 13 Особливостей, що відповідає нормам чинного законодавства України в повному обсязі.\r\nПерелік документів, якими підтверджується наявність підстав для застосування виключення за Особливостями:\r\nзвіт про договір про закупівлю UA-2025-10-16-014324-a",
+    "uri": "https://zakon.rada.gov.ua/laws/show/1178-2022-%D0%BF/ed20260901#n426"
+  },
+  "lots": [
+    {
+      "title": "Реконструкція будівлі Дошкільного навчального закладу «Вербиченька» без зміни її зовнішньої конфігурації та функціонального призначення, яку пошкоджено внаслідок збройної агресії РФ, що знаходиться за адресою: Одеська область, Одеський район, с. Нова Дофінівка, вул. Центральна, 59",
+      "status": "active",
+      "id": "5aa3747858393e25434368b458be2340",
+      "date": "2026-12-22T17:06:25.951356+02:00",
+      "value": {
+        "currency": "UAH",
+        "valueAddedTaxIncluded": false,
+        "amount": 4477668.71
+      }
+    }
+  ],
+  "awards": [
+    {
+      "id": "5dbdc454998944e4944b09c6745bdbbc",
+      "status": "active",
+      "date": "2026-12-22T17:12:21.955863+02:00",
+      "suppliers": [
+        {
+          "name": "ПП \"СТРОЙГАЗСЕРВІС\"",
+          "identifier": {
+            "scheme": "UA-EDR",
+            "id": "42815476"
+          },
+          "address": {
+            "streetAddress": "ВУЛИЦЯ ВЕЛИКА АРНАУТСЬКА, будинок 19",
+            "locality": "Одеса",
+            "region": "Одеська область",
+            "postalCode": "65012",
+            "countryName": "Україна"
+          },
+          "contactPoint": {
+            "name": "Анжела Парчік",
+            "telephone": "+380974787415"
+          },
+          "scale": "sme"
+        }
+      ],
+      "lotID": "5aa3747858393e25434368b458be2340",
+      "subcontractingDetails": "субпідрядники відсутні",
+      "documents": [
+        {
+          "confidentiality": "public",
+          "documentType": "winningBid",
+          "title_en": "01 Протокол переговорної процедури СГС.docx.p7s",
+          "title_ru": "01 Протокол переговорної процедури СГС.docx.p7s",
+          "description": "SHA1: 11350827765a16365ffd71329679629ec38e299b",
+          "id": "56b1c8b3f01943d0af4cf3ba88f2e14e",
+          "datePublished": "2026-12-22T17:10:34.061175+02:00",
+          "hash": "md5:5bea99e10b52a9fdbbad13d538707976",
+          "title": "Протокол переможця",
+          "format": "application/pkcs7-signature",
+          "url": "https://public-docs.prozorro.gov.ua/get/b49d668b37cd4a69a6563657e9716a9c?Signature=0mKC%2B8DS6P2M6n%2BdYW8u3l1JovKWUi%2FRrVl8NJQ%2FgdQXQ4aCxQ6Uc34fKXnaPgXJ68uKWq4l%2B14sdpr4EH3FCw%3D%3D&KeyID=52462340",
+          "documentOf": "tender",
+          "dateModified": "2026-12-22T17:10:34.061175+02:00",
+          "author": "tender_owner",
+          "language": "uk"
+        },
+        {
+          "confidentiality": "public",
+          "documentType": "notice",
+          "title_en": "sign.p7s",
+          "title_ru": "sign.p7s",
+          "description": "SHA1: 476668fe2edeba8c4a90ea0af6922d37eb41717c",
+          "id": "f7a06d5d81e24ef1a6a3d5dc01baa121",
+          "datePublished": "2026-12-22T17:12:12.599172+02:00",
+          "hash": "md5:078095b2568913477c20253ff8a07546",
+          "title": "sign.p7s",
+          "format": "application/pkcs7-signature",
+          "url": "https://public-docs.prozorro.gov.ua/get/9318ee74f354413197ce808b98ccefdc?Signature=6a3CDXNd4RW%2BimD94HTkgLWWYSLcnswmXpwza4JT7lB%2B%2BIfSgTk3ilv2dQPHHdEN9bg8Rd%2BKlK0EEHWGJlu2Cw%3D%3D&KeyID=52462340",
+          "documentOf": "tender",
+          "dateModified": "2026-12-22T17:12:12.599172+02:00",
+          "author": "tender_owner",
+          "language": "uk"
+        }
+      ],
+      "qualified": true,
+      "value": {
+        "amount": 4477668.71,
+        "valueAddedTaxIncluded": false,
+        "currency": "UAH"
+      },
+      "complaintPeriod": {
+        "startDate": "2026-12-22T17:12:21.955863+02:00",
+        "endDate": "2026-12-28T00:00:00+02:00"
+      }
+    }
+  ],
+  "contracts": [
+    {
+      "id": "389ede1788434dbc82a3c147f5c42f6a",
+      "status": "pending",
+      "awardID": "5dbdc454998944e4944b09c6745bdbbc",
+      "date": "2026-12-22T17:12:21.955863+02:00",
+      "contractID": "UA-2026-12-22-022505-a-a1",
+      "title": "Реконструкція будівлі Дошкільного навчального закладу «Вербиченька» без зміни її зовнішньої конфігурації та функціонального призначення, яку пошкоджено внаслідок збройної агресії РФ, що знаходиться за адресою: Одеська область, Одеський район, с. Нова Дофінівка, вул. Центральна, 59",
+      "value": {
+        "amount": 4477668.71,
+        "valueAddedTaxIncluded": false,
+        "currency": "UAH",
+        "amountNet": 4477668.71
+      }
+    }
+  ],
+  "id": "d22c058628fc4a98b67a7aaaa63e71dd"
+}

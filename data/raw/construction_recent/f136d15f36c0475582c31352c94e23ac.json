@@ -1,0 +1,1275 @@
+{
+  "description": "",
+  "criteria": [
+    {
+      "id": "b99fe708010b4c47ae2bf5d5d2364251",
+      "description": "У разі якщо учасник процедури закупівлі має намір залучити спроможності інших суб’єктів господарювання як субпідрядників/співвиконавців в обсязі не менше ніж 20 відсотків від вартості договору про закупівлю у випадку закупівлі робіт або послуг для підтвердження його відповідності кваліфікаційним критеріям відповідно до частини третьої статті 16 цього Закону, замовник перевіряє таких суб’єктів господарювання на відсутність підстав, визначених у частині першій цієї статті",
+      "source": "winner",
+      "relatesTo": "lot",
+      "relatedItem": "01fa6b4f91d64707ac9e8439628b51e9",
+      "classification": {
+        "scheme": "LAW922",
+        "id": "CRITERION.SELECTION.TECHNICAL_PROFESSIONAL_ABILITY.MANAGEMENT.SUBCONTRACTING_PROPORTION"
+      },
+      "title": "Інформування про субпідрядників/співвиконавців",
+      "legislation": [
+        {
+          "version": "2025-10-31",
+          "identifier": {
+            "id": "922-VIII",
+            "legalName": "Закон України \"Про публічні закупівлі\"",
+            "uri": "https://zakon.rada.gov.ua/laws/show/922-19#n1261"
+          },
+          "type": "NATIONAL_LEGISLATION",
+          "article": "17.7"
+        },
+        {
+          "version": "2025-10-31",
+          "identifier": {
+            "id": "922-VIII",
+            "legalName": "Закон України \"Про публічні закупівлі\"",
+            "uri": "https://zakon.rada.gov.ua/laws/show/922-19#n1398"
+          },
+          "type": "NATIONAL_LEGISLATION",
+          "article": "22.2.18"
+        }
+      ],
+      "requirementGroups": [
+        {
+          "id": "283ce76b661f4277b8296bf3f3ee71d4",
+          "description": "При відсутності залучених спроможностей субпідрядника/співвиконавця або в обсязі не більше ніж 20% вартості договору підтверджується, що",
+          "requirements": [
+            {
+              "id": "cf9e87f8d0394110bbf6dc4af6c22610",
+              "title": "Учасник закупівлі, разом із залученими спроможностями субпідрядника/співвиконавця (за наявності), відповідає кваліфікаційним критеріям відповідно до частини третьої статті 16 Закону України від 25.12.2015 № 922-VIII \"Про публічні закупівлі\"",
+              "dataType": "boolean",
+              "status": "active",
+              "expectedValue": true,
+              "datePublished": "2026-12-07T12:32:55.973106+02:00"
+            }
+          ]
+        },
+        {
+          "id": "83c2d92518554e44905af33f95e149f3",
+          "description": "При наявності залучених спроможностей субпідрядника/співвиконавця в обсязі не менше ніж 20% вартості договору підтверджується, що",
+          "requirements": [
+            {
+              "id": "619b9bdde35f4855b3f7748c47b2914b",
+              "title": "Субʼєкт господарювання, спроможності якого залучаються до виконання робіт та послуг не має підстав, визначених у частині першій статті 17 Закону України від 25.12.2015 № 922-VIII \"Про публічні закупівлі\"",
+              "dataType": "boolean",
+              "eligibleEvidences": [
+                {
+                  "type": "document",
+                  "id": "815b4475c12d460fb65d0b97b3a0067f"
+                }
+              ],
+              "status": "active",
+              "expectedValue": true,
+              "datePublished": "2026-12-07T12:32:55.973106+02:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "99a39799ebf841a49f54ca337c33b311",
+      "description": "Переможець надає забезпечення виконання договору не пізніше дня його укладення: гарантію банку, страхової компанії чи іншої установи або кошти на рахунок замовника. Розмір забезпечення визначає замовник у тендерній документації або оголошенні про проведення спрощеної закупівлі (до 5 % вартості договору). Забезпечення повертається не пізніше 5 робочих днів після виконання договору або в інших випадках, визначених статтею 27 Закону України «Про публічні закупівлі».",
+      "source": "winner",
+      "relatesTo": "lot",
+      "relatedItem": "01fa6b4f91d64707ac9e8439628b51e9",
+      "classification": {
+        "scheme": "LAW922",
+        "id": "CRITERION.OTHER.CONTRACT.GUARANTEE"
+      },
+      "title": "Забезпечення виконання договору про закупівлю",
+      "legislation": [
+        {
+          "version": "2025-10-31",
+          "identifier": {
+            "id": "922-VIII",
+            "legalName": "Закон України \"Про публічні закупівлі\"",
+            "uri": "https://zakon.rada.gov.ua/laws/show/922-19#n1398"
+          },
+          "type": "NATIONAL_LEGISLATION",
+          "article": "22.2.16"
+        },
+        {
+          "version": "2025-10-31",
+          "identifier": {
+            "id": "922-VIII",
+            "legalName": "Закон України \"Про публічні закупівлі\"",
+            "uri": "https://zakon.rada.gov.ua/laws/show/922-19#n1483"
+          },
+          "type": "NATIONAL_LEGISLATION",
+          "article": "27"
+        }
+      ],
+      "requirementGroups": [
+        {
+          "id": "001c9393fe694f80b758d40f47ef75fe",
+          "description": "При застосуванні забезпечення від банку, страхової компанії чи іншої установи підтверджується, що:",
+          "requirements": [
+            {
+              "id": "a7243f9f5d0a42f4b2b7b7304a425009",
+              "title": "Вид забезпечення",
+              "dataType": "string",
+              "eligibleEvidences": [
+                {
+                  "title": "Документ, що підтверджує надання забезпечення (гарантія, договір страхування тощо)",
+                  "description": "Забезпечення виконання договору про закупівлю повинно відповідати вимогам, що викладені у Додатку 5 до оголошення про проведення допорогової закупівлі та Додатку 3 до оголошення про проведення допорогової закупівлі",
+                  "type": "document",
+                  "id": "a65d88d050d54a77b630d55ae7f6dcc9"
+                }
+              ],
+              "status": "active",
+              "expectedValues": [
+                "Банківська гарантія"
+              ],
+              "expectedMinItems": 1,
+              "expectedMaxItems": 1,
+              "datePublished": "2026-12-07T12:32:55.973106+02:00"
+            },
+            {
+              "id": "a97fd4f30c9f46579d00cbd64c8275c6",
+              "title": "Розмір забезпечення, % від вартості Договору про закупівлю",
+              "dataType": "number",
+              "status": "active",
+              "unit": {
+                "code": "P1",
+                "name": "відсоток"
+              },
+              "expectedValue": 5,
+              "datePublished": "2026-12-07T12:32:55.973106+02:00"
+            },
+            {
+              "id": "7be5bff51bd244578ef0f0c410b62e49",
+              "title": "Строк дії забезпечення після закінчення строку дії Договору про закупівлю, календарних днів",
+              "dataType": "integer",
+              "status": "active",
+              "unit": {
+                "code": "DAY",
+                "name": "день"
+              },
+              "expectedValue": 30,
+              "datePublished": "2026-12-07T12:32:55.973106+02:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "77878dbbf4184a5cae389e4c51266ae4",
+      "description": "Наявність документально підтвердженого досвіду виконання аналогічного (аналогічних) за предметом закупівлі договору (договорів)",
+      "source": "tenderer",
+      "relatesTo": "lot",
+      "relatedItem": "01fa6b4f91d64707ac9e8439628b51e9",
+      "classification": {
+        "scheme": "LAW922",
+        "id": "CRITERION.SELECTION.TECHNICAL_PROFESSIONAL_ABILITY.REFERENCES.WORKS_PERFORMANCE"
+      },
+      "title": "Наявність досвіду виконання аналогічного договору",
+      "legislation": [
+        {
+          "version": "2025-10-31",
+          "identifier": {
+            "id": "922-VIII",
+            "legalName": "Закон України \"Про публічні закупівлі\"",
+            "uri": "https://zakon.rada.gov.ua/laws/show/922-19#n1250"
+          },
+          "type": "NATIONAL_LEGISLATION",
+          "article": "16.2.3"
+        }
+      ],
+      "requirementGroups": [
+        {
+          "id": "739ee48be25a42c897c74a8b9c3fa0dd",
+          "description": "Підтверджується, що",
+          "requirements": [
+            {
+              "id": "e66d5d55a6094c798eaa3984f7a49b9e",
+              "title": "Лист учасника, в якому зазначається інформація про досвід виконання Учасником аналогічного за предметом закупівлі договору з наданням скан-копії експертного звіту (позитивного) експертної організації. (п. 3.1. розділу І Додатку 1 до оголошення)",
+              "dataType": "boolean",
+              "eligibleEvidences": [
+                {
+                  "title": "Лист учасника, в якому зазначається інформація про досвід виконання Учасником аналогічного за предметом закупівлі договору з наданням скан-копії експертного звіту (позитивного) експертної організації. (п. 3.1. розділу І Додатку 1 до оголошення)",
+                  "description": "3.1. Оригінал та/або електронна копія та/або сканована копія листа учасника, в якому зазначається інформація про досвід виконання Учасником аналогічного1) за предметом закупівлі договору з наданням скан-копії експертного звіту (позитивного) експертної організації.2)  1) Під аналогічним договором слід розуміти договір на виконання проектних та/або проектно-вишукувальних робіт з будівництва (нове будівництво, або реконструкція, або капітальний ремонт) об’єкту/-ів, класу наслідків не нижче СС3. 2)Така копія повинна містити усі обов’язкові додатки. При цьому така копія може надаватись: - без зазначення вартісних показників чи інших даних, які можуть бути визначені Учасником як комерційна таємниця; - без персональних даних (у відповідності до вимог Закону України «Про захист персональних даних»), які можуть бути належним чином заретушовані.",
+                  "type": "document",
+                  "id": "dd38c87a233a46b19873b443c30a8113"
+                }
+              ],
+              "status": "active",
+              "expectedValue": true,
+              "datePublished": "2026-12-07T12:32:55.973106+02:00"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-21T11:30:44.106324+02:00",
+  "dateModified": "2026-12-22T17:39:12.221873+02:00",
+  "dateCreated": "2026-12-07T12:32:53.920250+02:00",
+  "tenderID": "UA-2026-12-07-007598-a",
+  "documents": [
+    {
+      "confidentiality": "public",
+      "documentType": "biddingDocuments",
+      "id": "97f96f11fef545b3836a0f35f70e5cfd",
+      "datePublished": "2026-12-07T12:32:55.857439+02:00",
+      "hash": "md5:15fe9e5357832696c0783ee943fbd4d5",
+      "title": "26-07-4034 КК_Додаток 1.docx",
+      "format": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "url": "https://public-docs.prozorro.gov.ua/get/db597a7aabdf44c6870deade33d615fd?Signature=XB2k0qXWlQjeQhEKqfJrAYOTVSqUenWSQosrwX%2BZj2WP%2BirhoOnBQhHf3YuR81l8kQtst16s7KxWWEnjZTt3CA%3D%3D&KeyID=52462340",
+      "documentOf": "tender",
+      "dateModified": "2026-12-07T12:32:55.857439+02:00",
+      "author": "tender_owner",
+      "language": "uk"
+    },
+    {
+      "confidentiality": "public",
+      "documentType": "biddingDocuments",
+      "id": "4e61f4c685604a7e9233aa2bb16c7267",
+      "datePublished": "2026-12-07T12:32:55.857439+02:00",
+      "hash": "md5:5a8ef89b87ed570aeba08c587df0c2ef",
+      "title": "26-07-4034 КК_Додаток 2 .docx",
+      "format": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "url": "https://public-docs.prozorro.gov.ua/get/4c0b4c4c870741bfa419a2843c30f913?Signature=Oo2SWnzb9XRjelEFE9L2kTw8BTaXxiNRlFW35Ry6W%2BuliMKdNLspOlyc3j92G2xrrOWXIs7NfiJ8uVqAzSvpAQ%3D%3D&KeyID=52462340",
+      "documentOf": "tender",
+      "dateModified": "2026-12-07T12:32:55.857439+02:00",
+      "author": "tender_owner",
+      "language": "uk"
+    },
+    {
+      "confidentiality": "public",
+      "documentType": "contractProforma",
+      "id": "5d015dbb7dbd484b8faf27a363f08086",
+      "datePublished": "2026-12-07T12:32:55.857439+02:00",
+      "hash": "md5:45da44d4cb42235fa8fb7f22cc69f0e6",
+      "title": "26-07-4034 КК_Додаток 3 проект Договору.docx",
+      "format": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "url": "https://public-docs.prozorro.gov.ua/get/da6d1be69a9f4d0cb6ac03be25c90354?Signature=a1d%2B5%2BcNeZcioLTrQI%2FcLvkXTATSsJC2f9Ae5CI3gqqXLavnh3aCgTJpQVH4Ufuf14w%2F%2FmFjjXpQq75xOWjgBA%3D%3D&KeyID=52462340",
+      "documentOf": "tender",
+      "dateModified": "2026-12-07T12:32:55.857439+02:00",
+      "author": "tender_owner",
+      "language": "uk"
+    },
+    {
+      "confidentiality": "public",
+      "documentType": "biddingDocuments",
+      "id": "00d9e17bd4ee4f0b974bca48e63b58bd",
+      "datePublished": "2026-12-07T12:32:55.857439+02:00",
+      "hash": "md5:0c9c459fe789c810754e87614824eb95",
+      "title": "26-07-4034 КК_Додаток 5 вимоги до забезпечення виконання договору.docx",
+      "format": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "url": "https://public-docs.prozorro.gov.ua/get/e2bf7425de03441cb35b7b68ce7f81bc?Signature=4uGwDff1Fr9Gz0EXLE4e6AT0%2FgBsXaLdNTtPsQmvNRKRgeM%2BNCCv6RMU1C%2B%2F6Dc9sZ9tzYrT%2B6657htcdx4jBg%3D%3D&KeyID=52462340",
+      "documentOf": "tender",
+      "dateModified": "2026-12-07T12:32:55.857439+02:00",
+      "author": "tender_owner",
+      "language": "uk"
+    },
+    {
+      "confidentiality": "public",
+      "documentType": "biddingDocuments",
+      "id": "0c18305a5cef4d1a9e49a1dd56c19d54",
+      "datePublished": "2026-12-07T12:32:55.857439+02:00",
+      "hash": "md5:6ce3f7a1fd7fa4f508ad9d7362fb56be",
+      "title": "26-07-4034_КК_Оголошення.docx",
+      "format": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "url": "https://public-docs.prozorro.gov.ua/get/4225bef251b94e3598a084b59c6f5b65?Signature=QiJMIS6HIyX9q1xAUB%2Fr3RRKmNpMHBBiSuHGtwueK99g4G88oIBV5PgS3iyUHL7x5zq2lKS1svtdnH%2BNC4JdCw%3D%3D&KeyID=52462340",
+      "documentOf": "tender",
+      "dateModified": "2026-12-07T12:32:55.857439+02:00",
+      "author": "tender_owner",
+      "language": "uk"
+    },
+    {
+      "confidentiality": "public",
+      "documentType": "biddingDocuments",
+      "id": "3d23db5bd3fe46e8b6e7e95072d4d6f4",
+      "datePublished": "2026-12-07T12:32:55.857439+02:00",
+      "hash": "md5:6fd9cc56636444a16621fa396912a9a1",
+      "title": "Додаток 4_ВІДОМОСТІ ПРО ДІЛОВОГО ПАРТНЕРА.docx",
+      "format": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "url": "https://public-docs.prozorro.gov.ua/get/6645a0c899ac44d5a0276eac78b07f12?Signature=v%2B0fgg5H2Mtzzd3k0KqVU2NjnaYcBSRCUD6P%2B5qqZRgQLVNfJSFEBPQoPCtYpYUr5TbI6UuOK2jz%2F45oe2roDw%3D%3D&KeyID=52462340",
+      "documentOf": "tender",
+      "dateModified": "2026-12-07T12:32:55.857439+02:00",
+      "author": "tender_owner",
+      "language": "uk"
+    },
+    {
+      "confidentiality": "public",
+      "documentType": "notice",
+      "id": "fbd57d626b3c40e7a784665b3341fbbe",
+      "datePublished": "2026-12-07T12:33:08.765934+02:00",
+      "hash": "md5:90d96b4b37aac6573dd58fbe8e25af4c",
+      "title": "sign.p7s",
+      "format": "application/pkcs7-signature",
+      "url": "https://public-docs.prozorro.gov.ua/get/413d3886ec444a9d953523ec102701b4?Signature=NTTOKSgiQbpLObtGcthNg9VrI7rLH9b16LHpNXsQhbwMwmBu50EGIuldkMAYJjhqnMyL%2Fcpx9TB%2BNgfz%2FiapDA%3D%3D&KeyID=52462340",
+      "documentOf": "tender",
+      "dateModified": "2026-12-07T12:33:08.765934+02:00",
+      "author": "tender_owner",
+      "language": "uk"
+    }
+  ],
+  "status": "active.awarded",
+  "owner": "it.ua",
+  "title": "Проектно-вишукувальні роботи по об’єкту: «Реконструкція системи оливопостачання на компресорній станції в Полтавському районі Полтавської області» (Стадії «Проект» та «Робоча документація») (Будівельні роботи та поточний ремонт)",
+  "mainProcurementCategory": "works",
+  "procurementMethod": "open",
+  "plans": [
+    {
+      "id": "c9e3f05f52c34363878e4f64c575131a"
+    }
+  ],
+  "contractChangeRationaleTypes": {
+    "durationExtension": {
+      "description_en": "Extension of the period of the procurement contract duration and the term of obligations fulfilment regarding the transfer of goods, implementation of works and provision of services in case of documented objective circumstances that led to such extension, including circumstances of force majeure, delays in funding of procuring entitys expenditures, provided that such changes will not increase the sum of money specified in the procurement contract",
+      "title_en": "Clause 4, Part 5, Article 41",
+      "description_uk": "Продовження строку дії договору про закупівлю та строку виконання зобов’язань щодо передачі товару, виконання робіт, надання послуг у разі виникнення документально підтверджених об’єктивних обставин, що спричинили таке продовження, у тому числі обставин непереборної сили, затримки фінансування витрат замовника, за умови що такі зміни не призведуть до збільшення суми, визначеної в договорі про закупівлю",
+      "title_uk": "Пункт 4 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "fiscalYearExtension": {
+      "description_en": "Еffect of the procurement contract may be extended for a period sufficient for conduction of the procurement procedure/simplified procurement at the beginning of the next year in volume that does not exceed 20% of the sum specified in the initial procurement contract concluded in the previous year, if expenditures for achieving this goal are approved in the prescribed manner",
+      "title_en": "Part 6 of Article 41",
+      "description_uk": "Дія договору про закупівлю може бути продовжена на строк, достатній для проведення процедури закупівлі/спрощеної закупівлі на початку наступного року в обсязі, що не перевищує 20 відсотків суми, визначеної в початковому договорі про закупівлю, укладеному в попередньому році, якщо видатки на досягнення цієї цілі затверджено в установленому порядку",
+      "title_uk": "Частина 6 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "priceClarification": {
+      "description_en": "Drawing up a contract price, specified in accordance with the approved project documentation for the purchase contract, specified in paragraph three of part one of this article",
+      "title_en": "Clause 2, Part 7, Article 41",
+      "description_uk": "Складання договірної ціни, уточненої відповідно до затвердженої проектної документації до договору про закупівлю, зазначеного в абзаці третьому частини першої цієї статті",
+      "title_uk": "Пункт 2 частини 7 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "itemPriceVariation": {
+      "description_en": "An increase in the price per unit of goods by up to 10 percent in proportion to the increase in the market price of such goods in the event of fluctuations in the market price of such goods, provided that such a change does not lead to an increase in the amount specified in the procurement contract; - no more than once every 90 days from the date of signing the procurement contract/making changes to such a contract regarding an increase in the price per unit of goods. The restriction on the timing of changes in the price per unit of goods does not apply in cases of changes in the terms of the contract for the procurement of gasoline and diesel fuel, natural gas, and electricity",
+      "title_en": "Clause 2, Part 5, Article 41",
+      "description_uk": "Збільшення ціни за одиницю товару до 10 відсотків пропорційно збільшенню ціни такого товару на ринку у разі коливання ціни такого товару на ринку за умови, що така зміна не призведе до збільшення суми, визначеної в договорі про закупівлю, - не частіше ніж один раз на 90 днів з моменту підписання договору про закупівлю/внесення змін до такого договору щодо збільшення ціни за одиницю товару. Обмеження щодо строків зміни ціни за одиницю товару не застосовується у випадках зміни умов договору про закупівлю бензину та дизельного пального, природного газу та електричної енергії",
+      "title_uk": "Пункт 2 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "priceReduction": {
+      "description_en": "Аpproval of price changes in the procurement contract in the direction of reduction (without changing the quantity (volume) and quality of goods, works and services), including in case of fluctuations in the price of goods on the market",
+      "title_en": "Clause 5, Part 5, Article 41",
+      "description_uk": "Погодження зміни ціни в договорі про закупівлю в бік зменшення (без зміни кількості (обсягу) та якості товарів, робіт і послуг), у тому числі у разі коливання ціни товару на ринку",
+      "title_uk": "Пункт 5 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "qualityImprovement": {
+      "description_en": "Іmprovement of the item's quality, provided that such improvement will not increase the sum of money specified in the procurement contract",
+      "title_en": "Clause 3, Part 5, Article 41",
+      "description_uk": "Покращення якості предмета закупівлі, за умови що таке покращення не призведе до збільшення суми, визначеної в договорі про закупівлю",
+      "title_uk": "Пункт 3 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "taxRate": {
+      "description_en": "Changes in the price in the purchase contract due to changes in tax and duty rates and/or changes in the conditions for granting tax benefits - in proportion to the change in such rates and/or tax benefits",
+      "title_en": "Clause 6, Part 5, Article 41",
+      "description_uk": "Зміни ціни в договорі про закупівлю у зв’язку зі зміною ставок податків і зборів та/або зміною умов щодо надання пільг з оподаткування - пропорційно до зміни таких ставок та/або пільг з оподаткування",
+      "title_uk": "Пункт 6 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "thirdParty": {
+      "description_en": "Changes in the consumer price index established in accordance with the legislation by state statistics bodies, changes in foreign currency exchange rates, changes in stock market quotes or Platts, ARGUS indicators of regulated prices (tariffs) and standards applied in the procurement contract, if the procurement contract establishes the procedure for changing the price",
+      "title_en": "Clause 7, Part 5, Article 41",
+      "description_uk": "Зміни встановленого згідно із законодавством органами державної статистики індексу споживчих цін, зміни курсу іноземної валюти, зміни біржових котирувань або показників Platts, ARGUS регульованих цін (тарифів) і нормативів, що застосовуються в договорі про закупівлю, у разі встановлення в договорі про закупівлю порядку зміни ціни",
+      "title_uk": "Пункт 7 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "volumeCuts": {
+      "description_en": "Reduction of the procurement's volume, particularly taking into account the actual expenditures of the procuring entity",
+      "title_en": "Clause 1, Part 5, Article 41",
+      "description_uk": "Зменшення обсягів закупівлі, зокрема з урахуванням фактичного обсягу видатків замовника",
+      "title_uk": "Пункт 1 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    }
+  },
+  "milestones": [
+    {
+      "id": "77cda4118e8848608e1c9989a21215a9",
+      "title": "executionOfWorks",
+      "type": "financing",
+      "code": "postpayment",
+      "percentage": 100.0,
+      "duration": {
+        "days": 30,
+        "type": "calendar"
+      },
+      "sequenceNumber": 1,
+      "relatedLot": "01fa6b4f91d64707ac9e8439628b51e9"
+    },
+    {
+      "id": "44701ec716ef45dfa1e10f73770d6eaf",
+      "title": "signingTheContract",
+      "type": "delivery",
+      "code": "standard",
+      "percentage": 100.0,
+      "duration": {
+        "days": 415,
+        "type": "calendar"
+      },
+      "sequenceNumber": 2,
+      "relatedLot": "01fa6b4f91d64707ac9e8439628b51e9"
+    }
+  ],
+  "submissionMethod": "electronicAuction",
+  "enquiryPeriod": {
+    "startDate": "2026-12-07T12:32:53.920250+02:00",
+    "endDate": "2026-12-11T13:00:00+02:00",
+    "clarificationsUntil": "2026-12-15T00:00:00+02:00"
+  },
+  "tenderPeriod": {
+    "startDate": "2026-12-14T13:00:00+02:00",
+    "endDate": "2026-12-17T00:00:00+02:00"
+  },
+  "items": [
+    {
+      "id": "c3c6633734fd4f56bf5341c7eabd69e6",
+      "description": "Проектно-вишукувальні роботи по об’єкту: «Реконструкція системи оливопостачання на компресорній станції в Полтавському районі Полтавської області» (Стадії «Проект» та «Робоча документація»)",
+      "unit": {
+        "name": "робота",
+        "code": "E51"
+      },
+      "quantity": 1.0,
+      "classification": {
+        "description": "Будівельні роботи та поточний ремонт",
+        "scheme": "ДК021",
+        "id": "45000000-7"
+      },
+      "deliveryDate": {
+        "endDate": "2028-03-16T00:00:00+02:00"
+      },
+      "deliveryAddress": {
+        "locality": "Відповідно до документації",
+        "countryName": "Україна"
+      },
+      "relatedLot": "01fa6b4f91d64707ac9e8439628b51e9"
+    }
+  ],
+  "procurementMethodType": "belowThreshold",
+  "awardCriteria": "lowestCost",
+  "procuringEntity": {
+    "name": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"ОПЕРАТОР ГАЗОТРАНСПОРТНОЇ СИСТЕМИ УКРАЇНИ\"",
+    "identifier": {
+      "scheme": "UA-EDR",
+      "id": "42795490",
+      "legalName": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"ОПЕРАТОР ГАЗОТРАНСПОРТНОЇ СИСТЕМИ УКРАЇНИ\"",
+      "uri": "https://tsoua.com/"
+    },
+    "address": {
+      "countryName": "Україна"
+    },
+    "contactPoint": {
+      "name": "Страшинський Віктор Анатолійович",
+      "email": "STRASHYNSKIY-VA@TSOUA.COM",
+      "telephone": "380442397844"
+    },
+    "kind": "special"
+  },
+  "value": {
+    "currency": "UAH",
+    "valueAddedTaxIncluded": false,
+    "amount": 3826666.0
+  },
+  "lots": [
+    {
+      "title": "Проектно-вишукувальні роботи по об’єкту: «Реконструкція системи оливопостачання на компресорній станції в Полтавському районі Полтавської області» (Стадії «Проект» та «Робоча документація») (Будівельні роботи та поточний ремонт)",
+      "status": "active",
+      "id": "01fa6b4f91d64707ac9e8439628b51e9",
+      "date": "2026-12-07T12:32:53.920250+02:00",
+      "value": {
+        "currency": "UAH",
+        "valueAddedTaxIncluded": false,
+        "amount": 3826666.0
+      },
+      "minimalStep": {
+        "currency": "UAH",
+        "valueAddedTaxIncluded": false,
+        "amount": 38266.66
+      }
+    }
+  ],
+  "noticePublicationDate": "2026-12-07T12:33:11.137259+02:00",
+  "bids": [
+    {
+      "requirementResponses": [
+        {
+          "requirement": {
+            "id": "cf9e87f8d0394110bbf6dc4af6c22610",
+            "title": "Учасник закупівлі, разом із залученими спроможностями субпідрядника/співвиконавця (за наявності), відповідає кваліфікаційним критеріям відповідно до частини третьої статті 16 Закону України від 25.12.2015 № 922-VIII \"Про публічні закупівлі\""
+          },
+          "value": true,
+          "id": "cf9e87f8d0394110bbf6dc4af6c22610",
+          "classification": {
+            "scheme": "LAW922",
+            "id": "CRITERION.SELECTION.TECHNICAL_PROFESSIONAL_ABILITY.MANAGEMENT.SUBCONTRACTING_PROPORTION"
+          }
+        },
+        {
+          "requirement": {
+            "id": "a7243f9f5d0a42f4b2b7b7304a425009",
+            "title": "Вид забезпечення"
+          },
+          "values": [
+            "Банківська гарантія"
+          ],
+          "id": "a7243f9f5d0a42f4b2b7b7304a425009",
+          "classification": {
+            "scheme": "LAW922",
+            "id": "CRITERION.OTHER.CONTRACT.GUARANTEE"
+          }
+        },
+        {
+          "requirement": {
+            "id": "a97fd4f30c9f46579d00cbd64c8275c6",
+            "title": "Розмір забезпечення, % від вартості Договору про закупівлю"
+          },
+          "value": 5,
+          "id": "a97fd4f30c9f46579d00cbd64c8275c6",
+          "unit": {
+            "code": "P1",
+            "name": "відсоток"
+          },
+          "classification": {
+            "scheme": "LAW922",
+            "id": "CRITERION.OTHER.CONTRACT.GUARANTEE"
+          }
+        },
+        {
+          "requirement": {
+            "id": "7be5bff51bd244578ef0f0c410b62e49",
+            "title": "Строк дії забезпечення після закінчення строку дії Договору про закупівлю, календарних днів"
+          },
+          "value": 30,
+          "id": "7be5bff51bd244578ef0f0c410b62e49",
+          "unit": {
+            "code": "DAY",
+            "name": "день"
+          },
+          "classification": {
+            "scheme": "LAW922",
+            "id": "CRITERION.OTHER.CONTRACT.GUARANTEE"
+          }
+        },
+        {
+          "requirement": {
+            "id": "e66d5d55a6094c798eaa3984f7a49b9e",
+            "title": "Лист учасника, в якому зазначається інформація про досвід виконання Учасником аналогічного за предметом закупівлі договору з наданням скан-копії експертного звіту (позитивного) експертної організації. (п. 3.1. розділу І Додатку 1 до оголошення)"
+          },
+          "evidences": [
+            {
+              "title": "Лист учасника, в якому зазначається інформація про досвід виконання Учасником аналогічного за предметом закупівлі договору з наданням скан-копії експертного звіту (позитивного) експертної організації. (п. 3.1. розділу І Додатку 1 до оголошення)",
+              "type": "document",
+              "relatedDocument": {
+                "id": "4f7ec6be44d346e596d7b6986be2851e",
+                "title": "3.1. Довідка про аналогічний договір.PDF.asice.zip"
+              },
+              "id": "dd38c87a233a46b19873b443c30a8113"
+            }
+          ],
+          "value": true,
+          "id": "e66d5d55a6094c798eaa3984f7a49b9e",
+          "classification": {
+            "scheme": "LAW922",
+            "id": "CRITERION.SELECTION.TECHNICAL_PROFESSIONAL_ABILITY.REFERENCES.WORKS_PERFORMANCE"
+          }
+        }
+      ],
+      "items": [
+        {
+          "id": "c3c6633734fd4f56bf5341c7eabd69e6",
+          "description": "Проектно-вишукувальні роботи по об’єкту: «Реконструкція системи оливопостачання на компресорній станції в Полтавському районі Полтавської області» (Стадії «Проект» та «Робоча документація»)",
+          "unit": {
+            "name": "робота",
+            "code": "E51"
+          },
+          "quantity": 1.0,
+          "relatedLot": "01fa6b4f91d64707ac9e8439628b51e9"
+        }
+      ],
+      "lotValues": [
+        {
+          "value": {
+            "amount": 3234000.0,
+            "currency": "UAH",
+            "valueAddedTaxIncluded": false
+          },
+          "relatedLot": "01fa6b4f91d64707ac9e8439628b51e9",
+          "subcontractingDetails": "Інформація про субпідрядника в додатку 2.1. тендерної пропозиції",
+          "status": "active",
+          "date": "2026-12-15T10:05:14.319827+02:00",
+          "initialValue": {
+            "amount": 3234000.0,
+            "currency": "UAH",
+            "valueAddedTaxIncluded": false
+          }
+        }
+      ],
+      "tenderers": [
+        {
+          "name": "АТ \"ІВП \"ВНІПІТРАНСГАЗ\"",
+          "identifier": {
+            "scheme": "UA-EDR",
+            "id": "00158652",
+            "legalName": "АТ \"ІВП \"ВНІПІТРАНСГАЗ\""
+          },
+          "address": {
+            "streetAddress": "вул.Коноплянська 16-Б",
+            "locality": "місто Київ",
+            "region": "м. Київ",
+            "postalCode": "04074",
+            "countryName": "Україна"
+          },
+          "contactPoint": {
+            "name": "Кальян Віктор Ілліч",
+            "name_en": "  ",
+            "name_ru": "  ",
+            "email": "kalian@vtg.com.ua",
+            "telephone": "+380445868066"
+          },
+          "scale": "mid",
+          "signerInfo": {
+            "name": "Кабан Євген Петрович",
+            "email": "vtg@vtg.com.ua",
+            "telephone": "+380985013637",
+            "iban": "UA593003350000000026006383611",
+            "position": "Голова правління",
+            "authorizedBy": "Статуту АТ \"ІВП \"ВНІПІТРАНСГАЗ\""
+          }
+        }
+      ],
+      "status": "active",
+      "id": "610c8656c32840a0aef2e4c323ee14e9",
+      "date": "2026-12-15T10:05:14.319827+02:00",
+      "documents": [
+        {
+          "confidentiality": "public",
+          "documentType": "technicalSpecifications",
+          "title_en": "1.1. Гарантійний лист Полтава.PDF.asice.zip",
+          "title_ru": "1.1. Гарантійний лист Полтава.PDF.asice.zip",
+          "description": "SHA1: b6d772878c8eb4994389d5d70e58de5ceec734c7",
+          "relatedItem": "01fa6b4f91d64707ac9e8439628b51e9",
+          "id": "d3d3ca65a9ab427a8fe1d3a0518593bd",
+          "datePublished": "2026-12-15T10:04:19.043117+02:00",
+          "hash": "md5:5b5b987adbd224f3a09a2e1c0e735f1c",
+          "title": "1.1. Гарантійний лист Полтава.PDF.asice.zip",
+          "format": "application/zip",
+          "url": "https://public-docs.prozorro.gov.ua/get/56f23f3fe4b94bc59510310780b034f3?Signature=fXbTzepDLvWvdLMhGr8FuZXIt7tf8pYGFNIID2T%2FofDOpWKcO7klxRF%2B9lyHbZCwbLpBXLnwyW2ZHQWRs2AKCw%3D%3D&KeyID=52462340",
+          "documentOf": "lot",
+          "dateModified": "2026-12-15T10:04:19.043117+02:00",
+          "language": "uk"
+        },
+        {
+          "confidentiality": "public",
+          "documentType": "eligibilityDocuments",
+          "title_en": "2.1. Інформація про субпідрядника.PDF.asice.zip",
+          "title_ru": "2.1. Інформація про субпідрядника.PDF.asice.zip",
+          "description": "SHA1: 83918cbe6262bc23acb2e1a542358562fb276218",
+          "relatedItem": "01fa6b4f91d64707ac9e8439628b51e9",
+          "id": "e6c899cc2aed41a085dc554e539ad6c6",
+          "datePublished": "2026-12-15T10:04:19.043117+02:00",
+          "hash": "md5:c3849d4e9f84e43443b6f7257f9d1fa8",
+          "title": "2.1. Інформація про субпідрядника.PDF.asice.zip",
+          "format": "application/zip",
+          "url": "https://public-docs.prozorro.gov.ua/get/9ae4122c369744dd829df8523fec056e?Signature=BMF3t4NPs68bQGP8xyFoKs%2Fn%2FVHe0TGQ9mw4PeKXIXK7Fyz7pb0QPySkVsl0o7BB%2BO2lQ2YB24zcfOmSJ6ZwDg%3D%3D&KeyID=52462340",
+          "documentOf": "lot",
+          "dateModified": "2026-12-15T10:04:19.043117+02:00",
+          "language": "uk"
+        },
+        {
+          "confidentiality": "public",
+          "documentType": "qualificationDocuments",
+          "title_en": "3.1. Довідка про аналогічний договір.PDF.asice.zip",
+          "title_ru": "3.1. Довідка про аналогічний договір.PDF.asice.zip",
+          "description": "SHA1: 09eb867623380e029d4afd7608a270f361ed841f",
+          "relatedItem": "01fa6b4f91d64707ac9e8439628b51e9",
+          "id": "4f7ec6be44d346e596d7b6986be2851e",
+          "datePublished": "2026-12-15T10:04:19.043117+02:00",
+          "hash": "md5:cf5890e9774506c2c2e15e46cbe994c1",
+          "title": "3.1. Довідка про аналогічний договір.PDF.asice.zip",
+          "format": "application/zip",
+          "url": "https://public-docs.prozorro.gov.ua/get/b091f1308ef14a04bb39cccfa8006695?Signature=z2z4gDad0tB59IeqfPhqYJQq5HlUCgssyZJLrwXV8ULk6kPxxgFGn6wdfHuyZ2%2BVB%2FGtGP1bPHUzkQuJzssuDA%3D%3D&KeyID=52462340",
+          "documentOf": "lot",
+          "dateModified": "2026-12-15T10:04:19.043117+02:00",
+          "language": "uk"
+        },
+        {
+          "confidentiality": "public",
+          "documentType": "qualificationDocuments",
+          "title_en": "3.1.1.Експертний звіт (висновок) Віньківці-Ялтушків.pdf.asice.zip",
+          "title_ru": "3.1.1.Експертний звіт (висновок) Віньківці-Ялтушків.pdf.asice.zip",
+          "description": "SHA1: c39cdec96344e008b19325ef5fe3ca61684f0f77",
+          "relatedItem": "01fa6b4f91d64707ac9e8439628b51e9",
+          "id": "da6d0b7b675b4a3ba9eccf594d7bb204",
+          "datePublished": "2026-12-15T10:04:19.043117+02:00",
+          "hash": "md5:5d8b79e824bd87f257d49c8be4cd5b22",
+          "title": "3.1.1.Експертний звіт (висновок) Віньківці-Ялтушків.pdf.asice.zip",
+          "format": "application/zip",
+          "url": "https://public-docs.prozorro.gov.ua/get/06cdeaa828d7478faa297d0c274ebe7b?Signature=9Zmr4lQYLeumTyP6Ygw85NfV19zDBnEuetldA9X78LEQHlHPjiXiR17%2FDxAgdmVIwRYiZgylF94%2BCeqk9mZeDA%3D%3D&KeyID=52462340",
+          "documentOf": "lot",
+          "dateModified": "2026-12-15T10:04:19.043117+02:00",
+          "language": "uk"
+        },
+        {
+          "confidentiality": "public",
+          "documentType": "qualificationDocuments",
+          "title_en": "3.1.2.Експертний звіт (висновок) проєкт.pdf.asice.zip",
+          "title_ru": "3.1.2.Експертний звіт (висновок) проєкт.pdf.asice.zip",
+          "description": "SHA1: 612c1c34d449d07b516a749f0ed8ad1f67379af1",
+          "relatedItem": "01fa6b4f91d64707ac9e8439628b51e9",
+          "id": "41f2e606e68c4db589371367c8832cfd",
+          "datePublished": "2026-12-15T10:04:19.043117+02:00",
+          "hash": "md5:4b9cf250271a761194fa8973f731853e",
+          "title": "3.1.2.Експертний звіт (висновок) проєкт.pdf.asice.zip",
+          "format": "application/zip",
+          "url": "https://public-docs.prozorro.gov.ua/get/5b8f6a415bee4d9f98c967d53fde6f5c?Signature=fZj1hr5btQSbc7qfSAm2dSSQ4NBO8H%2BZhHocLI7I3fBmLbMJXMDAWdVPqZAw6V9Mve4HZGUCtNL4rjrWvEFcAw%3D%3D&KeyID=52462340",
+          "documentOf": "lot",
+          "dateModified": "2026-12-15T10:04:19.043117+02:00",
+          "language": "uk"
+        },
+        {
+          "confidentiality": "public",
+          "documentType": "eligibilityDocuments",
+          "title_en": "4. Довідка про право підпису.PDF.asice.zip",
+          "title_ru": "4. Довідка про право підпису.PDF.asice.zip",
+          "description": "SHA1: e0b86989a5b541079e9a67274cd072619b935381",
+          "relatedItem": "01fa6b4f91d64707ac9e8439628b51e9",
+          "id": "2723fb1674a645b7a6c98c0671df61af",
+          "datePublished": "2026-12-15T10:04:19.043117+02:00",
+          "hash": "md5:d2d141674d881b3402a3f9e945f5ce9a",
+          "title": "4. Довідка про право підпису.PDF.asice.zip",
+          "format": "application/zip",
+          "url": "https://public-docs.prozorro.gov.ua/get/d7963d1fced541eaa5652a70735d01d5?Signature=dizLRmswE4ysd0QL3iJSbr6CBfxYtH3mCC%2BcBriZeGAPzgCqUpwXGVv2MOGmIGd1WTVqBLKq8TWyji48xChFDw%3D%3D&KeyID=52462340",
+          "documentOf": "lot",
+          "dateModified": "2026-12-15T10:04:19.043117+02:00",
+          "language": "uk"
+        },
+        {
+          "confidentiality": "public",
+          "documentType": "proposal",
+          "title_en": "sign.p7s",
+          "title_ru": "sign.p7s",
+          "description": "SHA1: 867032d655530f03fddfefda797c16d87e364dd2",
+          "id": "0a28bf520fcd46d78e7ab3eaf5a8c3d5",
+          "datePublished": "2026-12-15T10:05:14.145375+02:00",
+          "hash": "md5:c83d511d8a67bfc553a87a49e42a91ae",
+          "title": "sign.p7s",
+          "format": "application/pkcs7-signature",
+          "url": "https://public-docs.prozorro.gov.ua/get/936752d000564f36aebbc54ead706647?Signature=boDW45XitYGeWaETqZ3G8zI5RpsD%2FNxJllmbDUE8S5T3fDnkYI4A7RKsWW2RKDWhydMKrLmlC%2BacSOE7Uv16Ag%3D%3D&KeyID=52462340",
+          "documentOf": "tender",
+          "dateModified": "2026-12-15T10:05:14.145375+02:00",
+          "language": "uk"
+        },
+        {
+          "confidentiality": "public",
+          "documentType": "qualificationDocuments",
+          "title_en": "1.2.1.1.Наказ Кабан Є.П. 05.06.20 Голова правління.pdf.asice.zip",
+          "title_ru": "1.2.1.1.Наказ Кабан Є.П. 05.06.20 Голова правління.pdf.asice.zip",
+          "description": "SHA1: e66a42f589358818ba98e65dc296b55b3ae2c388",
+          "relatedItem": "01fa6b4f91d64707ac9e8439628b51e9",
+          "hash": "md5:2a71150f4c9c6941b5c77be854309afc",
+          "title": "1.2.1.1.Наказ Кабан Є.П. 05.06.20 Голова правління.pdf.asice.zip",
+          "format": "application/zip",
+          "url": "https://public-docs.prozorro.gov.ua/get/d778ed535da546459222de0ee140d3bb?Signature=rdeEl6PWHrvZBmsy5u6ZEVYBkVja31KYygHI7ocWLnPK9SUQtiEziDj7Gm01wMIqRs%2BRwQYBfo4H4o3plibCCQ%3D%3D&KeyID=52462340",
+          "documentOf": "lot",
+          "language": "uk",
+          "id": "49083d7b94474942bd2a6068952ba65f",
+          "datePublished": "2026-12-22T09:36:19.280504+02:00",
+          "dateModified": "2026-12-22T09:36:19.280504+02:00"
+        },
+        {
+          "confidentiality": "public",
+          "documentType": "qualificationDocuments",
+          "title_en": "1.2.1.1.Наказ Кабан Є.П. 05.06.20 Голова правління.pdf.asice.zip.p7s",
+          "title_ru": "1.2.1.1.Наказ Кабан Є.П. 05.06.20 Голова правління.pdf.asice.zip.p7s",
+          "description": "SHA1: 00ec750278046c5757852258db067b8e541f6de7",
+          "relatedItem": "01fa6b4f91d64707ac9e8439628b51e9",
+          "hash": "md5:21a9cca52c141b9dd147bc0f652fc7e4",
+          "title": "1.2.1.1.Наказ Кабан Є.П. 05.06.20 Голова правління.pdf.asice.zip.p7s",
+          "format": "application/pkcs7-signature",
+          "url": "https://public-docs.prozorro.gov.ua/get/ed17757eb8f7448fb43c56400acb7a77?Signature=Q6HwQQAZ7P8rUkA5WT92HcrenJqAys86w1seqys5zDqWVKgW960DK3wujBWeqjdCgqv6x7GrjIiICiwf20%2BbBw%3D%3D&KeyID=52462340",
+          "documentOf": "lot",
+          "language": "uk",
+          "id": "58cee0d887f949008f5560011dd064e1",
+          "datePublished": "2026-12-22T09:36:19.280504+02:00",
+          "dateModified": "2026-12-22T09:36:19.280504+02:00"
+        },
+        {
+          "confidentiality": "public",
+          "documentType": "qualificationDocuments",
+          "title_en": "1.2.1.2.Наказ Кабан Є.П. 01.06.23.pdf.asice.zip",
+          "title_ru": "1.2.1.2.Наказ Кабан Є.П. 01.06.23.pdf.asice.zip",
+          "description": "SHA1: e58866efd08edc6b657dbd264a6c03d875247541",
+          "relatedItem": "01fa6b4f91d64707ac9e8439628b51e9",
+          "hash": "md5:346e82d4ec2237e592b7403c64fc5cd2",
+          "title": "1.2.1.2.Наказ Кабан Є.П. 01.06.23.pdf.asice.zip",
+          "format": "application/zip",
+          "url": "https://public-docs.prozorro.gov.ua/get/66a3677785d243e18ac637785260f7f1?Signature=kaDGKiEicYXOMjyEVvkeNr9majhhkNDJ4iNhZGNWldEXwXsVFHFuraDLmqLScSO%2FdYcnJfWwzJXzu6hFeMoDDw%3D%3D&KeyID=52462340",
+          "documentOf": "lot",
+          "language": "uk",
+          "id": "8e055f3f4b8f4b0b90ff6eb3f3d9201d",
+          "datePublished": "2026-12-22T09:36:19.280504+02:00",
+          "dateModified": "2026-12-22T09:36:19.280504+02:00"
+        },
+        {
+          "confidentiality": "public",
+          "documentType": "qualificationDocuments",
+          "title_en": "1.2.1.2.Наказ Кабан Є.П. 01.06.23.pdf.asice.zip.p7s",
+          "title_ru": "1.2.1.2.Наказ Кабан Є.П. 01.06.23.pdf.asice.zip.p7s",
+          "description": "SHA1: 34cffdfcc5182e8bb6d14e92aee3f30ebd182f84",
+          "relatedItem": "01fa6b4f91d64707ac9e8439628b51e9",
+          "hash": "md5:dae779eb783d0d9e4211a21d8c50c664",
+          "title": "1.2.1.2.Наказ Кабан Є.П. 01.06.23.pdf.asice.zip.p7s",
+          "format": "application/pkcs7-signature",
+          "url": "https://public-docs.prozorro.gov.ua/get/59b70330b8494cc4989bc193d8bb349e?Signature=eOVTFFkneanwlDUpS%2FHOoKRnc5nZHW8HePvEJ64m5Gfbiw4hNFv2rr19iICs3WSAiEfss9T4J1AOvmFKPHxzBQ%3D%3D&KeyID=52462340",
+          "documentOf": "lot",
+          "language": "uk",
+          "id": "c7e3403af73a4ddeb33cae8c6f7545dc",
+          "datePublished": "2026-12-22T09:36:19.280504+02:00",
+          "dateModified": "2026-12-22T09:36:19.280504+02:00"
+        },
+        {
+          "confidentiality": "public",
+          "documentType": "qualificationDocuments",
+          "title_en": "1.2.1.3.Наказ №10-к про голову правління (1).PDF.asice.zip",
+          "title_ru": "1.2.1.3.Наказ _10-к про голову правління (1).PDF.asice.zip",
+          "description": "SHA1: 904cf9df086f7de0e8977541fd51cfbba72e2fd1",
+          "relatedItem": "01fa6b4f91d64707ac9e8439628b51e9",
+          "hash": "md5:be9de993a4fcfaf2601fbd314c8a72f1",
+          "title": "1.2.1.3.Наказ №10-к про голову правління (1).PDF.asice.zip",
+          "format": "application/zip",
+          "url": "https://public-docs.prozorro.gov.ua/get/0553aaccf61c44f0967d2ffe2024f673?Signature=gnd8CQ%2BV8oIUXXg8XiSNJSgIXIpSoS6zXxZiQPA38UkUGZhh7N1k3osed1Lyy0p5aVFRyVkzB%2FTt4c6%2FD2ARBg%3D%3D&KeyID=52462340",
+          "documentOf": "lot",
+          "language": "uk",
+          "id": "745cbf3f4cf74c1db9ca469e435dfd61",
+          "datePublished": "2026-12-22T09:36:19.280504+02:00",
+          "dateModified": "2026-12-22T09:36:19.280504+02:00"
+        },
+        {
+          "confidentiality": "public",
+          "documentType": "qualificationDocuments",
+          "title_en": "1.2.1.3.Наказ №10-к про голову правління (1).PDF.asice.zip.p7s",
+          "title_ru": "1.2.1.3.Наказ _10-к про голову правління (1).PDF.asice.zip.p7s",
+          "description": "SHA1: f7e7602ed5f345e638b4511fe700af2e3a2ec8c7",
+          "relatedItem": "01fa6b4f91d64707ac9e8439628b51e9",
+          "hash": "md5:621adaa9ee2fec336cc8bce71eb95daf",
+          "title": "1.2.1.3.Наказ №10-к про голову правління (1).PDF.asice.zip.p7s",
+          "format": "application/pkcs7-signature",
+          "url": "https://public-docs.prozorro.gov.ua/get/61b799672bf74943abb6c305f4ad87b1?Signature=f4HOYp17WjvCTClBWWP9Rp9t1INwXblBirWhy3P2K8Z1OPI3HLZkIOZxP%2FoCZE3sIQq6lEa2F6XMeRvnC2dTAA%3D%3D&KeyID=52462340",
+          "documentOf": "lot",
+          "language": "uk",
+          "id": "8ede60d5ce1743998ffe6fcfc5f860b9",
+          "datePublished": "2026-12-22T09:36:19.280504+02:00",
+          "dateModified": "2026-12-22T09:36:19.280504+02:00"
+        },
+        {
+          "confidentiality": "public",
+          "documentType": "qualificationDocuments",
+          "title_en": "1.2.1.4. 04 06 20_протокол зміна посадової особи.pdf.asice.zip",
+          "title_ru": "1.2.1.4. 04 06 20_протокол зміна посадової особи.pdf.asice.zip",
+          "description": "SHA1: 48d394e5cfc62e5a3bce6d1572b69d7a26dac74a",
+          "relatedItem": "01fa6b4f91d64707ac9e8439628b51e9",
+          "hash": "md5:2afb39967966df843dea82d4d5611963",
+          "title": "1.2.1.4. 04 06 20_протокол зміна посадової особи.pdf.asice.zip",
+          "format": "application/zip",
+          "url": "https://public-docs.prozorro.gov.ua/get/d40cc64a05d04678a8497b4e35632973?Signature=v2c5E1Yd2a5XZHkEjHGNTi7%2FnwNyRg9Q1ZISJr2eIJ%2FSU38dNjN6WTadga4TOsNoS4pVLmGovSNWI60xrjfEBw%3D%3D&KeyID=52462340",
+          "documentOf": "lot",
+          "language": "uk",
+          "id": "6be6deaa559f4569b616f39fc9010ad0",
+          "datePublished": "2026-12-22T09:36:19.280504+02:00",
+          "dateModified": "2026-12-22T09:36:19.280504+02:00"
+        },
+        {
+          "confidentiality": "public",
+          "documentType": "qualificationDocuments",
+          "title_en": "1.2.1.4. 04 06 20_протокол зміна посадової особи.pdf.asice.zip.p7s",
+          "title_ru": "1.2.1.4. 04 06 20_протокол зміна посадової особи.pdf.asice.zip.p7s",
+          "description": "SHA1: 2b5a48811c6fc5915502b00d3089f52b81bc4bd7",
+          "relatedItem": "01fa6b4f91d64707ac9e8439628b51e9",
+          "hash": "md5:e37c0b1d5f6de061472fb4ed7ea445a1",
+          "title": "1.2.1.4. 04 06 20_протокол зміна посадової особи.pdf.asice.zip.p7s",
+          "format": "application/pkcs7-signature",
+          "url": "https://public-docs.prozorro.gov.ua/get/6f954393ab044435b15f50a266f781fa?Signature=oInZBcGbjjJN1bI%2F8Ipx2m%2FjBn6Q1brf8T%2FZEqe%2FysM59ZXvVQmbZ4Rk8nOYvidV9RrzHIr9xX%2BuXnJPin34Aw%3D%3D&KeyID=52462340",
+          "documentOf": "lot",
+          "language": "uk",
+          "id": "f75744ded1a94b4db9c5d2d7687490ca",
+          "datePublished": "2026-12-22T09:36:19.280504+02:00",
+          "dateModified": "2026-12-22T09:36:19.280504+02:00"
+        },
+        {
+          "confidentiality": "public",
+          "documentType": "qualificationDocuments",
+          "title_en": "1.2.1.5.протокол НР_Кабан.pdf.asice.zip",
+          "title_ru": "1.2.1.5.протокол НР_Кабан.pdf.asice.zip",
+          "description": "SHA1: 4d564698a01ad30755bf463ce4ff02be7e82c095",
+          "relatedItem": "01fa6b4f91d64707ac9e8439628b51e9",
+          "hash": "md5:0a6fe07bae34064c08185b2fd3609c9b",
+          "title": "1.2.1.5.протокол НР_Кабан.pdf.asice.zip",
+          "format": "application/zip",
+          "url": "https://public-docs.prozorro.gov.ua/get/c6dea9a6bc0c4e67a6c8dfe687c14a0a?Signature=mo0BWs3gf2jfX%2B1OtK4gGgXvZc2FkDzW7DfZbyM86AOc07vURcHLwCRfbZKjzIyBTrrT0pMK9oH6XizMEI6qCg%3D%3D&KeyID=52462340",
+          "documentOf": "lot",
+          "language": "uk",
+          "id": "2c6ea6b3e42147ad836a3dac55842f12",
+          "datePublished": "2026-12-22T09:36:19.280504+02:00",
+          "dateModified": "2026-12-22T09:36:19.280504+02:00"
+        },
+        {
+          "confidentiality": "public",
+          "documentType": "qualificationDocuments",
+          "title_en": "1.2.1.5.протокол НР_Кабан.pdf.asice.zip.p7s",
+          "title_ru": "1.2.1.5.протокол НР_Кабан.pdf.asice.zip.p7s",
+          "description": "SHA1: 0896acd0e1b913fd88f10cb4902c8ab2948f488d",
+          "relatedItem": "01fa6b4f91d64707ac9e8439628b51e9",
+          "hash": "md5:10a8bfb194a0b0bb9266cecf6710807d",
+          "title": "1.2.1.5.протокол НР_Кабан.pdf.asice.zip.p7s",
+          "format": "application/pkcs7-signature",
+          "url": "https://public-docs.prozorro.gov.ua/get/419a4c5a43c54a2dbf9177163b7e75ce?Signature=z2lE0aQfGneL5Rp5L%2Bbyf66Net7D4ZtaKsRGN%2Fcml033JOSSElLoeG0wyPoEBc8bIJkynYFT9BcLU8KARXiiDQ%3D%3D&KeyID=52462340",
+          "documentOf": "lot",
+          "language": "uk",
+          "id": "f5269c8c9f664003b5a5303014fb77ac",
+          "datePublished": "2026-12-22T09:36:19.280504+02:00",
+          "dateModified": "2026-12-22T09:36:19.280504+02:00"
+        },
+        {
+          "confidentiality": "public",
+          "documentType": "qualificationDocuments",
+          "title_en": "1.2.1.6.Кабан_04 2026.pdf.asice.zip",
+          "title_ru": "1.2.1.6.Кабан_04 2026.pdf.asice.zip",
+          "description": "SHA1: 6bd095e128551cbb7e4e4b5d97232b26b0ca30da",
+          "relatedItem": "01fa6b4f91d64707ac9e8439628b51e9",
+          "hash": "md5:64867f71d404727fc06b06e033178c47",
+          "title": "1.2.1.6.Кабан_04 2026.pdf.asice.zip",
+          "format": "application/zip",
+          "url": "https://public-docs.prozorro.gov.ua/get/83375d5ec3304807b715b7f4308f7171?Signature=pZtBM7QfAVD0VfLE1hJ4zDHJfYt24In2plQ%2FIGjaifVmHBxc6vlL8Jc%2FXhpJ9b2xLLM3idSr8q8YT8Ia4BT1CQ%3D%3D&KeyID=52462340",
+          "documentOf": "lot",
+          "language": "uk",
+          "id": "a5b622cf9fc746f8bb59b2fd7eb1b071",
+          "datePublished": "2026-12-22T09:36:19.280504+02:00",
+          "dateModified": "2026-12-22T09:36:19.280504+02:00"
+        },
+        {
+          "confidentiality": "public",
+          "documentType": "qualificationDocuments",
+          "title_en": "1.2.1.6.Кабан_04 2026.pdf.asice.zip.p7s",
+          "title_ru": "1.2.1.6.Кабан_04 2026.pdf.asice.zip.p7s",
+          "description": "SHA1: 4bbc931dfdc707631625006782b5ade0853e9693",
+          "relatedItem": "01fa6b4f91d64707ac9e8439628b51e9",
+          "hash": "md5:2bdbcb7df2ebf554c1c6c7c469f1422d",
+          "title": "1.2.1.6.Кабан_04 2026.pdf.asice.zip.p7s",
+          "format": "application/pkcs7-signature",
+          "url": "https://public-docs.prozorro.gov.ua/get/4f4c03de3c1244a587744c8c77f3c8c8?Signature=JLtMwtpAyYJObfzUsgUKyP3Ev0PDo%2Fw%2Bjn704oKavzpfV87kHY4ctYr0MJjbJkHXkayllR6ZnGYkp1a6XuhbAg%3D%3D&KeyID=52462340",
+          "documentOf": "lot",
+          "language": "uk",
+          "id": "c5a0b5ffefd44693a5734d7c4124d8c8",
+          "datePublished": "2026-12-22T09:36:19.280504+02:00",
+          "dateModified": "2026-12-22T09:36:19.280504+02:00"
+        },
+        {
+          "confidentiality": "public",
+          "documentType": "qualificationDocuments",
+          "title_en": "2. Право підпису Полтава.PDF.asice.zip",
+          "title_ru": "2. Право підпису Полтава.PDF.asice.zip",
+          "description": "SHA1: 7badae012bce7bb4bbfb1d47337e22d3fdec4da8",
+          "relatedItem": "01fa6b4f91d64707ac9e8439628b51e9",
+          "hash": "md5:57258dcaac2d24639a84e5d06804a6d6",
+          "title": "2. Право підпису Полтава.PDF.asice.zip",
+          "format": "application/zip",
+          "url": "https://public-docs.prozorro.gov.ua/get/fd68e2b11797481fbc17abc730f5bee1?Signature=YcoCvNNJxahswwc0IWW9W9SlhwOFma%2B0L7A2w3Skp49sV9rCAQsV%2FfsBUfskGPTgTDDf4QKGBp3spXXkSxQyCQ%3D%3D&KeyID=52462340",
+          "documentOf": "lot",
+          "language": "uk",
+          "id": "bb404289d0ba4d2b92d6048af5d75554",
+          "datePublished": "2026-12-22T09:36:19.280504+02:00",
+          "dateModified": "2026-12-22T09:36:19.280504+02:00"
+        },
+        {
+          "confidentiality": "public",
+          "documentType": "qualificationDocuments",
+          "title_en": "2. Право підпису Полтава.PDF.asice.zip.p7s",
+          "title_ru": "2. Право підпису Полтава.PDF.asice.zip.p7s",
+          "description": "SHA1: 70155007de18b0fdbce3dae0557afb13c0039b83",
+          "relatedItem": "01fa6b4f91d64707ac9e8439628b51e9",
+          "hash": "md5:ae6c6104acd3bdad2815a746a0cdbef4",
+          "title": "2. Право підпису Полтава.PDF.asice.zip.p7s",
+          "format": "application/pkcs7-signature",
+          "url": "https://public-docs.prozorro.gov.ua/get/a34b2317a57843309adedd22bf655284?Signature=Qk42Cv71mQbCWcbc7FpERbhi8HSElTWlmjyqduklYgen5Wb2ici9TVUCo2jWiX4BCW8CLuUf9kZamrHIbbPSCA%3D%3D&KeyID=52462340",
+          "documentOf": "lot",
+          "language": "uk",
+          "id": "ebb95b45e4b946a2a423f4d889d994b8",
+          "datePublished": "2026-12-22T09:36:19.280504+02:00",
+          "dateModified": "2026-12-22T09:36:19.280504+02:00"
+        },
+        {
+          "confidentiality": "public",
+          "documentType": "qualificationDocuments",
+          "title_en": "2.2.Статут ВТГ_2023.pdf.asice.zip",
+          "title_ru": "2.2.Статут ВТГ_2023.pdf.asice.zip",
+          "description": "SHA1: 0eaf9fb734d9986d1812da64ce16d263a82138dd",
+          "relatedItem": "01fa6b4f91d64707ac9e8439628b51e9",
+          "hash": "md5:c8b6c44b6c0e095b9a299f1f191f2bb7",
+          "title": "2.2.Статут ВТГ_2023.pdf.asice.zip",
+          "format": "application/zip",
+          "url": "https://public-docs.prozorro.gov.ua/get/c07024cc547d435c9e3131ae9278d688?Signature=o1P9JjgIBR7wjIcfOJ%2FL3s1jAoc5tTac6T3eSqNLptZ4%2Biva0JdoEG8mfjjpRJzIBu6KIAQDRkgPoRAqKeF0CA%3D%3D&KeyID=52462340",
+          "documentOf": "lot",
+          "language": "uk",
+          "id": "06baea396d18437ead603796c9fec6b1",
+          "datePublished": "2026-12-22T09:36:19.280504+02:00",
+          "dateModified": "2026-12-22T09:36:19.280504+02:00"
+        },
+        {
+          "confidentiality": "public",
+          "documentType": "qualificationDocuments",
+          "title_en": "2.2.Статут ВТГ_2023.pdf.asice.zip.p7s",
+          "title_ru": "2.2.Статут ВТГ_2023.pdf.asice.zip.p7s",
+          "description": "SHA1: 2e70f72bee97aeb631f9dc5bb946618c7eda84d6",
+          "relatedItem": "01fa6b4f91d64707ac9e8439628b51e9",
+          "hash": "md5:2ab535259e3c8715d0b8d901696eb46b",
+          "title": "2.2.Статут ВТГ_2023.pdf.asice.zip.p7s",
+          "format": "application/pkcs7-signature",
+          "url": "https://public-docs.prozorro.gov.ua/get/9d1439c3b70b4c2588ff1d402ae130dd?Signature=gH01%2FHtcGPHRBG5BN03NGbJ%2B0gV5w%2Ftf6FKA68ZTtssdJ2kIjxw5H%2BBRWx9s4hOaoB34NU8eP0boEY32Dxf8Dw%3D%3D&KeyID=52462340",
+          "documentOf": "lot",
+          "language": "uk",
+          "id": "77f1ae9f62c5424fa5adc7b5a929b442",
+          "datePublished": "2026-12-22T09:36:19.280504+02:00",
+          "dateModified": "2026-12-22T09:36:19.280504+02:00"
+        },
+        {
+          "confidentiality": "public",
+          "documentType": "qualificationDocuments",
+          "title_en": "3.1.  Додаток 4.PDF.asice.zip",
+          "title_ru": "3.1.  Додаток 4.PDF.asice.zip",
+          "description": "SHA1: 4491438a029b9bca9eacd71fbd7bb997281b119c",
+          "relatedItem": "01fa6b4f91d64707ac9e8439628b51e9",
+          "hash": "md5:8a050f3a8a98deefa4ca26f397a9736c",
+          "title": "3.1.  Додаток 4.PDF.asice.zip",
+          "format": "application/zip",
+          "url": "https://public-docs.prozorro.gov.ua/get/bfa70135f35841388df35f98b9b38832?Signature=auLiJ72JshmzXD1ux0RqqczZm11i%2FIwfToq4ge4q0ITRbUAyhai5jzfI5GkN7j7BBVfSvPmG0VuaNgPud3%2BwCQ%3D%3D&KeyID=52462340",
+          "documentOf": "lot",
+          "language": "uk",
+          "id": "34645a46f2bf46ea9ca414c03fafafbf",
+          "datePublished": "2026-12-22T09:36:19.280504+02:00",
+          "dateModified": "2026-12-22T09:36:19.280504+02:00"
+        },
+        {
+          "confidentiality": "public",
+          "documentType": "qualificationDocuments",
+          "title_en": "3.1.  Додаток 4.PDF.asice.zip.p7s",
+          "title_ru": "3.1.  Додаток 4.PDF.asice.zip.p7s",
+          "description": "SHA1: 329345ee72ad874b10be376703637dc0b5b3971d",
+          "relatedItem": "01fa6b4f91d64707ac9e8439628b51e9",
+          "hash": "md5:809dc11a0a0e6fb42c009c263f0f48c5",
+          "title": "3.1.  Додаток 4.PDF.asice.zip.p7s",
+          "format": "application/pkcs7-signature",
+          "url": "https://public-docs.prozorro.gov.ua/get/d0709fff7be7444ea0fa5a7cfec45db3?Signature=Fd1IjGvJV2Fwfm8ZzpV93pexccCWb23QUOvaOU0PGOzuuTumXXA1Mfn0IdfKiz2Qjk3zRn%2FUft8zVJ9Zri0qAA%3D%3D&KeyID=52462340",
+          "documentOf": "lot",
+          "language": "uk",
+          "id": "337d127f4ddd4cda950f978cac2c647d",
+          "datePublished": "2026-12-22T09:36:19.280504+02:00",
+          "dateModified": "2026-12-22T09:36:19.280504+02:00"
+        },
+        {
+          "confidentiality": "public",
+          "documentType": "proposal",
+          "title_en": "sign.p7s",
+          "title_ru": "sign.p7s",
+          "description": "SHA1: bf03a503a603bab75aeb9b70bdf0fa0ab338553f",
+          "id": "0a28bf520fcd46d78e7ab3eaf5a8c3d5",
+          "datePublished": "2026-12-22T09:38:02.035088+02:00",
+          "hash": "md5:4c22a6c66a53fa1e14f07c3c286137a4",
+          "title": "sign.p7s",
+          "format": "application/pkcs7-signature",
+          "url": "https://public-docs.prozorro.gov.ua/get/15436918f1ef404b9e0db9df2e645d68?Signature=tsPB6RIIOwQMSQ3ewhu5%2BOFqEaGczxZCBhDrVA99bjGUB5ZAgSb%2BLjTZkJKrwtTGva74Dj5M%2FxkhmG0agrZmDw%3D%3D&KeyID=52462340",
+          "documentOf": "tender",
+          "dateModified": "2026-12-22T09:38:02.035088+02:00",
+          "language": "uk"
+        },
+        {
+          "confidentiality": "public",
+          "documentType": "qualificationDocuments",
+          "title_en": "1.1.1. Договірна ціна.pdf.asice.zip",
+          "title_ru": "1.1.1. Договірна ціна.pdf.asice.zip",
+          "description": "SHA1: bdbb98ffc97cc2c75eae57f9972797cda25b8686",
+          "relatedItem": "01fa6b4f91d64707ac9e8439628b51e9",
+          "hash": "md5:631236766d3d343c71d0ca9aed79c9e6",
+          "title": "1.1.1. Договірна ціна.pdf.asice.zip",
+          "format": "application/zip",
+          "url": "https://public-docs.prozorro.gov.ua/get/0e63a839ab234c3782076f4bcce77bbf?Signature=Ow29Z8j%2Fms7Gzgb0ro1mubKEmD18b48TUQ0dVWR9af0j8bNKW2FAV5PaH4yJHb4GPCgCKI0zNe89ln5Kq6uhDg%3D%3D&KeyID=52462340",
+          "documentOf": "lot",
+          "language": "uk",
+          "id": "b1c59ee1b3324ef79bb8407ce196b7bc",
+          "datePublished": "2026-12-22T17:37:33.262655+02:00",
+          "dateModified": "2026-12-22T17:37:33.262655+02:00"
+        },
+        {
+          "confidentiality": "public",
+          "documentType": "qualificationDocuments",
+          "title_en": "2.1.1. Протокол Наглядової ради.pdf.asice.zip",
+          "title_ru": "2.1.1. Протокол Наглядової ради.pdf.asice.zip",
+          "description": "SHA1: e1cd95c41b14c08ae03eb1de3597834fe1ece072",
+          "relatedItem": "01fa6b4f91d64707ac9e8439628b51e9",
+          "hash": "md5:7640306fa159afaa4d043b96a0d59789",
+          "title": "2.1.1. Протокол Наглядової ради.pdf.asice.zip",
+          "format": "application/zip",
+          "url": "https://public-docs.prozorro.gov.ua/get/dc997293da0d4499bd502ca147dae1a9?Signature=nw8ez7BSWxtydfT3%2BeiRFEsD0gSNwlCf9G1337%2F%2FckeZv%2BXF4NypxJg%2F2QK31l1Ao1rbXNEDA7cgYBM7ftLODg%3D%3D&KeyID=52462340",
+          "documentOf": "lot",
+          "language": "uk",
+          "id": "8d9d98f5f9014c32acf6195b78095f85",
+          "datePublished": "2026-12-22T17:37:33.262655+02:00",
+          "dateModified": "2026-12-22T17:37:33.262655+02:00"
+        },
+        {
+          "confidentiality": "public",
+          "documentType": "qualificationDocuments",
+          "title_en": "2.1.2. Проткол правління22 12 26_Правління_ВТГ_ОГСУ_Склад оливи.pdf.asice.zip",
+          "title_ru": "2.1.2. Проткол правління22 12 26_Правління_ВТГ_ОГСУ_Склад оливи.pdf.asice.zip",
+          "description": "SHA1: 304a25f3e7755615384ab0744fe04ff192ca9f2a",
+          "relatedItem": "01fa6b4f91d64707ac9e8439628b51e9",
+          "hash": "md5:5ad07b7492af72bf66ddd3241b4dcb9e",
+          "title": "2.1.2. Проткол правління22 12 26_Правління_ВТГ_ОГСУ_Склад оливи.pdf.asice.zip",
+          "format": "application/zip",
+          "url": "https://public-docs.prozorro.gov.ua/get/10520fc832584609b07c417d316933e3?Signature=ugf8nyGIV3bJ3k8AdnxIVWYG85rcO0rdtp4ojTwMvuvxn%2BuIZdWV56S51VuFE3K7qepi40ibFbvgzYHDVV8pDg%3D%3D&KeyID=52462340",
+          "documentOf": "lot",
+          "language": "uk",
+          "id": "1ed7f35057b645298193807056eb1646",
+          "datePublished": "2026-12-22T17:37:33.262655+02:00",
+          "dateModified": "2026-12-22T17:37:33.262655+02:00"
+        },
+        {
+          "confidentiality": "public",
+          "documentType": "proposal",
+          "title_en": "sign.p7s",
+          "title_ru": "sign.p7s",
+          "description": "SHA1: 740331ddec29b816c09f65ee1ba85179ee49fc2d",
+          "id": "0a28bf520fcd46d78e7ab3eaf5a8c3d5",
+          "datePublished": "2026-12-22T17:39:12.221873+02:00",
+          "hash": "md5:5da085a741126551ff7ee924840d490f",
+          "title": "sign.p7s",
+          "format": "application/pkcs7-signature",
+          "url": "https://public-docs.prozorro.gov.ua/get/2a9be11f138f430abd1d5468f95eefba?Signature=DKs41PFD4prfHa83L%2BiS1BffcmGqS1gbXO3%2FKtT1r5neLtwFqS%2FX%2FbsVStOujwdHYGg8SVyHtOitn39cfv1YCg%3D%3D&KeyID=52462340",
+          "documentOf": "tender",
+          "dateModified": "2026-12-22T17:39:12.221873+02:00",
+          "language": "uk"
+        }
+      ],
+      "submissionDate": "2026-12-15T10:05:14.319827+02:00"
+    }
+  ],
+  "awardPeriod": {
+    "startDate": "2026-12-17T00:01:07.719051+02:00",
+    "endDate": "2026-12-21T11:30:44.106324+02:00"
+  },
+  "awards": [
+    {
+      "id": "0bae6477fc9745f981e407ea675f5271",
+      "status": "active",
+      "date": "2026-12-21T11:30:44.106324+02:00",
+      "value": {
+        "amount": 3234000.0,
+        "currency": "UAH",
+        "valueAddedTaxIncluded": false
+      },
+      "suppliers": [
+        {
+          "name": "АТ \"ІВП \"ВНІПІТРАНСГАЗ\"",
+          "identifier": {
+            "scheme": "UA-EDR",
+            "id": "00158652",
+            "legalName": "АТ \"ІВП \"ВНІПІТРАНСГАЗ\""
+          },
+          "address": {
+            "streetAddress": "вул.Коноплянська 16-Б",
+            "locality": "місто Київ",
+            "region": "м. Київ",
+            "postalCode": "04074",
+            "countryName": "Україна"
+          },
+          "contactPoint": {
+            "name": "Кальян Віктор Ілліч",
+            "name_en": "  ",
+            "name_ru": "  ",
+            "email": "kalian@vtg.com.ua",
+            "telephone": "+380445868066"
+          },
+          "scale": "mid",
+          "signerInfo": {
+            "name": "Кабан Євген Петрович",
+            "email": "vtg@vtg.com.ua",
+            "telephone": "+380985013637",
+            "iban": "UA593003350000000026006383611",
+            "position": "Голова правління",
+            "authorizedBy": "Статуту АТ \"ІВП \"ВНІПІТРАНСГАЗ\""
+          }
+        }
+      ],
+      "bid_id": "610c8656c32840a0aef2e4c323ee14e9",
+      "lotID": "01fa6b4f91d64707ac9e8439628b51e9",
+      "documents": [
+        {
+          "confidentiality": "public",
+          "documentType": "winningBid",
+          "id": "c4daefd6b7ab424d9363bd38ebcd691d",
+          "datePublished": "2026-12-21T11:29:56.843453+02:00",
+          "hash": "md5:c80e81dc93e696340228ba032a5d1d48",
+          "title": "ПпНУД 1 учасник.doc",
+          "format": "application/msword",
+          "url": "https://public-docs.prozorro.gov.ua/get/8716b536ffd44dada057a434ccf3ea1b?Signature=dqawKodjl6h1kwmmzKKMiTfp2s2J9Q9KRYZrHn2WsAvO9wq5pAad1dXeAuj%2B4qW6dxKieyM9aC61%2BCRL9BenAQ%3D%3D&KeyID=52462340",
+          "documentOf": "tender",
+          "dateModified": "2026-12-21T11:29:56.843453+02:00",
+          "author": "tender_owner",
+          "language": "uk"
+        },
+        {
+          "confidentiality": "public",
+          "documentType": "notice",
+          "id": "feb30a05ac89427aa5f312d25af7c7df",
+          "datePublished": "2026-12-21T11:30:43.226018+02:00",
+          "hash": "md5:3e9331da0e9969354ac48da8cb14d33b",
+          "title": "sign.p7s",
+          "format": "application/pkcs7-signature",
+          "url": "https://public-docs.prozorro.gov.ua/get/e21d660e339a438eac848776d9d56b58?Signature=wpUBfOK%2FAvp3X7GVbmyvHQAxnJL1OT1X7LYmkhUv%2BqNL9bTbQQu5VIFSi32wVIS333Tv98vAXJQKMm6ekjF3Dw%3D%3D&KeyID=52462340",
+          "documentOf": "tender",
+          "dateModified": "2026-12-21T11:30:43.226018+02:00",
+          "author": "tender_owner",
+          "language": "uk"
+        }
+      ],
+      "period": {
+        "startDate": "2026-12-17T00:01:07.719051+02:00",
+        "endDate": "2026-12-25T00:00:00+02:00"
+      },
+      "qualified": true,
+      "title": "Визнаний переможцем",
+      "description": "Визначити переможця допорогової закупівлі згідно з предметом закупівлі «Проектно-вишукувальні роботи по об єкту: «Реконструкція системи оливопостачання на компресорній станції в Полтавському районі Полтавської області» (Стадії «Проект» та «Робоча документація») (Будівельні роботи та поточний ремонт)» учасника торгів - АТ \"ІВП \"ВНІПІТРАНСГАЗ\"  пропозиція якого становить суму його остаточної цінової пропозиції, що внесена в електронну систему закупівель, а саме 3 234 000,00 грн. без ПДВ (при укладанні договору про закупівлю ПДВ буде нараховуватися відповідно до діючого законодавства України)",
+      "complaintPeriod": {
+        "startDate": "2026-12-21T11:30:44.106324+02:00",
+        "endDate": "2026-12-24T00:00:00+02:00"
+      }
+    }
+  ],
+  "contracts": [
+    {
+      "id": "15fbfe66096f42d0a6592e250be3663d",
+      "status": "pending",
+      "awardID": "0bae6477fc9745f981e407ea675f5271",
+      "date": "2026-12-21T11:30:44.106324+02:00",
+      "contractID": "UA-2026-12-07-007598-a-a1",
+      "title": "Проектно-вишукувальні роботи по об’єкту: «Реконструкція системи оливопостачання на компресорній станції в Полтавському районі Полтавської області» (Стадії «Проект» та «Робоча документація») (Будівельні роботи та поточний ремонт)",
+      "value": {
+        "amount": 3234000.0,
+        "currency": "UAH",
+        "valueAddedTaxIncluded": false,
+        "amountNet": 3234000.0
+      }
+    }
+  ],
+  "id": "f136d15f36c0475582c31352c94e23ac"
+}

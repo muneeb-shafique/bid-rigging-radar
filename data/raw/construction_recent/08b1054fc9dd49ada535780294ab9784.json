@@ -1,0 +1,222 @@
+{
+  "description": "",
+  "date": "2026-12-22T16:29:35.776870+02:00",
+  "dateModified": "2026-12-22T16:29:35.776870+02:00",
+  "dateCreated": "2026-12-22T16:29:03.721605+02:00",
+  "tenderID": "UA-2026-12-22-021020-a",
+  "documents": [
+    {
+      "confidentiality": "public",
+      "documentType": "biddingDocuments",
+      "description": "SHA1:fe68a44d970c2b05756a457cd5289938f102c147;SHA2-384:7e8a1fe827231e059f54f617c334bb2b6a7487bffced7e53ed25531b35bc2ba76c9a6059de2b73246a5bbc46b76f7c24;Antivirus: ESET Antivirus",
+      "relatedItem": "08b1054fc9dd49ada535780294ab9784",
+      "id": "3e6bf81490ad4e288dfef8bc65343528",
+      "datePublished": "2026-12-22T16:29:05.003238+02:00",
+      "hash": "md5:f7b822dbecdc36b294e695b958fe05be",
+      "title": "оптіма білдінг.png",
+      "format": "image/png",
+      "url": "https://public-docs.prozorro.gov.ua/get/3cb0fbdb9f064683ba63c006077be933?Signature=a7Z1%2F9X1qg%2FflPXCXxfn9tqVoSNJXOcGlj7sVoXyDxOYBH7DoCXzjVPPy2TOffWoeZNAJhCybps2sdochdFKBw%3D%3D&KeyID=52462340",
+      "documentOf": "tender",
+      "dateModified": "2026-12-22T16:29:05.003238+02:00",
+      "author": "tender_owner",
+      "language": "uk"
+    },
+    {
+      "confidentiality": "public",
+      "documentType": "notice",
+      "description": "SHA1:e6a493cb2bfc6b5c39ec7b2ab3906cfe9e3b8b2c;SHA2-384:2a64b895f4d60d7df222c112be1471d82dfa3542d406ee8b739269743063a3124fba8d5f3366a2cad5d4399f35390707;Antivirus: ESET Antivirus",
+      "id": "e4c310cfda4f44cbae23695d0283e2bf",
+      "datePublished": "2026-12-22T16:29:25.273969+02:00",
+      "hash": "md5:f7f6e657c6dad1f278c2f8bcd4e2e3e4",
+      "title": "sign.p7s",
+      "format": "application/pkcs7-signature",
+      "url": "https://public-docs.prozorro.gov.ua/get/ba96ab3927a640d3afce5afc15deb851?Signature=oNI7MXcxfvuWVh1pyiPt9vrUcgaWscp9%2B6Km30t2kdVk%2Fc2rXFh0k%2FDL4v9NgAu7dkbbJ6Xgqrw4ZU8NL2gkBg%3D%3D&KeyID=52462340",
+      "documentOf": "tender",
+      "dateModified": "2026-12-22T16:29:25.537818+02:00",
+      "author": "tender_owner",
+      "language": "uk"
+    }
+  ],
+  "status": "complete",
+  "owner": "prom.ua",
+  "title": "45330000-9 Водопровідні та санітарно-технічні роботи (Роботи з капітального ремонту мережі водовідведення в адміністративній будівлі ГУНП в Київській області за адресою: вул. Хрещатик, 88, м. Боярка)",
+  "mainProcurementCategory": "works",
+  "procurementMethod": "limited",
+  "plans": [
+    {
+      "id": "f1e7dea1843a4328b7eb813e52ce530a"
+    }
+  ],
+  "contractChangeRationaleTypes": {
+    "durationExtension": {
+      "description_en": "Extension of the period of the procurement contract duration and the term of obligations fulfilment regarding the transfer of goods, implementation of works and provision of services in case of documented objective circumstances that led to such extension, including circumstances of force majeure, delays in funding of procuring entitys expenditures, provided that such changes will not increase the sum of money specified in the procurement contract",
+      "title_en": "Clause 4, Part 5, Article 41",
+      "description_uk": "Продовження строку дії договору про закупівлю та строку виконання зобов’язань щодо передачі товару, виконання робіт, надання послуг у разі виникнення документально підтверджених об’єктивних обставин, що спричинили таке продовження, у тому числі обставин непереборної сили, затримки фінансування витрат замовника, за умови що такі зміни не призведуть до збільшення суми, визначеної в договорі про закупівлю",
+      "title_uk": "Пункт 4 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "fiscalYearExtension": {
+      "description_en": "Еffect of the procurement contract may be extended for a period sufficient for conduction of the procurement procedure/simplified procurement at the beginning of the next year in volume that does not exceed 20% of the sum specified in the initial procurement contract concluded in the previous year, if expenditures for achieving this goal are approved in the prescribed manner",
+      "title_en": "Part 6 of Article 41",
+      "description_uk": "Дія договору про закупівлю може бути продовжена на строк, достатній для проведення процедури закупівлі/спрощеної закупівлі на початку наступного року в обсязі, що не перевищує 20 відсотків суми, визначеної в початковому договорі про закупівлю, укладеному в попередньому році, якщо видатки на досягнення цієї цілі затверджено в установленому порядку",
+      "title_uk": "Частина 6 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "priceClarification": {
+      "description_en": "Drawing up a contract price, specified in accordance with the approved project documentation for the purchase contract, specified in paragraph three of part one of this article",
+      "title_en": "Clause 2, Part 7, Article 41",
+      "description_uk": "Складання договірної ціни, уточненої відповідно до затвердженої проектної документації до договору про закупівлю, зазначеного в абзаці третьому частини першої цієї статті",
+      "title_uk": "Пункт 2 частини 7 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "itemPriceVariation": {
+      "description_en": "An increase in the price per unit of goods by up to 10 percent in proportion to the increase in the market price of such goods in the event of fluctuations in the market price of such goods, provided that such a change does not lead to an increase in the amount specified in the procurement contract; - no more than once every 90 days from the date of signing the procurement contract/making changes to such a contract regarding an increase in the price per unit of goods. The restriction on the timing of changes in the price per unit of goods does not apply in cases of changes in the terms of the contract for the procurement of gasoline and diesel fuel, natural gas, and electricity",
+      "title_en": "Clause 2, Part 5, Article 41",
+      "description_uk": "Збільшення ціни за одиницю товару до 10 відсотків пропорційно збільшенню ціни такого товару на ринку у разі коливання ціни такого товару на ринку за умови, що така зміна не призведе до збільшення суми, визначеної в договорі про закупівлю, - не частіше ніж один раз на 90 днів з моменту підписання договору про закупівлю/внесення змін до такого договору щодо збільшення ціни за одиницю товару. Обмеження щодо строків зміни ціни за одиницю товару не застосовується у випадках зміни умов договору про закупівлю бензину та дизельного пального, природного газу та електричної енергії",
+      "title_uk": "Пункт 2 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "priceReduction": {
+      "description_en": "Аpproval of price changes in the procurement contract in the direction of reduction (without changing the quantity (volume) and quality of goods, works and services), including in case of fluctuations in the price of goods on the market",
+      "title_en": "Clause 5, Part 5, Article 41",
+      "description_uk": "Погодження зміни ціни в договорі про закупівлю в бік зменшення (без зміни кількості (обсягу) та якості товарів, робіт і послуг), у тому числі у разі коливання ціни товару на ринку",
+      "title_uk": "Пункт 5 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "qualityImprovement": {
+      "description_en": "Іmprovement of the item's quality, provided that such improvement will not increase the sum of money specified in the procurement contract",
+      "title_en": "Clause 3, Part 5, Article 41",
+      "description_uk": "Покращення якості предмета закупівлі, за умови що таке покращення не призведе до збільшення суми, визначеної в договорі про закупівлю",
+      "title_uk": "Пункт 3 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "taxRate": {
+      "description_en": "Changes in the price in the purchase contract due to changes in tax and duty rates and/or changes in the conditions for granting tax benefits - in proportion to the change in such rates and/or tax benefits",
+      "title_en": "Clause 6, Part 5, Article 41",
+      "description_uk": "Зміни ціни в договорі про закупівлю у зв’язку зі зміною ставок податків і зборів та/або зміною умов щодо надання пільг з оподаткування - пропорційно до зміни таких ставок та/або пільг з оподаткування",
+      "title_uk": "Пункт 6 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "thirdParty": {
+      "description_en": "Changes in the consumer price index established in accordance with the legislation by state statistics bodies, changes in foreign currency exchange rates, changes in stock market quotes or Platts, ARGUS indicators of regulated prices (tariffs) and standards applied in the procurement contract, if the procurement contract establishes the procedure for changing the price",
+      "title_en": "Clause 7, Part 5, Article 41",
+      "description_uk": "Зміни встановленого згідно із законодавством органами державної статистики індексу споживчих цін, зміни курсу іноземної валюти, зміни біржових котирувань або показників Platts, ARGUS регульованих цін (тарифів) і нормативів, що застосовуються в договорі про закупівлю, у разі встановлення в договорі про закупівлю порядку зміни ціни",
+      "title_uk": "Пункт 7 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "volumeCuts": {
+      "description_en": "Reduction of the procurement's volume, particularly taking into account the actual expenditures of the procuring entity",
+      "title_en": "Clause 1, Part 5, Article 41",
+      "description_uk": "Зменшення обсягів закупівлі, зокрема з урахуванням фактичного обсягу видатків замовника",
+      "title_uk": "Пункт 1 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    }
+  },
+  "items": [
+    {
+      "id": "92afff5c9fda4194a3dfffd14671d9b6",
+      "description": "Роботи з капітального ремонту мережі водовідведення в адміністративній будівлі ГУНП в Київській області за адресою: вул. Хрещатик, 88, м. Боярка",
+      "unit": {
+        "name": "робота",
+        "code": "E51"
+      },
+      "quantity": 1.0,
+      "classification": {
+        "description": "Водопровідні та санітарно-технічні роботи",
+        "scheme": "ДК021",
+        "id": "45330000-9"
+      },
+      "deliveryDate": {
+        "endDate": "2026-12-31T00:00:00+02:00"
+      },
+      "deliveryAddress": {
+        "countryName": "Україна"
+      }
+    }
+  ],
+  "procurementMethodType": "reporting",
+  "procuringEntity": {
+    "name": "ГОЛОВНЕ УПРАВЛІННЯ НАЦІОНАЛЬНОЇ ПОЛІЦІЇ В КИЇВСЬКІЙ ОБЛАСТІ",
+    "identifier": {
+      "scheme": "UA-EDR",
+      "id": "40108616",
+      "legalName": "ГОЛОВНЕ УПРАВЛІННЯ НАЦІОНАЛЬНОЇ ПОЛІЦІЇ В КИЇВСЬКІЙ ОБЛАСТІ"
+    },
+    "address": {
+      "streetAddress": "ВУЛИЦЯ ВОЛОДИМИРСЬКА будинок 15",
+      "locality": "м. Київ",
+      "region": "м. Київ",
+      "postalCode": "01601",
+      "countryName": "Україна"
+    },
+    "contactPoint": {
+      "name": "Сергій Ропай",
+      "email": "ropay.s.2017@gmail.com",
+      "telephone": "+380442716469"
+    },
+    "kind": "authority"
+  },
+  "value": {
+    "amount": 300000.0,
+    "currency": "UAH",
+    "valueAddedTaxIncluded": true
+  },
+  "awards": [
+    {
+      "id": "819b7402aa774e02a57c0d0e91219851",
+      "status": "active",
+      "date": "2026-12-22T16:29:29.698516+02:00",
+      "qualified": true,
+      "suppliers": [
+        {
+          "name": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"ОПТІМА БІЛДІНГ\"",
+          "identifier": {
+            "scheme": "UA-EDR",
+            "id": "45544733",
+            "legalName": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"ОПТІМА БІЛДІНГ\""
+          },
+          "address": {
+            "streetAddress": "вул.Микільсько-Ботанічна будинок 3 (літера А) офіс 1",
+            "locality": "м. Київ",
+            "region": "м. Київ",
+            "postalCode": "01033",
+            "countryName": "Україна"
+          },
+          "scale": "sme"
+        }
+      ],
+      "value": {
+        "amount": 300000.0,
+        "currency": "UAH",
+        "valueAddedTaxIncluded": true
+      }
+    }
+  ],
+  "contracts": [
+    {
+      "id": "993a053e51d64bf9b42de8e0c57d69e4",
+      "status": "active",
+      "awardID": "819b7402aa774e02a57c0d0e91219851",
+      "date": "2026-12-22T16:29:35.776870+02:00",
+      "contractID": "UA-2026-12-22-021020-a-a1",
+      "title": "45330000-9 Водопровідні та санітарно-технічні роботи (Роботи з капітального ремонту мережі водовідведення в адміністративній будівлі ГУНП в Київській області за адресою: вул. Хрещатик, 88, м. Боярка)",
+      "description": "",
+      "value": {
+        "amount": 300000.0,
+        "currency": "UAH",
+        "valueAddedTaxIncluded": true,
+        "amountNet": 250000.0
+      }
+    }
+  ],
+  "id": "08b1054fc9dd49ada535780294ab9784"
+}

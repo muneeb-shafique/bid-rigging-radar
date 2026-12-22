@@ -1,0 +1,237 @@
+{
+  "description": "",
+  "date": "2026-12-22T16:48:11.619978+02:00",
+  "dateModified": "2026-12-22T16:48:11.619978+02:00",
+  "dateCreated": "2026-12-22T16:47:16.321761+02:00",
+  "tenderID": "UA-2026-12-22-021856-a",
+  "documents": [
+    {
+      "confidentiality": "public",
+      "description": "SHA1:e3f02725e8e341eff4ac4eff89827398cb00b145;SHA2-384:82481cf7a34c16025b7001af6e4936a54fc0e9d717acda204cb9d191bbaf24d34c4c30986852d25b44e642211ba61223;Antivirus: ESET Antivirus",
+      "relatedItem": "8c1408aa351d4ffb84d6eca789cba965",
+      "id": "246ced45f33c40d5937bb26ffc50dd6e",
+      "datePublished": "2026-12-22T16:47:18.491087+02:00",
+      "hash": "md5:7fc8e07482de3bd736ae15aad93a9072",
+      "title": "Обґрунтування відсутності інформації про кінцевого бенефіціарного власника у ФОП.pdf",
+      "format": "application/pdf",
+      "url": "https://public-docs.prozorro.gov.ua/get/2ef8a8eb7d7f48d0bef2e04d4a47e198?Signature=FxQrx2A9%2FS07sjI%2Fh3jr2tkiSx2vAwV%2FpIHM1YlmzFMEICuEHY2hcetRVVV9Uu%2BwscvTc7xj5SnN9dxCXkOjDg%3D%3D&KeyID=52462340",
+      "documentOf": "tender",
+      "dateModified": "2026-12-22T16:47:18.491087+02:00",
+      "author": "tender_owner",
+      "language": "uk"
+    },
+    {
+      "confidentiality": "public",
+      "description": "SHA1:174f3500444a7561403c4eaeeacbbe1c5e5dd4ab;SHA2-384:e91f45327d6a52e18c167f624f57f7a8f7c09a95b2e2d248b53b83211326178f8d8503bf9131526e62d3951786afcdec;Antivirus: ESET Antivirus",
+      "relatedItem": "8c1408aa351d4ffb84d6eca789cba965",
+      "id": "2f517564dfaa4bbd9971b470c32ae6dc",
+      "datePublished": "2026-12-22T16:47:18.491087+02:00",
+      "hash": "md5:7486ed3d6d313e8a4e42eaaea4c43908",
+      "title": "Витяг з ЄДР Бігар О.М..pdf",
+      "format": "application/pdf",
+      "url": "https://public-docs.prozorro.gov.ua/get/7f7203a71d1a4ce1b71dfb43c6bf23b3?Signature=B9HWpWyZXUoldhHAu2DUEG4gdmelG7xujPN5B5PI6OHjvWxcoIP8%2F%2BMgoS63VqNxPFRb7dmdPhSYMn9b2Ep8Dw%3D%3D&KeyID=52462340",
+      "documentOf": "tender",
+      "dateModified": "2026-12-22T16:47:18.491087+02:00",
+      "author": "tender_owner",
+      "language": "uk"
+    },
+    {
+      "confidentiality": "public",
+      "documentType": "notice",
+      "description": "SHA1:f3e2f17534d8ef7ee0a27a78aed3aa4a5789f018;SHA2-384:23ae20fb8c769b5ca57e8f695f2cf4491d00d1fde73bacc96308b4b8b59fc299745ebe1c31dc14c4d830937ad1ca2a0c;Antivirus: ESET Antivirus",
+      "id": "c0a3c43f6c6f4d1496a9cfbf15c7f303",
+      "datePublished": "2026-12-22T16:48:08.222441+02:00",
+      "hash": "md5:23baeeaa2caea5dae73f3ba7693dacab",
+      "title": "sign.p7s",
+      "format": "application/pkcs7-signature",
+      "url": "https://public-docs.prozorro.gov.ua/get/6bc969a3c9634587832e6e9474cfd366?Signature=5pMthYm0OV7bQuZJvGOAqd%2FCl%2FnEC5qhTE6C6x5%2B%2Br76FgrL8y1FJ5e8zQlfRXI5UegtBcT0c%2FVTogjcqb4rDw%3D%3D&KeyID=52462340",
+      "documentOf": "tender",
+      "dateModified": "2026-12-22T16:48:08.441985+02:00",
+      "author": "tender_owner",
+      "language": "uk"
+    }
+  ],
+  "status": "complete",
+  "owner": "prom.ua",
+  "title": "Послуги з поточного ремонту приміщення першого поверху адміністративної будівлі Міжгірської селищної ради по вул. Шевченка, 97 Хустського району , Закарпатської області (ДК 021:2015 - 45450000-6 - Інші завершальні будівельні роботи)",
+  "mainProcurementCategory": "services",
+  "procurementMethod": "limited",
+  "plans": [
+    {
+      "id": "7089b91411ce4a96a968d91804109869"
+    }
+  ],
+  "contractChangeRationaleTypes": {
+    "durationExtension": {
+      "description_en": "Extension of the period of the procurement contract duration and the term of obligations fulfilment regarding the transfer of goods, implementation of works and provision of services in case of documented objective circumstances that led to such extension, including circumstances of force majeure, delays in funding of procuring entitys expenditures, provided that such changes will not increase the sum of money specified in the procurement contract",
+      "title_en": "Clause 4, Part 5, Article 41",
+      "description_uk": "Продовження строку дії договору про закупівлю та строку виконання зобов’язань щодо передачі товару, виконання робіт, надання послуг у разі виникнення документально підтверджених об’єктивних обставин, що спричинили таке продовження, у тому числі обставин непереборної сили, затримки фінансування витрат замовника, за умови що такі зміни не призведуть до збільшення суми, визначеної в договорі про закупівлю",
+      "title_uk": "Пункт 4 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "fiscalYearExtension": {
+      "description_en": "Еffect of the procurement contract may be extended for a period sufficient for conduction of the procurement procedure/simplified procurement at the beginning of the next year in volume that does not exceed 20% of the sum specified in the initial procurement contract concluded in the previous year, if expenditures for achieving this goal are approved in the prescribed manner",
+      "title_en": "Part 6 of Article 41",
+      "description_uk": "Дія договору про закупівлю може бути продовжена на строк, достатній для проведення процедури закупівлі/спрощеної закупівлі на початку наступного року в обсязі, що не перевищує 20 відсотків суми, визначеної в початковому договорі про закупівлю, укладеному в попередньому році, якщо видатки на досягнення цієї цілі затверджено в установленому порядку",
+      "title_uk": "Частина 6 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "priceClarification": {
+      "description_en": "Drawing up a contract price, specified in accordance with the approved project documentation for the purchase contract, specified in paragraph three of part one of this article",
+      "title_en": "Clause 2, Part 7, Article 41",
+      "description_uk": "Складання договірної ціни, уточненої відповідно до затвердженої проектної документації до договору про закупівлю, зазначеного в абзаці третьому частини першої цієї статті",
+      "title_uk": "Пункт 2 частини 7 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "itemPriceVariation": {
+      "description_en": "An increase in the price per unit of goods by up to 10 percent in proportion to the increase in the market price of such goods in the event of fluctuations in the market price of such goods, provided that such a change does not lead to an increase in the amount specified in the procurement contract; - no more than once every 90 days from the date of signing the procurement contract/making changes to such a contract regarding an increase in the price per unit of goods. The restriction on the timing of changes in the price per unit of goods does not apply in cases of changes in the terms of the contract for the procurement of gasoline and diesel fuel, natural gas, and electricity",
+      "title_en": "Clause 2, Part 5, Article 41",
+      "description_uk": "Збільшення ціни за одиницю товару до 10 відсотків пропорційно збільшенню ціни такого товару на ринку у разі коливання ціни такого товару на ринку за умови, що така зміна не призведе до збільшення суми, визначеної в договорі про закупівлю, - не частіше ніж один раз на 90 днів з моменту підписання договору про закупівлю/внесення змін до такого договору щодо збільшення ціни за одиницю товару. Обмеження щодо строків зміни ціни за одиницю товару не застосовується у випадках зміни умов договору про закупівлю бензину та дизельного пального, природного газу та електричної енергії",
+      "title_uk": "Пункт 2 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "priceReduction": {
+      "description_en": "Аpproval of price changes in the procurement contract in the direction of reduction (without changing the quantity (volume) and quality of goods, works and services), including in case of fluctuations in the price of goods on the market",
+      "title_en": "Clause 5, Part 5, Article 41",
+      "description_uk": "Погодження зміни ціни в договорі про закупівлю в бік зменшення (без зміни кількості (обсягу) та якості товарів, робіт і послуг), у тому числі у разі коливання ціни товару на ринку",
+      "title_uk": "Пункт 5 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "qualityImprovement": {
+      "description_en": "Іmprovement of the item's quality, provided that such improvement will not increase the sum of money specified in the procurement contract",
+      "title_en": "Clause 3, Part 5, Article 41",
+      "description_uk": "Покращення якості предмета закупівлі, за умови що таке покращення не призведе до збільшення суми, визначеної в договорі про закупівлю",
+      "title_uk": "Пункт 3 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "taxRate": {
+      "description_en": "Changes in the price in the purchase contract due to changes in tax and duty rates and/or changes in the conditions for granting tax benefits - in proportion to the change in such rates and/or tax benefits",
+      "title_en": "Clause 6, Part 5, Article 41",
+      "description_uk": "Зміни ціни в договорі про закупівлю у зв’язку зі зміною ставок податків і зборів та/або зміною умов щодо надання пільг з оподаткування - пропорційно до зміни таких ставок та/або пільг з оподаткування",
+      "title_uk": "Пункт 6 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "thirdParty": {
+      "description_en": "Changes in the consumer price index established in accordance with the legislation by state statistics bodies, changes in foreign currency exchange rates, changes in stock market quotes or Platts, ARGUS indicators of regulated prices (tariffs) and standards applied in the procurement contract, if the procurement contract establishes the procedure for changing the price",
+      "title_en": "Clause 7, Part 5, Article 41",
+      "description_uk": "Зміни встановленого згідно із законодавством органами державної статистики індексу споживчих цін, зміни курсу іноземної валюти, зміни біржових котирувань або показників Platts, ARGUS регульованих цін (тарифів) і нормативів, що застосовуються в договорі про закупівлю, у разі встановлення в договорі про закупівлю порядку зміни ціни",
+      "title_uk": "Пункт 7 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "volumeCuts": {
+      "description_en": "Reduction of the procurement's volume, particularly taking into account the actual expenditures of the procuring entity",
+      "title_en": "Clause 1, Part 5, Article 41",
+      "description_uk": "Зменшення обсягів закупівлі, зокрема з урахуванням фактичного обсягу видатків замовника",
+      "title_uk": "Пункт 1 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    }
+  },
+  "items": [
+    {
+      "id": "1578941f92cb4e08b945c58ec5404ea1",
+      "description": "Послуги з поточного ремонту приміщення першого поверху адміністративної будівлі Міжгірської селищної ради по вул. Шевченка, 97 Хустського району , Закарпатської області (ДК 021:2015 - 45450000-6 - Інші завершальні будівельні роботи)",
+      "unit": {
+        "name": "послуга",
+        "code": "E48"
+      },
+      "quantity": 1.0,
+      "classification": {
+        "description": "Інші завершальні будівельні роботи",
+        "scheme": "ДК021",
+        "id": "45450000-6"
+      },
+      "deliveryDate": {
+        "endDate": "2026-12-31T00:00:00+02:00"
+      },
+      "deliveryAddress": {
+        "locality": "Відповідно до документації",
+        "countryName": "Україна"
+      }
+    }
+  ],
+  "procurementMethodType": "reporting",
+  "procuringEntity": {
+    "name": "Міжгірська селищна рада",
+    "identifier": {
+      "scheme": "UA-EDR",
+      "id": "04350910",
+      "legalName": "Міжгірська селищна рада"
+    },
+    "address": {
+      "streetAddress": "Вул. Шевченка, будинок 97",
+      "locality": "Хустський район, селище Міжгір'я",
+      "region": "Закарпатська область",
+      "postalCode": "90000",
+      "countryName": "Україна"
+    },
+    "contactPoint": {
+      "name": "Наталія Воробець",
+      "email": "nataliavorobec30@gmail.com",
+      "telephone": "+380993452323"
+    },
+    "kind": "authority"
+  },
+  "value": {
+    "amount": 69415.0,
+    "currency": "UAH",
+    "valueAddedTaxIncluded": false
+  },
+  "awards": [
+    {
+      "id": "7eb309a4569449058da3a46c213b98a3",
+      "status": "active",
+      "date": "2026-12-22T16:48:09.281603+02:00",
+      "qualified": true,
+      "suppliers": [
+        {
+          "name": "БІГАР ОЛЕКСАНДР МИХАЙЛОВИЧ",
+          "identifier": {
+            "scheme": "UA-EDR",
+            "id": "2949311618",
+            "legalName": "БІГАР ОЛЕКСАНДР МИХАЙЛОВИЧ"
+          },
+          "address": {
+            "streetAddress": "Хустський р-н селище Міжгір'я вул.Космонавтів будинок 2",
+            "locality": "",
+            "region": "Закарпатська область",
+            "postalCode": "90000",
+            "countryName": "Україна"
+          },
+          "scale": "sme"
+        }
+      ],
+      "value": {
+        "amount": 69415.0,
+        "currency": "UAH",
+        "valueAddedTaxIncluded": false
+      }
+    }
+  ],
+  "contracts": [
+    {
+      "id": "3f782e5886a6402ab67a0d4f55df0331",
+      "status": "active",
+      "awardID": "7eb309a4569449058da3a46c213b98a3",
+      "date": "2026-12-22T16:48:11.619978+02:00",
+      "contractID": "UA-2026-12-22-021856-a-a1",
+      "title": "Послуги з поточного ремонту приміщення першого поверху адміністративної будівлі Міжгірської селищної ради по вул. Шевченка, 97 Хустського району , Закарпатської області (ДК 021:2015 - 45450000-6 - Інші завершальні будівельні роботи)",
+      "description": "",
+      "value": {
+        "amount": 69415.0,
+        "currency": "UAH",
+        "valueAddedTaxIncluded": false,
+        "amountNet": 69415.0
+      }
+    }
+  ],
+  "id": "8c1408aa351d4ffb84d6eca789cba965"
+}

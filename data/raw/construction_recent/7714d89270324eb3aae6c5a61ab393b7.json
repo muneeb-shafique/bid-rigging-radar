@@ -1,0 +1,222 @@
+{
+  "date": "2026-12-22T17:04:32.856280+02:00",
+  "dateModified": "2026-12-22T17:04:32.856280+02:00",
+  "dateCreated": "2026-12-22T16:52:26.686595+02:00",
+  "tenderID": "UA-2026-12-22-022053-a",
+  "status": "complete",
+  "owner": "netcast.com.ua",
+  "title": "Поточний ремонт мереж вуличного освітлення вулиці Савонівська в с. Проців Бориспільського району Київської області (за кодом ДК 021:2015:45310000-3 - Електромонтажні роботи)",
+  "mainProcurementCategory": "services",
+  "procurementMethod": "limited",
+  "plans": [
+    {
+      "id": "6c95f622ad4449d49a4ca40e144073d0"
+    }
+  ],
+  "contractChangeRationaleTypes": {
+    "durationExtension": {
+      "description_en": "Extension of the period of the procurement contract duration and the term of obligations fulfilment regarding the transfer of goods, implementation of works and provision of services in case of documented objective circumstances that led to such extension, including circumstances of force majeure, delays in funding of procuring entitys expenditures, provided that such changes will not increase the sum of money specified in the procurement contract",
+      "title_en": "Clause 4, Part 5, Article 41",
+      "description_uk": "Продовження строку дії договору про закупівлю та строку виконання зобов’язань щодо передачі товару, виконання робіт, надання послуг у разі виникнення документально підтверджених об’єктивних обставин, що спричинили таке продовження, у тому числі обставин непереборної сили, затримки фінансування витрат замовника, за умови що такі зміни не призведуть до збільшення суми, визначеної в договорі про закупівлю",
+      "title_uk": "Пункт 4 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "fiscalYearExtension": {
+      "description_en": "Еffect of the procurement contract may be extended for a period sufficient for conduction of the procurement procedure/simplified procurement at the beginning of the next year in volume that does not exceed 20% of the sum specified in the initial procurement contract concluded in the previous year, if expenditures for achieving this goal are approved in the prescribed manner",
+      "title_en": "Part 6 of Article 41",
+      "description_uk": "Дія договору про закупівлю може бути продовжена на строк, достатній для проведення процедури закупівлі/спрощеної закупівлі на початку наступного року в обсязі, що не перевищує 20 відсотків суми, визначеної в початковому договорі про закупівлю, укладеному в попередньому році, якщо видатки на досягнення цієї цілі затверджено в установленому порядку",
+      "title_uk": "Частина 6 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "priceClarification": {
+      "description_en": "Drawing up a contract price, specified in accordance with the approved project documentation for the purchase contract, specified in paragraph three of part one of this article",
+      "title_en": "Clause 2, Part 7, Article 41",
+      "description_uk": "Складання договірної ціни, уточненої відповідно до затвердженої проектної документації до договору про закупівлю, зазначеного в абзаці третьому частини першої цієї статті",
+      "title_uk": "Пункт 2 частини 7 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "itemPriceVariation": {
+      "description_en": "An increase in the price per unit of goods by up to 10 percent in proportion to the increase in the market price of such goods in the event of fluctuations in the market price of such goods, provided that such a change does not lead to an increase in the amount specified in the procurement contract; - no more than once every 90 days from the date of signing the procurement contract/making changes to such a contract regarding an increase in the price per unit of goods. The restriction on the timing of changes in the price per unit of goods does not apply in cases of changes in the terms of the contract for the procurement of gasoline and diesel fuel, natural gas, and electricity",
+      "title_en": "Clause 2, Part 5, Article 41",
+      "description_uk": "Збільшення ціни за одиницю товару до 10 відсотків пропорційно збільшенню ціни такого товару на ринку у разі коливання ціни такого товару на ринку за умови, що така зміна не призведе до збільшення суми, визначеної в договорі про закупівлю, - не частіше ніж один раз на 90 днів з моменту підписання договору про закупівлю/внесення змін до такого договору щодо збільшення ціни за одиницю товару. Обмеження щодо строків зміни ціни за одиницю товару не застосовується у випадках зміни умов договору про закупівлю бензину та дизельного пального, природного газу та електричної енергії",
+      "title_uk": "Пункт 2 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "priceReduction": {
+      "description_en": "Аpproval of price changes in the procurement contract in the direction of reduction (without changing the quantity (volume) and quality of goods, works and services), including in case of fluctuations in the price of goods on the market",
+      "title_en": "Clause 5, Part 5, Article 41",
+      "description_uk": "Погодження зміни ціни в договорі про закупівлю в бік зменшення (без зміни кількості (обсягу) та якості товарів, робіт і послуг), у тому числі у разі коливання ціни товару на ринку",
+      "title_uk": "Пункт 5 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "qualityImprovement": {
+      "description_en": "Іmprovement of the item's quality, provided that such improvement will not increase the sum of money specified in the procurement contract",
+      "title_en": "Clause 3, Part 5, Article 41",
+      "description_uk": "Покращення якості предмета закупівлі, за умови що таке покращення не призведе до збільшення суми, визначеної в договорі про закупівлю",
+      "title_uk": "Пункт 3 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "taxRate": {
+      "description_en": "Changes in the price in the purchase contract due to changes in tax and duty rates and/or changes in the conditions for granting tax benefits - in proportion to the change in such rates and/or tax benefits",
+      "title_en": "Clause 6, Part 5, Article 41",
+      "description_uk": "Зміни ціни в договорі про закупівлю у зв’язку зі зміною ставок податків і зборів та/або зміною умов щодо надання пільг з оподаткування - пропорційно до зміни таких ставок та/або пільг з оподаткування",
+      "title_uk": "Пункт 6 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "thirdParty": {
+      "description_en": "Changes in the consumer price index established in accordance with the legislation by state statistics bodies, changes in foreign currency exchange rates, changes in stock market quotes or Platts, ARGUS indicators of regulated prices (tariffs) and standards applied in the procurement contract, if the procurement contract establishes the procedure for changing the price",
+      "title_en": "Clause 7, Part 5, Article 41",
+      "description_uk": "Зміни встановленого згідно із законодавством органами державної статистики індексу споживчих цін, зміни курсу іноземної валюти, зміни біржових котирувань або показників Platts, ARGUS регульованих цін (тарифів) і нормативів, що застосовуються в договорі про закупівлю, у разі встановлення в договорі про закупівлю порядку зміни ціни",
+      "title_uk": "Пункт 7 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "volumeCuts": {
+      "description_en": "Reduction of the procurement's volume, particularly taking into account the actual expenditures of the procuring entity",
+      "title_en": "Clause 1, Part 5, Article 41",
+      "description_uk": "Зменшення обсягів закупівлі, зокрема з урахуванням фактичного обсягу видатків замовника",
+      "title_uk": "Пункт 1 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    }
+  },
+  "items": [
+    {
+      "id": "2f38aa47a74e5377a11086d2b9b92fb0",
+      "description": "Поточний ремонт мереж вуличного освітлення вулиці Савонівська в с. Проців Бориспільського району Київської області",
+      "unit": {
+        "name": "послуга",
+        "value": {
+          "amount": 25512.0,
+          "currency": "UAH",
+          "valueAddedTaxIncluded": false
+        },
+        "code": "E48"
+      },
+      "quantity": 1.0,
+      "classification": {
+        "description": "Електромонтажні роботи",
+        "scheme": "ДК021",
+        "id": "45310000-3"
+      },
+      "deliveryDate": {
+        "endDate": "2026-12-31T16:57:26+02:00"
+      },
+      "deliveryAddress": {
+        "streetAddress": "вул. Савонівська",
+        "locality": "с. Проців",
+        "region": "Київська область",
+        "postalCode": "08344",
+        "countryName": "Україна"
+      }
+    }
+  ],
+  "procurementMethodType": "reporting",
+  "procuringEntity": {
+    "name": "Виконавчий комітет Вороньківської сільської ради Бориспільського району Київської області",
+    "identifier": {
+      "scheme": "UA-EDR",
+      "id": "44042825",
+      "legalName": "Виконавчий комітет Вороньківської сільської ради Бориспільського району Київської області"
+    },
+    "address": {
+      "streetAddress": "вулиця Паркова 2",
+      "locality": "село Вороньків",
+      "region": "Київська область",
+      "postalCode": "08352",
+      "countryName": "Україна"
+    },
+    "contactPoint": {
+      "name": "Височин Анна Григорівна",
+      "name_en": "  ",
+      "name_ru": "  ",
+      "email": "zakupkavoronkiv@ukr.net",
+      "telephone": "+380990930427",
+      "faxNumber": "+380991614764",
+      "url": "https://voronkivska-sr.gov.ua"
+    },
+    "kind": "authority"
+  },
+  "value": {
+    "amount": 25512.0,
+    "currency": "UAH",
+    "valueAddedTaxIncluded": true
+  },
+  "awards": [
+    {
+      "id": "dfb9bc6cb04e4f32b74e2298974052da",
+      "status": "active",
+      "date": "2026-12-22T16:58:42.582540+02:00",
+      "qualified": true,
+      "suppliers": [
+        {
+          "name": "КП ЖКК «Вороньків»",
+          "identifier": {
+            "scheme": "UA-EDR",
+            "id": "30925963"
+          },
+          "address": {
+            "streetAddress": "вул. Паркова, 2",
+            "locality": "с. Вороньків",
+            "region": "Київська область",
+            "postalCode": "08352",
+            "countryName": "Україна"
+          },
+          "scale": "sme",
+          "contactPoint": {
+            "name": "Чирикало Вікторія Миколаївна",
+            "telephone": "0955549252"
+          }
+        }
+      ],
+      "value": {
+        "amount": 25512.0,
+        "currency": "UAH",
+        "valueAddedTaxIncluded": true
+      }
+    }
+  ],
+  "contracts": [
+    {
+      "id": "d3ae226a4e1c4407816f1290a915f08d",
+      "status": "active",
+      "awardID": "dfb9bc6cb04e4f32b74e2298974052da",
+      "date": "2026-12-22T17:04:32.856280+02:00",
+      "contractID": "UA-2026-12-22-022053-a-a1",
+      "title": "Поточний ремонт мереж вуличного освітлення вулиці Савонівська в с. Проців Бориспільського району Київської області (за кодом ДК 021:2015:45310000-3 - Електромонтажні роботи)",
+      "value": {
+        "amount": 25512.0,
+        "currency": "UAH",
+        "valueAddedTaxIncluded": true,
+        "amountNet": 21260.0
+      }
+    }
+  ],
+  "documents": [
+    {
+      "confidentiality": "public",
+      "documentType": "notice",
+      "title_en": "sign.p7s",
+      "title_ru": "sign.p7s",
+      "description": "SHA1: eedab86d3735191d309f4cdb9cfe5cd5bb3533cc",
+      "hash": "md5:5cf9dca261e7caa4c9bfae254e3cf75d",
+      "title": "sign.p7s",
+      "format": "application/pkcs7-signature",
+      "url": "https://public-docs.prozorro.gov.ua/get/79e2b4562ab24ce68880d2996499542a?Signature=Qros%2BCtFSLEEOdXIKA3UU6MTABDOuqtyNZbgcnwnw1eFEx6nw9FeM%2FwAjid%2Bw515dzoZr2IPEIFsaflnkZJaBw%3D%3D&KeyID=52462340",
+      "documentOf": "tender",
+      "language": "uk",
+      "id": "836912e9d08e43e2a37e5794ccac4ff3",
+      "datePublished": "2026-12-22T17:02:28.582912+02:00",
+      "dateModified": "2026-12-22T17:02:28.582912+02:00",
+      "author": "tender_owner"
+    }
+  ],
+  "id": "7714d89270324eb3aae6c5a61ab393b7"
+}

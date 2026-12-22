@@ -1,0 +1,297 @@
+{
+  "description": "",
+  "date": "2026-12-22T16:50:45.598115+02:00",
+  "dateModified": "2026-12-22T16:50:45.598115+02:00",
+  "dateCreated": "2026-12-22T16:48:47.865756+02:00",
+  "tenderID": "UA-2026-12-22-021918-a",
+  "documents": [
+    {
+      "confidentiality": "public",
+      "description": "SHA1:8aaf6d72aeda111c447ebf43c442f995b856de40;SHA2-384:c71b3a8385849cc7125305bea0dfecd4c593d2351a10aa24eacdcf2a2832dadb9070dc7b577743d9bc95a43deb4e6b9b;Antivirus: ESET Antivirus",
+      "relatedItem": "03928ae14ae04890a89c0952eb22d98d",
+      "id": "dde7e6c356c242d0ad8a8f89b4d84fb0",
+      "datePublished": "2026-12-22T16:48:49.458710+02:00",
+      "hash": "md5:7824b6ea02ff9f67684116e306326dbb",
+      "title": "ЄДР.html",
+      "format": "text/html",
+      "url": "https://public-docs.prozorro.gov.ua/get/a391c9dbab1f43b99801dcaab88ba8ca?Signature=iVQxaMdlQPUw1WaejXzxBmmMns%2BGv8H5Di7SgNVA2jKvNKI1cQfYoz5rsxw8cWwdHp6DPdLwTcP2r7gakhFVBg%3D%3D&KeyID=52462340",
+      "documentOf": "tender",
+      "dateModified": "2026-12-22T16:48:49.458710+02:00",
+      "author": "tender_owner",
+      "language": "uk"
+    },
+    {
+      "confidentiality": "public",
+      "documentType": "notice",
+      "description": "SHA1:d3a8472be67f2787b909bde7319283c0fd5578f2;SHA2-384:5438f05fe61f78dffa7cd0a07abc38a779c09e3ca6c4680539af23df1e4d2e9a7978ac5ca9c9d48d35c80d4ac4612dde;Antivirus: ESET Antivirus",
+      "id": "b45659e621564d75af3f3cd688b0337f",
+      "datePublished": "2026-12-22T16:50:38.517718+02:00",
+      "hash": "md5:998fd1923a67a96d72591111b9bc4696",
+      "title": "sign.p7s",
+      "format": "application/pkcs7-signature",
+      "url": "https://public-docs.prozorro.gov.ua/get/2dc84053c243482e9b04a4ac8fb7922d?Signature=Kx5lK5BsATpzJXQYDfK%2BGA4MSjs5tcB3kuU6hMmwo%2BD45u63aTKtWRx3luaZCb6EZuA6vQeyqy3ImddAW170Dg%3D%3D&KeyID=52462340",
+      "documentOf": "tender",
+      "dateModified": "2026-12-22T16:50:38.755738+02:00",
+      "author": "tender_owner",
+      "language": "uk"
+    }
+  ],
+  "status": "complete",
+  "owner": "prom.ua",
+  "title": "ДК 021:2015: 45310000-3-Електромонтажні роботи (Послуги з аварійно-відновлювального поточного ремонту внутрішніх електричних мереж та освітлювального обладнання будівлі, пошкоджених внаслідок атаки БпЛА 13 листопада 2026 року)",
+  "mainProcurementCategory": "services",
+  "procurementMethod": "limited",
+  "plans": [
+    {
+      "id": "4fbc36fc1ab84b94871fca66abf426fa"
+    }
+  ],
+  "contractChangeRationaleTypes": {
+    "durationExtension": {
+      "description_en": "Extension of the period of the procurement contract duration and the term of obligations fulfilment regarding the transfer of goods, implementation of works and provision of services in case of documented objective circumstances that led to such extension, including circumstances of force majeure, delays in funding of procuring entitys expenditures, provided that such changes will not increase the sum of money specified in the procurement contract",
+      "title_en": "Clause 4, Part 5, Article 41",
+      "description_uk": "Продовження строку дії договору про закупівлю та строку виконання зобов’язань щодо передачі товару, виконання робіт, надання послуг у разі виникнення документально підтверджених об’єктивних обставин, що спричинили таке продовження, у тому числі обставин непереборної сили, затримки фінансування витрат замовника, за умови що такі зміни не призведуть до збільшення суми, визначеної в договорі про закупівлю",
+      "title_uk": "Пункт 4 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "fiscalYearExtension": {
+      "description_en": "Еffect of the procurement contract may be extended for a period sufficient for conduction of the procurement procedure/simplified procurement at the beginning of the next year in volume that does not exceed 20% of the sum specified in the initial procurement contract concluded in the previous year, if expenditures for achieving this goal are approved in the prescribed manner",
+      "title_en": "Part 6 of Article 41",
+      "description_uk": "Дія договору про закупівлю може бути продовжена на строк, достатній для проведення процедури закупівлі/спрощеної закупівлі на початку наступного року в обсязі, що не перевищує 20 відсотків суми, визначеної в початковому договорі про закупівлю, укладеному в попередньому році, якщо видатки на досягнення цієї цілі затверджено в установленому порядку",
+      "title_uk": "Частина 6 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "priceClarification": {
+      "description_en": "Drawing up a contract price, specified in accordance with the approved project documentation for the purchase contract, specified in paragraph three of part one of this article",
+      "title_en": "Clause 2, Part 7, Article 41",
+      "description_uk": "Складання договірної ціни, уточненої відповідно до затвердженої проектної документації до договору про закупівлю, зазначеного в абзаці третьому частини першої цієї статті",
+      "title_uk": "Пункт 2 частини 7 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "itemPriceVariation": {
+      "description_en": "An increase in the price per unit of goods by up to 10 percent in proportion to the increase in the market price of such goods in the event of fluctuations in the market price of such goods, provided that such a change does not lead to an increase in the amount specified in the procurement contract; - no more than once every 90 days from the date of signing the procurement contract/making changes to such a contract regarding an increase in the price per unit of goods. The restriction on the timing of changes in the price per unit of goods does not apply in cases of changes in the terms of the contract for the procurement of gasoline and diesel fuel, natural gas, and electricity",
+      "title_en": "Clause 2, Part 5, Article 41",
+      "description_uk": "Збільшення ціни за одиницю товару до 10 відсотків пропорційно збільшенню ціни такого товару на ринку у разі коливання ціни такого товару на ринку за умови, що така зміна не призведе до збільшення суми, визначеної в договорі про закупівлю, - не частіше ніж один раз на 90 днів з моменту підписання договору про закупівлю/внесення змін до такого договору щодо збільшення ціни за одиницю товару. Обмеження щодо строків зміни ціни за одиницю товару не застосовується у випадках зміни умов договору про закупівлю бензину та дизельного пального, природного газу та електричної енергії",
+      "title_uk": "Пункт 2 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "priceReduction": {
+      "description_en": "Аpproval of price changes in the procurement contract in the direction of reduction (without changing the quantity (volume) and quality of goods, works and services), including in case of fluctuations in the price of goods on the market",
+      "title_en": "Clause 5, Part 5, Article 41",
+      "description_uk": "Погодження зміни ціни в договорі про закупівлю в бік зменшення (без зміни кількості (обсягу) та якості товарів, робіт і послуг), у тому числі у разі коливання ціни товару на ринку",
+      "title_uk": "Пункт 5 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "qualityImprovement": {
+      "description_en": "Іmprovement of the item's quality, provided that such improvement will not increase the sum of money specified in the procurement contract",
+      "title_en": "Clause 3, Part 5, Article 41",
+      "description_uk": "Покращення якості предмета закупівлі, за умови що таке покращення не призведе до збільшення суми, визначеної в договорі про закупівлю",
+      "title_uk": "Пункт 3 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "taxRate": {
+      "description_en": "Changes in the price in the purchase contract due to changes in tax and duty rates and/or changes in the conditions for granting tax benefits - in proportion to the change in such rates and/or tax benefits",
+      "title_en": "Clause 6, Part 5, Article 41",
+      "description_uk": "Зміни ціни в договорі про закупівлю у зв’язку зі зміною ставок податків і зборів та/або зміною умов щодо надання пільг з оподаткування - пропорційно до зміни таких ставок та/або пільг з оподаткування",
+      "title_uk": "Пункт 6 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "thirdParty": {
+      "description_en": "Changes in the consumer price index established in accordance with the legislation by state statistics bodies, changes in foreign currency exchange rates, changes in stock market quotes or Platts, ARGUS indicators of regulated prices (tariffs) and standards applied in the procurement contract, if the procurement contract establishes the procedure for changing the price",
+      "title_en": "Clause 7, Part 5, Article 41",
+      "description_uk": "Зміни встановленого згідно із законодавством органами державної статистики індексу споживчих цін, зміни курсу іноземної валюти, зміни біржових котирувань або показників Platts, ARGUS регульованих цін (тарифів) і нормативів, що застосовуються в договорі про закупівлю, у разі встановлення в договорі про закупівлю порядку зміни ціни",
+      "title_uk": "Пункт 7 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "volumeCuts": {
+      "description_en": "Reduction of the procurement's volume, particularly taking into account the actual expenditures of the procuring entity",
+      "title_en": "Clause 1, Part 5, Article 41",
+      "description_uk": "Зменшення обсягів закупівлі, зокрема з урахуванням фактичного обсягу видатків замовника",
+      "title_uk": "Пункт 1 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    }
+  },
+  "items": [
+    {
+      "id": "7f2dd5fa70434e91adc748a280da2e02",
+      "description": "Демонтаж світильників для люмінесцентних ламп",
+      "unit": {
+        "name": "штука",
+        "code": "H87"
+      },
+      "quantity": 36.0,
+      "classification": {
+        "description": "Електромонтажні роботи",
+        "scheme": "ДК021",
+        "id": "45310000-3"
+      },
+      "deliveryDate": {
+        "endDate": "2026-12-31T00:00:00+02:00"
+      },
+      "deliveryAddress": {
+        "streetAddress": "Бульварно-Кудрявська,27",
+        "locality": "Київ",
+        "region": "Київська область",
+        "postalCode": "01054",
+        "countryName": "Україна"
+      }
+    },
+    {
+      "id": "963cf9952471471692ef4f0b68aef316",
+      "description": "Монтаж світильників для люмінесцентних ламп, які встановлюються на штирах",
+      "unit": {
+        "name": "штука",
+        "code": "H87"
+      },
+      "quantity": 36.0,
+      "classification": {
+        "description": "Електромонтажні роботи",
+        "scheme": "ДК021",
+        "id": "45310000-3"
+      },
+      "deliveryDate": {
+        "endDate": "2026-12-31T00:00:00+02:00"
+      },
+      "deliveryAddress": {
+        "streetAddress": "Бульварно-Кудрявська,27",
+        "locality": "Київ",
+        "region": "Київська область",
+        "postalCode": "01054",
+        "countryName": "Україна"
+      }
+    },
+    {
+      "id": "75b34a376b7846cdbb1506635c5ff70a",
+      "description": "Демонтаж схованої електропроводки",
+      "unit": {
+        "name": "погонний метр",
+        "code": "LM"
+      },
+      "quantity": 120.0,
+      "classification": {
+        "description": "Електромонтажні роботи",
+        "scheme": "ДК021",
+        "id": "45310000-3"
+      },
+      "deliveryDate": {
+        "endDate": "2026-12-31T00:00:00+02:00"
+      },
+      "deliveryAddress": {
+        "streetAddress": "Бульварно-Кудрявська,27",
+        "locality": "Київ",
+        "region": "Київська область",
+        "postalCode": "01054",
+        "countryName": "Україна"
+      }
+    },
+    {
+      "id": "4c000612f9f147d8b642a574ead68b66",
+      "description": "Ремонт та перекладка проводів при схованій проводці в порожнинах перекриттів і перегородок",
+      "unit": {
+        "name": "погонний метр",
+        "code": "LM"
+      },
+      "quantity": 160.0,
+      "classification": {
+        "description": "Електромонтажні роботи",
+        "scheme": "ДК021",
+        "id": "45310000-3"
+      },
+      "deliveryDate": {
+        "endDate": "2026-12-31T00:00:00+02:00"
+      },
+      "deliveryAddress": {
+        "streetAddress": "Бульварно-Кудрявська,27",
+        "locality": "Київ",
+        "region": "Київська область",
+        "postalCode": "01054",
+        "countryName": "Україна"
+      }
+    }
+  ],
+  "procurementMethodType": "reporting",
+  "procuringEntity": {
+    "name": "ДЕРЖАВНА УСТАНОВА \"НАЦІОНАЛЬНИЙ ІНСТИТУТ ТРАВМАТОЛОГІЇ ТА ОРТОПЕДІЇ НАЦІОНАЛЬНОЇ АКАДЕМІЇ МЕДИЧНИХ НАУК УКРАЇНИ\"",
+    "identifier": {
+      "scheme": "UA-EDR",
+      "id": "02012007",
+      "legalName": "ДЕРЖАВНА УСТАНОВА \"НАЦІОНАЛЬНИЙ ІНСТИТУТ ТРАВМАТОЛОГІЇ ТА ОРТОПЕДІЇ НАЦІОНАЛЬНОЇ АКАДЕМІЇ МЕДИЧНИХ НАУК УКРАЇНИ\""
+    },
+    "address": {
+      "streetAddress": "ВУЛИЦЯ БУЛЬВАРНО-КУДРЯВСЬКА будинок 27",
+      "locality": "м. Київ",
+      "region": "м. Київ",
+      "postalCode": "01054",
+      "countryName": "Україна"
+    },
+    "contactPoint": {
+      "name": "Валентина Сушко",
+      "email": "ito_zakupivli@ukr.net",
+      "telephone": "+380503157072"
+    },
+    "kind": "general"
+  },
+  "value": {
+    "amount": 70393.0,
+    "currency": "UAH",
+    "valueAddedTaxIncluded": false
+  },
+  "awards": [
+    {
+      "id": "1d7161cd509f4bf4b2b43b3b59ee0cdd",
+      "status": "active",
+      "date": "2026-12-22T16:50:39.639974+02:00",
+      "qualified": true,
+      "suppliers": [
+        {
+          "name": "Плахута Олег Миколайович",
+          "identifier": {
+            "scheme": "UA-EDR",
+            "id": "3017904379",
+            "legalName": "Плахута Олег Миколайович"
+          },
+          "address": {
+            "streetAddress": "Новгород-Сіверський р-н село Бирине вулиця Шкільна будинок 17",
+            "locality": "",
+            "region": "Чернігівська область",
+            "postalCode": "16034",
+            "countryName": "Україна"
+          },
+          "scale": "sme"
+        }
+      ],
+      "value": {
+        "amount": 70393.0,
+        "currency": "UAH",
+        "valueAddedTaxIncluded": false
+      }
+    }
+  ],
+  "contracts": [
+    {
+      "id": "96716ba85d1247d79233f6ce3f7dcd55",
+      "status": "active",
+      "awardID": "1d7161cd509f4bf4b2b43b3b59ee0cdd",
+      "date": "2026-12-22T16:50:45.598115+02:00",
+      "contractID": "UA-2026-12-22-021918-a-a1",
+      "title": "ДК 021:2015: 45310000-3-Електромонтажні роботи (Послуги з аварійно-відновлювального поточного ремонту внутрішніх електричних мереж та освітлювального обладнання будівлі, пошкоджених внаслідок атаки БпЛА 13 листопада 2026 року)",
+      "description": "",
+      "value": {
+        "amount": 70393.0,
+        "currency": "UAH",
+        "valueAddedTaxIncluded": false,
+        "amountNet": 70393.0
+      }
+    }
+  ],
+  "id": "03928ae14ae04890a89c0952eb22d98d"
+}

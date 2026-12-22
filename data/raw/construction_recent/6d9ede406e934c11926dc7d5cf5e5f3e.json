@@ -1,0 +1,225 @@
+{
+  "description": "",
+  "date": "2026-12-22T16:38:39.258375+02:00",
+  "dateModified": "2026-12-22T16:38:39.258375+02:00",
+  "dateCreated": "2026-12-22T16:34:48.780604+02:00",
+  "tenderID": "UA-2026-12-22-021287-a",
+  "documents": [
+    {
+      "confidentiality": "public",
+      "description": "SHA1:ccf407ee4ad85b44ed591dda61c4e515f2768ec1;SHA2-384:434f60a24d7c0efe3957b3fb00000a269d960a95f79b6641e447d1ae6a622eeeb8b55cf358b8f74a0c46d778a9a63518;Antivirus: ESET Antivirus",
+      "relatedItem": "6d9ede406e934c11926dc7d5cf5e5f3e",
+      "id": "dbd0df42b4a645ae99bb30bfd0350b0a",
+      "datePublished": "2026-12-22T16:34:54.133841+02:00",
+      "hash": "md5:63f2cbb019a5efab0d75aa6af57784d4",
+      "title": "КБВ ТОВ  ЯСТРЕМ.docx",
+      "format": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "url": "https://public-docs.prozorro.gov.ua/get/999df1ea533c4830a991487011e1e2d5?Signature=JAAN5VoNjejg2JfD8RurvKSS%2Fbw43O7xSqSHu79GKJ2P8wItBTjCgvyZsVxvajrsbn9kDL2CNTeqt8UBTs9%2FDQ%3D%3D&KeyID=52462340",
+      "documentOf": "tender",
+      "dateModified": "2026-12-22T16:34:54.133841+02:00",
+      "author": "tender_owner",
+      "language": "uk"
+    },
+    {
+      "confidentiality": "public",
+      "documentType": "notice",
+      "description": "SHA1:29febf0f56e50d871d9a78413a3bb843d52c1d4b;SHA2-384:ab2500e771823b50d716998454508c4d8d9083a9d541fce8c994aa1518031ad62829b66563475b6f13317fbe7e84b7f0;Antivirus: ESET Antivirus",
+      "id": "4f7c1041b6404148b160d8d5242ca40d",
+      "datePublished": "2026-12-22T16:38:27.996317+02:00",
+      "hash": "md5:63c78474471537c42cc00e860558a6ca",
+      "title": "sign.p7s",
+      "format": "application/pkcs7-signature",
+      "url": "https://public-docs.prozorro.gov.ua/get/3caf611c80a8431aab484712bc943c68?Signature=kUn0RW1bvDAUv9kJ8mBOynkDsOeT8a92QfCb3Y7TC8vgI%2FcRzIZ1%2F84QILS3JrfzIYDev4ZLPZcliipTVEVOCQ%3D%3D&KeyID=52462340",
+      "documentOf": "tender",
+      "dateModified": "2026-12-22T16:38:28.313749+02:00",
+      "author": "tender_owner",
+      "language": "uk"
+    }
+  ],
+  "status": "complete",
+  "owner": "prom.ua",
+  "title": "Поточний ремонт приміщення КНП \"Монастириський ЦПМСД\" за адресою: вул. Бандери С., буд 5, м. Монастириська, Чортківський район, Тернопільська область (код  ДК 021:2015 45450000-6 Інші завершальні будівельні роботи)",
+  "mainProcurementCategory": "services",
+  "procurementMethod": "limited",
+  "plans": [
+    {
+      "id": "5cb7d7737dfc458dbd97a25aed64fc2c"
+    }
+  ],
+  "contractChangeRationaleTypes": {
+    "durationExtension": {
+      "description_en": "Extension of the period of the procurement contract duration and the term of obligations fulfilment regarding the transfer of goods, implementation of works and provision of services in case of documented objective circumstances that led to such extension, including circumstances of force majeure, delays in funding of procuring entitys expenditures, provided that such changes will not increase the sum of money specified in the procurement contract",
+      "title_en": "Clause 4, Part 5, Article 41",
+      "description_uk": "Продовження строку дії договору про закупівлю та строку виконання зобов’язань щодо передачі товару, виконання робіт, надання послуг у разі виникнення документально підтверджених об’єктивних обставин, що спричинили таке продовження, у тому числі обставин непереборної сили, затримки фінансування витрат замовника, за умови що такі зміни не призведуть до збільшення суми, визначеної в договорі про закупівлю",
+      "title_uk": "Пункт 4 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "fiscalYearExtension": {
+      "description_en": "Еffect of the procurement contract may be extended for a period sufficient for conduction of the procurement procedure/simplified procurement at the beginning of the next year in volume that does not exceed 20% of the sum specified in the initial procurement contract concluded in the previous year, if expenditures for achieving this goal are approved in the prescribed manner",
+      "title_en": "Part 6 of Article 41",
+      "description_uk": "Дія договору про закупівлю може бути продовжена на строк, достатній для проведення процедури закупівлі/спрощеної закупівлі на початку наступного року в обсязі, що не перевищує 20 відсотків суми, визначеної в початковому договорі про закупівлю, укладеному в попередньому році, якщо видатки на досягнення цієї цілі затверджено в установленому порядку",
+      "title_uk": "Частина 6 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "priceClarification": {
+      "description_en": "Drawing up a contract price, specified in accordance with the approved project documentation for the purchase contract, specified in paragraph three of part one of this article",
+      "title_en": "Clause 2, Part 7, Article 41",
+      "description_uk": "Складання договірної ціни, уточненої відповідно до затвердженої проектної документації до договору про закупівлю, зазначеного в абзаці третьому частини першої цієї статті",
+      "title_uk": "Пункт 2 частини 7 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "itemPriceVariation": {
+      "description_en": "An increase in the price per unit of goods by up to 10 percent in proportion to the increase in the market price of such goods in the event of fluctuations in the market price of such goods, provided that such a change does not lead to an increase in the amount specified in the procurement contract; - no more than once every 90 days from the date of signing the procurement contract/making changes to such a contract regarding an increase in the price per unit of goods. The restriction on the timing of changes in the price per unit of goods does not apply in cases of changes in the terms of the contract for the procurement of gasoline and diesel fuel, natural gas, and electricity",
+      "title_en": "Clause 2, Part 5, Article 41",
+      "description_uk": "Збільшення ціни за одиницю товару до 10 відсотків пропорційно збільшенню ціни такого товару на ринку у разі коливання ціни такого товару на ринку за умови, що така зміна не призведе до збільшення суми, визначеної в договорі про закупівлю, - не частіше ніж один раз на 90 днів з моменту підписання договору про закупівлю/внесення змін до такого договору щодо збільшення ціни за одиницю товару. Обмеження щодо строків зміни ціни за одиницю товару не застосовується у випадках зміни умов договору про закупівлю бензину та дизельного пального, природного газу та електричної енергії",
+      "title_uk": "Пункт 2 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "priceReduction": {
+      "description_en": "Аpproval of price changes in the procurement contract in the direction of reduction (without changing the quantity (volume) and quality of goods, works and services), including in case of fluctuations in the price of goods on the market",
+      "title_en": "Clause 5, Part 5, Article 41",
+      "description_uk": "Погодження зміни ціни в договорі про закупівлю в бік зменшення (без зміни кількості (обсягу) та якості товарів, робіт і послуг), у тому числі у разі коливання ціни товару на ринку",
+      "title_uk": "Пункт 5 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "qualityImprovement": {
+      "description_en": "Іmprovement of the item's quality, provided that such improvement will not increase the sum of money specified in the procurement contract",
+      "title_en": "Clause 3, Part 5, Article 41",
+      "description_uk": "Покращення якості предмета закупівлі, за умови що таке покращення не призведе до збільшення суми, визначеної в договорі про закупівлю",
+      "title_uk": "Пункт 3 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "taxRate": {
+      "description_en": "Changes in the price in the purchase contract due to changes in tax and duty rates and/or changes in the conditions for granting tax benefits - in proportion to the change in such rates and/or tax benefits",
+      "title_en": "Clause 6, Part 5, Article 41",
+      "description_uk": "Зміни ціни в договорі про закупівлю у зв’язку зі зміною ставок податків і зборів та/або зміною умов щодо надання пільг з оподаткування - пропорційно до зміни таких ставок та/або пільг з оподаткування",
+      "title_uk": "Пункт 6 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "thirdParty": {
+      "description_en": "Changes in the consumer price index established in accordance with the legislation by state statistics bodies, changes in foreign currency exchange rates, changes in stock market quotes or Platts, ARGUS indicators of regulated prices (tariffs) and standards applied in the procurement contract, if the procurement contract establishes the procedure for changing the price",
+      "title_en": "Clause 7, Part 5, Article 41",
+      "description_uk": "Зміни встановленого згідно із законодавством органами державної статистики індексу споживчих цін, зміни курсу іноземної валюти, зміни біржових котирувань або показників Platts, ARGUS регульованих цін (тарифів) і нормативів, що застосовуються в договорі про закупівлю, у разі встановлення в договорі про закупівлю порядку зміни ціни",
+      "title_uk": "Пункт 7 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "volumeCuts": {
+      "description_en": "Reduction of the procurement's volume, particularly taking into account the actual expenditures of the procuring entity",
+      "title_en": "Clause 1, Part 5, Article 41",
+      "description_uk": "Зменшення обсягів закупівлі, зокрема з урахуванням фактичного обсягу видатків замовника",
+      "title_uk": "Пункт 1 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    }
+  },
+  "items": [
+    {
+      "id": "b9f00e961bf24bca93af43e2e08212ce",
+      "description": "Поточний ремонт приміщення КНП \"Монастириський ЦПМСД\" за адресою: вул. Бандери С., буд 5, м. Монастириська, Чортківський район, Тернопільська область (код  ДК 021:2015 45450000-6 Інші завершальні будівельні роботи)",
+      "unit": {
+        "name": "послуга",
+        "code": "E48"
+      },
+      "quantity": 1.0,
+      "classification": {
+        "description": "Інші завершальні будівельні роботи",
+        "scheme": "ДК021",
+        "id": "45450000-6"
+      },
+      "deliveryDate": {
+        "endDate": "2026-12-31T00:00:00+02:00"
+      },
+      "deliveryAddress": {
+        "streetAddress": "Степана Бандери, 5",
+        "locality": "місто Монастириська",
+        "region": "Тернопільська область",
+        "postalCode": "48300",
+        "countryName": "Україна"
+      }
+    }
+  ],
+  "procurementMethodType": "reporting",
+  "procuringEntity": {
+    "name": "КОМУНАЛЬНЕ НЕКОМЕРЦІЙНЕ ПІДПРИЄМСТВО \"МОНАСТИРИСЬКИЙ  ЦЕНТР ПЕРВИННОЇ МЕДИКО-САНІТАРНОЇ ДОПОМОГИ\" МОНАСТИРИСЬКОЇ МІСЬКОЇ РАДИ",
+    "identifier": {
+      "scheme": "UA-EDR",
+      "id": "38288860",
+      "legalName": "КОМУНАЛЬНЕ НЕКОМЕРЦІЙНЕ ПІДПРИЄМСТВО \"МОНАСТИРИСЬКИЙ  ЦЕНТР ПЕРВИННОЇ МЕДИКО-САНІТАРНОЇ ДОПОМОГИ\" МОНАСТИРИСЬКОЇ МІСЬКОЇ РАДИ"
+    },
+    "address": {
+      "streetAddress": "вул. Бандери С., 5",
+      "locality": "м. Монастириська",
+      "region": "Тернопільська область",
+      "postalCode": "48300",
+      "countryName": "Україна"
+    },
+    "contactPoint": {
+      "name": "Оксана Лазебнік",
+      "email": "mon_cpmsd@ukr.net",
+      "telephone": "+0355522010"
+    },
+    "kind": "general"
+  },
+  "value": {
+    "amount": 134084.3,
+    "currency": "UAH",
+    "valueAddedTaxIncluded": false
+  },
+  "awards": [
+    {
+      "id": "ea88c9cd94af4640bcaefaeb62134244",
+      "status": "active",
+      "date": "2026-12-22T16:38:29.078381+02:00",
+      "qualified": true,
+      "suppliers": [
+        {
+          "name": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"ЯСТРЕМ\"",
+          "identifier": {
+            "scheme": "UA-EDR",
+            "id": "31878024",
+            "legalName": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"ЯСТРЕМ\""
+          },
+          "address": {
+            "streetAddress": "Чортківський р-н місто Бучач вул.Галицька будинок 182",
+            "locality": "",
+            "region": "Тернопільська область",
+            "postalCode": "48403",
+            "countryName": "Україна"
+          },
+          "scale": "sme"
+        }
+      ],
+      "value": {
+        "amount": 134084.3,
+        "currency": "UAH",
+        "valueAddedTaxIncluded": false
+      }
+    }
+  ],
+  "contracts": [
+    {
+      "id": "632f25e0f74143878a9b9f23d87f9659",
+      "status": "active",
+      "awardID": "ea88c9cd94af4640bcaefaeb62134244",
+      "date": "2026-12-22T16:38:39.258375+02:00",
+      "contractID": "UA-2026-12-22-021287-a-a1",
+      "title": "Поточний ремонт приміщення КНП \"Монастириський ЦПМСД\" за адресою: вул. Бандери С., буд 5, м. Монастириська, Чортківський район, Тернопільська область (код  ДК 021:2015 45450000-6 Інші завершальні будівельні роботи)",
+      "description": "",
+      "value": {
+        "amount": 134084.3,
+        "currency": "UAH",
+        "valueAddedTaxIncluded": false,
+        "amountNet": 134084.3
+      }
+    }
+  ],
+  "id": "6d9ede406e934c11926dc7d5cf5e5f3e"
+}

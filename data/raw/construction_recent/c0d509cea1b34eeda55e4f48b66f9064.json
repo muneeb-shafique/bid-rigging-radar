@@ -1,0 +1,210 @@
+{
+  "description": "",
+  "date": "2026-12-22T17:01:26.732431+02:00",
+  "dateModified": "2026-12-22T17:01:26.732431+02:00",
+  "dateCreated": "2026-12-22T17:00:49.860860+02:00",
+  "tenderID": "UA-2026-12-22-022341-a",
+  "documents": [
+    {
+      "confidentiality": "public",
+      "documentType": "notice",
+      "description": "SHA1:a684ac4949a6cd751d9a3bf2c8696382233a4a64;SHA2-384:c854df9d9befa0db021efb242492c66fd5ebb3467a3022435fd32404c2fb4a492417510133cd82f1e83951fd3da2af36;Antivirus: ESET Antivirus",
+      "id": "a3c77af67fd54462bf3f1614a95b2e42",
+      "datePublished": "2026-12-22T17:01:22.420439+02:00",
+      "hash": "md5:57db333234e36a031c749eabbea7e982",
+      "title": "sign.p7s",
+      "format": "application/pkcs7-signature",
+      "url": "https://public-docs.prozorro.gov.ua/get/c757c442a3894bc59608fb87e7e0579f?Signature=RPxAhwZRCFXCf6jXYz%2B31dEKvyn6qar%2BHjOUW0aCGSAVqqtwNdUJpq2CP%2FStm4iA7Fg1QB%2FjJBOtMNELqWmXAw%3D%3D&KeyID=52462340",
+      "documentOf": "tender",
+      "dateModified": "2026-12-22T17:01:22.617332+02:00",
+      "author": "tender_owner",
+      "language": "uk"
+    }
+  ],
+  "status": "complete",
+  "owner": "prom.ua",
+  "title": "Монтаж кондиціонерів, прокладання кабелів",
+  "mainProcurementCategory": "services",
+  "procurementMethod": "limited",
+  "plans": [
+    {
+      "id": "128e68d6ce9d4c0787e69600c12668fd"
+    }
+  ],
+  "contractChangeRationaleTypes": {
+    "durationExtension": {
+      "description_en": "Extension of the period of the procurement contract duration and the term of obligations fulfilment regarding the transfer of goods, implementation of works and provision of services in case of documented objective circumstances that led to such extension, including circumstances of force majeure, delays in funding of procuring entitys expenditures, provided that such changes will not increase the sum of money specified in the procurement contract",
+      "title_en": "Clause 4, Part 5, Article 41",
+      "description_uk": "Продовження строку дії договору про закупівлю та строку виконання зобов’язань щодо передачі товару, виконання робіт, надання послуг у разі виникнення документально підтверджених об’єктивних обставин, що спричинили таке продовження, у тому числі обставин непереборної сили, затримки фінансування витрат замовника, за умови що такі зміни не призведуть до збільшення суми, визначеної в договорі про закупівлю",
+      "title_uk": "Пункт 4 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "fiscalYearExtension": {
+      "description_en": "Еffect of the procurement contract may be extended for a period sufficient for conduction of the procurement procedure/simplified procurement at the beginning of the next year in volume that does not exceed 20% of the sum specified in the initial procurement contract concluded in the previous year, if expenditures for achieving this goal are approved in the prescribed manner",
+      "title_en": "Part 6 of Article 41",
+      "description_uk": "Дія договору про закупівлю може бути продовжена на строк, достатній для проведення процедури закупівлі/спрощеної закупівлі на початку наступного року в обсязі, що не перевищує 20 відсотків суми, визначеної в початковому договорі про закупівлю, укладеному в попередньому році, якщо видатки на досягнення цієї цілі затверджено в установленому порядку",
+      "title_uk": "Частина 6 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "priceClarification": {
+      "description_en": "Drawing up a contract price, specified in accordance with the approved project documentation for the purchase contract, specified in paragraph three of part one of this article",
+      "title_en": "Clause 2, Part 7, Article 41",
+      "description_uk": "Складання договірної ціни, уточненої відповідно до затвердженої проектної документації до договору про закупівлю, зазначеного в абзаці третьому частини першої цієї статті",
+      "title_uk": "Пункт 2 частини 7 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "itemPriceVariation": {
+      "description_en": "An increase in the price per unit of goods by up to 10 percent in proportion to the increase in the market price of such goods in the event of fluctuations in the market price of such goods, provided that such a change does not lead to an increase in the amount specified in the procurement contract; - no more than once every 90 days from the date of signing the procurement contract/making changes to such a contract regarding an increase in the price per unit of goods. The restriction on the timing of changes in the price per unit of goods does not apply in cases of changes in the terms of the contract for the procurement of gasoline and diesel fuel, natural gas, and electricity",
+      "title_en": "Clause 2, Part 5, Article 41",
+      "description_uk": "Збільшення ціни за одиницю товару до 10 відсотків пропорційно збільшенню ціни такого товару на ринку у разі коливання ціни такого товару на ринку за умови, що така зміна не призведе до збільшення суми, визначеної в договорі про закупівлю, - не частіше ніж один раз на 90 днів з моменту підписання договору про закупівлю/внесення змін до такого договору щодо збільшення ціни за одиницю товару. Обмеження щодо строків зміни ціни за одиницю товару не застосовується у випадках зміни умов договору про закупівлю бензину та дизельного пального, природного газу та електричної енергії",
+      "title_uk": "Пункт 2 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "priceReduction": {
+      "description_en": "Аpproval of price changes in the procurement contract in the direction of reduction (without changing the quantity (volume) and quality of goods, works and services), including in case of fluctuations in the price of goods on the market",
+      "title_en": "Clause 5, Part 5, Article 41",
+      "description_uk": "Погодження зміни ціни в договорі про закупівлю в бік зменшення (без зміни кількості (обсягу) та якості товарів, робіт і послуг), у тому числі у разі коливання ціни товару на ринку",
+      "title_uk": "Пункт 5 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "qualityImprovement": {
+      "description_en": "Іmprovement of the item's quality, provided that such improvement will not increase the sum of money specified in the procurement contract",
+      "title_en": "Clause 3, Part 5, Article 41",
+      "description_uk": "Покращення якості предмета закупівлі, за умови що таке покращення не призведе до збільшення суми, визначеної в договорі про закупівлю",
+      "title_uk": "Пункт 3 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "taxRate": {
+      "description_en": "Changes in the price in the purchase contract due to changes in tax and duty rates and/or changes in the conditions for granting tax benefits - in proportion to the change in such rates and/or tax benefits",
+      "title_en": "Clause 6, Part 5, Article 41",
+      "description_uk": "Зміни ціни в договорі про закупівлю у зв’язку зі зміною ставок податків і зборів та/або зміною умов щодо надання пільг з оподаткування - пропорційно до зміни таких ставок та/або пільг з оподаткування",
+      "title_uk": "Пункт 6 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "thirdParty": {
+      "description_en": "Changes in the consumer price index established in accordance with the legislation by state statistics bodies, changes in foreign currency exchange rates, changes in stock market quotes or Platts, ARGUS indicators of regulated prices (tariffs) and standards applied in the procurement contract, if the procurement contract establishes the procedure for changing the price",
+      "title_en": "Clause 7, Part 5, Article 41",
+      "description_uk": "Зміни встановленого згідно із законодавством органами державної статистики індексу споживчих цін, зміни курсу іноземної валюти, зміни біржових котирувань або показників Platts, ARGUS регульованих цін (тарифів) і нормативів, що застосовуються в договорі про закупівлю, у разі встановлення в договорі про закупівлю порядку зміни ціни",
+      "title_uk": "Пункт 7 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "volumeCuts": {
+      "description_en": "Reduction of the procurement's volume, particularly taking into account the actual expenditures of the procuring entity",
+      "title_en": "Clause 1, Part 5, Article 41",
+      "description_uk": "Зменшення обсягів закупівлі, зокрема з урахуванням фактичного обсягу видатків замовника",
+      "title_uk": "Пункт 1 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    }
+  },
+  "items": [
+    {
+      "id": "e012a92d1d1a4e03b718437c767f0236",
+      "description": "Монтаж кондиціонерів, прокладання кабелів",
+      "unit": {
+        "name": "послуга",
+        "code": "E48"
+      },
+      "quantity": 3.0,
+      "classification": {
+        "description": "Встановлення вентиляційних систем і систем кондиціонування повітря",
+        "scheme": "ДК021",
+        "id": "45331200-8"
+      },
+      "deliveryDate": {
+        "endDate": "2026-12-18T00:00:00+02:00"
+      },
+      "deliveryAddress": {
+        "streetAddress": "   вул. А. Міцкевича, 10",
+        "locality": "Ковель",
+        "region": "Волинська область",
+        "postalCode": "45000",
+        "countryName": "Україна"
+      }
+    }
+  ],
+  "procurementMethodType": "reporting",
+  "procuringEntity": {
+    "name": "Управління культури, молоді, спорту та туризму виконавчого комітету Ковельської міської ради\n",
+    "identifier": {
+      "scheme": "UA-EDR",
+      "id": "05396534",
+      "legalName": "Управління культури, молоді, спорту та туризму виконавчого комітету Ковельської міської ради\n"
+    },
+    "address": {
+      "streetAddress": "вул. Незалежності, 89",
+      "locality": "м. Ковель",
+      "region": "Волинська область",
+      "postalCode": "45000",
+      "countryName": "Україна"
+    },
+    "contactPoint": {
+      "name": "Наталія Батура",
+      "email": "nataliiab927@gmail.com",
+      "telephone": "+380501958078"
+    },
+    "kind": "general"
+  },
+  "value": {
+    "amount": 28300.0,
+    "currency": "UAH",
+    "valueAddedTaxIncluded": false
+  },
+  "awards": [
+    {
+      "id": "c5aa1dde666c4e8e9461dbb64d8ca696",
+      "status": "active",
+      "date": "2026-12-22T17:01:23.375413+02:00",
+      "qualified": true,
+      "suppliers": [
+        {
+          "name": "КЛІМУК ЮЛІЯ СТЕПАНІВНА",
+          "identifier": {
+            "scheme": "UA-EDR",
+            "id": "3083214341",
+            "legalName": "КЛІМУК ЮЛІЯ СТЕПАНІВНА"
+          },
+          "address": {
+            "streetAddress": "Ковельський р-н місто Ковель вул. Косачів будинок 1 квартира 56",
+            "locality": "",
+            "region": "Волинська область",
+            "postalCode": "45001",
+            "countryName": "Україна"
+          },
+          "scale": "sme"
+        }
+      ],
+      "value": {
+        "amount": 28300.0,
+        "currency": "UAH",
+        "valueAddedTaxIncluded": false
+      }
+    }
+  ],
+  "contracts": [
+    {
+      "id": "c44a67d57da64669b53a0bf0c5d752bf",
+      "status": "active",
+      "awardID": "c5aa1dde666c4e8e9461dbb64d8ca696",
+      "date": "2026-12-22T17:01:26.732431+02:00",
+      "contractID": "UA-2026-12-22-022341-a-a1",
+      "title": "Монтаж кондиціонерів, прокладання кабелів",
+      "description": "",
+      "value": {
+        "amount": 28300.0,
+        "currency": "UAH",
+        "valueAddedTaxIncluded": false,
+        "amountNet": 28300.0
+      }
+    }
+  ],
+  "id": "c0d509cea1b34eeda55e4f48b66f9064"
+}

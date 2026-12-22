@@ -1,0 +1,484 @@
+{
+  "description": "",
+  "date": "2026-12-22T16:24:15.107050+02:00",
+  "dateModified": "2026-12-22T16:29:11.134760+02:00",
+  "dateCreated": "2026-12-22T16:22:12.839108+02:00",
+  "tenderID": "UA-2026-12-22-020671-a",
+  "documents": [
+    {
+      "confidentiality": "public",
+      "description": "SHA1:b93a71511f6109d6d5e6bd0431401138450b2687;SHA2-384:63b8cb121973d8ec9feb4461c908223fe1b9f119b510b7843d5652e11774ecfbb4d58a4ee46acad5e0eaef74c95e6f28;Antivirus: ESET Antivirus",
+      "relatedItem": "2898a89c1f80487a865296e61a531960",
+      "id": "a6bf2ad6226e43fa95642abab6baa868",
+      "datePublished": "2026-12-22T16:22:21.995142+02:00",
+      "hash": "md5:33139f9f3b1bb8041fe5c5f4d12a3744",
+      "title": "Витяг МВС А. Безручко(3).pdf",
+      "format": "application/pdf",
+      "url": "https://public-docs.prozorro.gov.ua/get/17b78703a1c74967903890ce367c2783?Signature=8PtFeAkubHauG0rw9D80C1Mq8UXfpNYuI6PzOUw%2FrMbVFIdinOc8qpkaz10wqNC3Zk6kZHEaGyk3kcipY3vQDQ%3D%3D&KeyID=52462340",
+      "documentOf": "tender",
+      "dateModified": "2026-12-22T16:22:21.995142+02:00",
+      "author": "tender_owner",
+      "language": "uk"
+    },
+    {
+      "confidentiality": "public",
+      "description": "SHA1:1ff1f26e467a0e525052c37e0a0bf6f05888ce35;SHA2-384:1762a9ff56dfc7c9c3a18f6449bad678263b5fe113be8291cc46741ee34d306c9ca400f9ec76a7203d94d835649cca53;Antivirus: ESET Antivirus",
+      "relatedItem": "2898a89c1f80487a865296e61a531960",
+      "id": "346397db86a84ed3b7a1da8b852ce180",
+      "datePublished": "2026-12-22T16:22:21.995142+02:00",
+      "hash": "md5:1b049d8b44e5a2b19cace57eb3a0a8ee",
+      "title": "Довідка п.47 ТОВ Сумимостобуд.pdf",
+      "format": "application/pdf",
+      "url": "https://public-docs.prozorro.gov.ua/get/8c85f0c699f5471a98d2f2ee10a2133d?Signature=kWfpTaxtLhtUs4t%2BKqQadE41AHKuET6nWnHicDDY8jMaz0Ozjs%2FM9%2Buka565YhKcmQYRprQ%2FAa1yAXn6Nd3BDg%3D%3D&KeyID=52462340",
+      "documentOf": "tender",
+      "dateModified": "2026-12-22T16:22:21.995142+02:00",
+      "author": "tender_owner",
+      "language": "uk"
+    },
+    {
+      "confidentiality": "public",
+      "description": "SHA1:0a97b5e87f72c5d58209cb211bae106035502534;SHA2-384:bcd45bd0680361be9f394d3417d39f5a8dfff22a3e667f289628b88efee30a75fde7bd153e0b35cda51a271693a1ebe3;Antivirus: ESET Antivirus",
+      "relatedItem": "2898a89c1f80487a865296e61a531960",
+      "id": "5472c7ddb0b943489836f5de23bee4a0",
+      "datePublished": "2026-12-22T16:22:21.995142+02:00",
+      "hash": "md5:a7b274b1fa161e3e889b901d3220b7d4",
+      "title": "Довідка про кінцевого бенефіціарного власника.pdf",
+      "format": "application/pdf",
+      "url": "https://public-docs.prozorro.gov.ua/get/5bfac17a32874ac5b7c4945989b144e9?Signature=4%2BkqVFwgKalZ7uB1byHmiz3Lvx%2FOkkzFvptpNkF2zLj1RgiwmrdQfZzBWonAxEXFSWmr38CWs60KJ4NvkhnnDw%3D%3D&KeyID=52462340",
+      "documentOf": "tender",
+      "dateModified": "2026-12-22T16:22:21.995142+02:00",
+      "author": "tender_owner",
+      "language": "uk"
+    },
+    {
+      "confidentiality": "public",
+      "description": "SHA1:084f84c35e8b360939d4d4ecca097888f39beac2;SHA2-384:bf87cd0b6e890e9e7303ef4ffb7f4acdde0566d0b06bcb3365cb1adc8d46e8d9ee10e79c49d5fbbc6a3e6128392b4ade;Antivirus: ESET Antivirus",
+      "relatedItem": "2898a89c1f80487a865296e61a531960",
+      "id": "87dae39508234576964cb60fa3f88663",
+      "datePublished": "2026-12-22T16:22:21.995142+02:00",
+      "hash": "md5:3679cabc2b899819a504431ad136d6cc",
+      "title": "Експертний звіт 29 школа коригування.pdf",
+      "format": "application/pdf",
+      "url": "https://public-docs.prozorro.gov.ua/get/ef6e40b9e3f14869bbaf04c9cdcbdf77?Signature=qoXT%2BRjD8LVo1T8Ke1s5OoDh66UyU9iacxmEhWewe14CtmkU1MqQiGB7rWJ4DbRzJm3IMjVKJfheOCK0RJO2Ag%3D%3D&KeyID=52462340",
+      "documentOf": "tender",
+      "dateModified": "2026-12-22T16:22:21.995142+02:00",
+      "author": "tender_owner",
+      "language": "uk"
+    },
+    {
+      "confidentiality": "public",
+      "description": "SHA1:83cb980bd4670ca7da306d93d82c071798a7bc64;SHA2-384:186abbf147154109e9c6d7e7e6e8690be6453f94f47192b607c060b399e895c5438ae413a0be7f2a12e006f133a03c5c;Antivirus: ESET Antivirus",
+      "relatedItem": "2898a89c1f80487a865296e61a531960",
+      "id": "e67ac32b7240407dab46f06f380e4afc",
+      "datePublished": "2026-12-22T16:22:21.995142+02:00",
+      "hash": "md5:bb92ffe4df8f8a6bef9489b71ecee2c3",
+      "title": "ЗКР.pdf",
+      "format": "application/pdf",
+      "url": "https://public-docs.prozorro.gov.ua/get/16b9517a041c4aad875b7ccae25ac1b5?Signature=DfE11S7ihl%2FsHYDftRFY4TJuScPFIJaBVFBPujWv%2BOJ%2F%2FQpexIUBfOhSrI%2FO30N2lnUYZxX2cO84kkGqVysPCQ%3D%3D&KeyID=52462340",
+      "documentOf": "tender",
+      "dateModified": "2026-12-22T16:22:21.995142+02:00",
+      "author": "tender_owner",
+      "language": "uk"
+    },
+    {
+      "confidentiality": "public",
+      "description": "SHA1:87a70c1e7ba7ae628d19cef76f9363fd83bd7ae1;SHA2-384:0e8aee144c99cfd1f80c8b41ae8811954f7af4908e8d650f5eac56b1d0d6405cdfcf71c71d915ae87c18854e226155d7;Antivirus: ESET Antivirus",
+      "relatedItem": "2898a89c1f80487a865296e61a531960",
+      "id": "629e9e90082b4cf88c2774d5c92f57c5",
+      "datePublished": "2026-12-22T16:22:21.995142+02:00",
+      "hash": "md5:c6ab7d1a71e0d90136e0eaf2159e6929",
+      "title": "Лист ТОВ Сумимостобуд додаткові роботи (з).pdf",
+      "format": "application/pdf",
+      "url": "https://public-docs.prozorro.gov.ua/get/97e61564d66d4a4e999d09addd263f39?Signature=NhVpm6IogGbU51Rt8eLEezzY4kOsmo3F6CIrvHJG70GpVXK3WYbyOBCOqll1ZtcJjSfiXg7fkP0%2FK6G8RQa4Dw%3D%3D&KeyID=52462340",
+      "documentOf": "tender",
+      "dateModified": "2026-12-22T16:22:21.995142+02:00",
+      "author": "tender_owner",
+      "language": "uk"
+    },
+    {
+      "confidentiality": "public",
+      "description": "SHA1:98740ba12c2c808386589dfddb02726e14f13184;SHA2-384:9216f467c25f6a0a2184a5d12d1e97440c319e901fda6c61217088312ae1b5bc8b1ec46d32e9d6e9eaba5c8c11190870;Antivirus: ESET Antivirus",
+      "relatedItem": "2898a89c1f80487a865296e61a531960",
+      "id": "9d6c71d58e064cb99a1613705c5ed82c",
+      "datePublished": "2026-12-22T16:22:21.995142+02:00",
+      "hash": "md5:6da1fabd25e88cc109c1dcab423f39b7",
+      "title": "Наказ від 22.12.2026 № П-166.pdf",
+      "format": "application/pdf",
+      "url": "https://public-docs.prozorro.gov.ua/get/125c2781063d4f17885504bfdf68e2e4?Signature=yS%2Fkhr7xg4suQAacT8vAZEcNIdzMxhHVRHuVFN7tutGNWvu40PYcv8lYb8cTuZyxLDramD1m%2BYAexNFxHcfaCQ%3D%3D&KeyID=52462340",
+      "documentOf": "tender",
+      "dateModified": "2026-12-22T16:22:21.995142+02:00",
+      "author": "tender_owner",
+      "language": "uk"
+    },
+    {
+      "confidentiality": "public",
+      "description": "SHA1:ba4c6b3e382ceaaadda1b924250045ea096c4982;SHA2-384:6467499cf3626b66626f05daea795751db16d9a75c36831bdd8f254de685dd130707327fea0b53e62890dd15c55a38c6;Antivirus: ESET Antivirus",
+      "relatedItem": "2898a89c1f80487a865296e61a531960",
+      "id": "ebb14b9c89c2446da77063fc5bc11abf",
+      "datePublished": "2026-12-22T16:22:21.995142+02:00",
+      "hash": "md5:ecf8870e99f77938618f7c8445c03452",
+      "title": "Розпорядження затвердження ОДА ПКД ССШ 29 21.12.2026.pdf",
+      "format": "application/pdf",
+      "url": "https://public-docs.prozorro.gov.ua/get/bb3cc152ad7f4e119b90ff112328c330?Signature=p0TpePiGPb2CuN%2BOy8wKmgUubntPtDnYYkYI0ZKwTB0Np1t2fw%2BBQozpCyp2JuCNwXpS8EXgJcBALvo5ntSVAQ%3D%3D&KeyID=52462340",
+      "documentOf": "tender",
+      "dateModified": "2026-12-22T16:22:21.995142+02:00",
+      "author": "tender_owner",
+      "language": "uk"
+    },
+    {
+      "confidentiality": "public",
+      "documentType": "notice",
+      "description": "SHA1:6e0419f9bb0e644896d429e9f46472873a326cda;SHA2-384:b137949aea1436f85859ca6c74ee7f811b07b5aac6c894930808ea6a85c705a9307940975971f4f41c29c448b0c6c33c;Antivirus: ESET Antivirus",
+      "id": "6c208cdd94ee4db5a8756683cca14b62",
+      "datePublished": "2026-12-22T16:24:14.548374+02:00",
+      "hash": "md5:e6759727aaab84d6c43d88de64fb6b7f",
+      "title": "sign.p7s",
+      "format": "application/pkcs7-signature",
+      "url": "https://public-docs.prozorro.gov.ua/get/d389faa9b3334e5884ce0b19dba8367f?Signature=OPLnpEX9F7MWpGw94qqv7KcUzyPFckQNaXqyNjLVUdX8UCRcVtUbR%2F92Y3A2AF%2BOggRFzyQU4eMf8Qwu5mhaBg%3D%3D&KeyID=52462340",
+      "documentOf": "tender",
+      "dateModified": "2026-12-22T16:24:14.832474+02:00",
+      "author": "tender_owner",
+      "language": "uk"
+    }
+  ],
+  "status": "active",
+  "owner": "prom.ua",
+  "title": "Нове будівництво захисної споруди цивільного захисту (протирадіаційне укриття) на території КУ Сумська СШ № 29, м. Суми за адресою: м. Суми, вул. Заливна, 25, Коригування, ДК 021:2015, код 45214000-0 «Будівництво освітніх та науково-дослідних закладів»",
+  "mainProcurementCategory": "works",
+  "procurementMethod": "limited",
+  "plans": [
+    {
+      "id": "77d867b603af477e8b97e84a2c6bda28"
+    }
+  ],
+  "contractChangeRationaleTypes": {
+    "durationExtension": {
+      "description_en": "Еxtension of the period of the procurement contract duration and the term of obligations fulfilment regarding the transfer of goods, implementation of works and provision of services in case of documented objective circumstances that led to such extension, including circumstances of force majeure, delays in funding of procuring entitys expenditures, provided that such changes will not increase the sum of money specified in the procurement contract",
+      "title_en": "Subparagraph 4 of paragraph 19",
+      "description_uk": "Продовження строку дії договору про закупівлю та/або строку виконання зобов’язань щодо передачі товару, виконання робіт, надання послуг у разі виникнення документально підтверджених об’єктивних обставин, що спричинили таке продовження, у тому числі обставин непереборної сили, затримки фінансування витрат замовника, за умови, що такі зміни не призведуть до збільшення суми, визначеної в договорі про закупівлю",
+      "title_uk": "Підпункт 4 пункту 19",
+      "uri": "https://zakon.rada.gov.ua/laws/show/1178-2022-%D0%BF/conv#n426",
+      "scheme": "DECREE1178"
+    },
+    "fiscalYearExtension": {
+      "description_en": "The validity of the procurement contract may be extended for a period sufficient to conduct the procurement/simplified procurement procedure at the beginning of the following year in an amount not exceeding 20 percent of the amount specified in the initial procurement contract concluded in the previous year, if the expenditures to achieve this goal have been approved in accordance with the established procedure",
+      "title_en": "Subparagraph 8 of paragraph 19",
+      "description_uk": "Дія договору про закупівлю може бути продовжена на строк, достатній для проведення процедури закупівлі/спрощеної закупівлі на початку наступного року в обсязі, що не перевищує 20 відсотків суми, визначеної в початковому договорі про закупівлю, укладеному в попередньому році, якщо видатки на досягнення цієї цілі затверджено в установленому порядку",
+      "title_uk": "Підпункт 8 пункту 19",
+      "uri": "https://zakon.rada.gov.ua/laws/show/1178-2022-%D0%BF/conv#n426",
+      "scheme": "DECREE1178"
+    },
+    "itemPriceChange": {
+      "description_en": "An increase in the price per unit of goods agreed by the parties by no more than 10 percent in proportion to the fluctuation in the price of such goods on the market that occurred from the date of conclusion of the procurement contract (in the event of an increase in the price per unit of goods under this subparagraph for the first time) or from the date of the last amendment to the procurement contract in terms of price changes (in the event of an increase in the price per unit of goods under this subparagraph for the second and subsequent times), subject to documentary confirmation of such fluctuations. Such amendments to the procurement contract may be made no earlier than 90 days from the date of signing the procurement contract or making amendments to it regarding an increase in the unit price of the goods, provided that such amendments do not lead to an increase in the amount specified in the procurement contract. The restriction on the timing of amendments to the procurement contract regarding an increase in the unit price of goods shall not apply in the event of a change in the terms of the procurement contract for gasoline and diesel fuel, natural gas, and electricity. The restriction on increasing the unit price by no more than 10 percent applies to each individual case of increasing the unit price (without limiting the number of changes). The changed unit price shall not exceed 50 percent of the unit price specified in the initial procurement contract",
+      "title_en": "Subparagraph 2 of paragraph 19",
+      "description_uk": "Узгодженого сторонами збільшення ціни за одиницю товару не більше ніж на 10 відсотків пропорційно коливанню ціни такого товару на ринку, що відбулося з дня укладення договору про закупівлю (у разі збільшення ціни за одиницю товару за цим підпунктом вперше) або з дня останнього внесення змін до договору про закупівлю в частині зміни ціни (у разі збільшення ціни за одиницю товару за цим підпунктом вдруге і далі), за умови документального підтвердження такого коливання. Такі зміни до договору про закупівлю можуть бути внесені не раніше 90 днів з дня підписання договору про закупівлю або внесення до нього змін щодо збільшення ціни за одиницю товару за умови, що такі зміни не призведуть до збільшення суми, визначеної в договорі про закупівлю. Обмеження стосовно строків внесення змін до договору про закупівлю щодо збільшення ціни за одиницю товару не застосовується у разі зміни умов договору про закупівлю бензину та дизельного пального, природного газу та електричної енергії. Обмеження щодо збільшення ціни за одиницю товару не більше ніж на 10 відсотків застосовується щодо кожного окремого випадку збільшення ціни за одиницю товару (без обмеження кількості змін). Змінена ціна за одиницю товару не повинна перевищувати 50 відсотків ціни за одиницю товару, що передбачена в початковому договорі про закупівлю",
+      "title_uk": "Підпункт 2 пункту 19",
+      "uri": "https://zakon.rada.gov.ua/laws/show/1178-2022-%D0%BF/conv#n426",
+      "scheme": "DECREE1178"
+    },
+    "priceReductionWithoutQuantity": {
+      "description_en": "Approval of a price change in a procurement contract in a downward direction (without changing the quantity (volume) and quality of goods, works and services), including in the event of fluctuations in the price of goods on the market",
+      "title_en": "Subparagraph 5 of paragraph 19",
+      "description_uk": "Погодження зміни ціни в договорі про закупівлю в бік зменшення (без зміни кількості (обсягу) та якості товарів, робіт і послуг), у тому числі у разі коливання ціни товару на ринку",
+      "title_uk": "Підпункт 5 пункту 19",
+      "uri": "https://zakon.rada.gov.ua/laws/show/1178-2022-%D0%BF/conv#n426",
+      "scheme": "DECREE1178"
+    },
+    "qualityImprovement": {
+      "description_en": "Іmprovement of the item's quality, provided that such improvement will not increase the sum of money specified in the procurement contract",
+      "title_en": "Subparagraph 3 of paragraph 19",
+      "description_uk": "Покращення якості предмета закупівлі за умови, що таке покращення не призведе до збільшення суми, визначеної в договорі про закупівлю",
+      "title_uk": "Підпункт 3 пункту 19",
+      "uri": "https://zakon.rada.gov.ua/laws/show/1178-2022-%D0%BF/conv#n426",
+      "scheme": "DECREE1178"
+    },
+    "taxationSystem": {
+      "description_en": "Changes in the price in the purchase contract due to changes in tax and duty rates and/or changes in the conditions for granting tax benefits - in proportion to the change in such rates and/or tax benefits, as well as in connection with changes in the taxation system in proportion to the change in the tax burden as a result of changes in the taxation system",
+      "title_en": "Subparagraph 6 of paragraph 19",
+      "description_uk": "Зміни ціни в договорі про закупівлю у зв’язку з зміною ставок податків і зборів та/або зміною умов щодо надання пільг з оподаткування - пропорційно до зміни таких ставок та/або пільг з оподаткування, а також у зв’язку із зміною системи оподаткування пропорційно до зміни податкового навантаження внаслідок зміни системи оподаткування",
+      "title_uk": "Підпункт 6 пункту 19",
+      "uri": "https://zakon.rada.gov.ua/laws/show/1178-2022-%D0%BF/conv#n426",
+      "scheme": "DECREE1178"
+    },
+    "externalIndicators": {
+      "description_en": "Changes in the consumer price index established by state statistics agencies in accordance with the law; changes in foreign exchange rates; changes in stock market quotations or indicators from international price agencies, the list of which is determined by the Cabinet of Ministers of Ukraine; regulated prices (tariffs), standards, and weighted average prices for electricity on the \"day-ahead\" market, as applied in the procurement contract, if the procurement contract establishes a procedure for price adjustments",
+      "title_en": "Subparagraph 7 of paragraph 19",
+      "description_uk": "Зміни встановленого згідно із законодавством органами державної статистики індексу споживчих цін, зміни курсу іноземної валюти, зміни біржових котирувань або показників міжнародних цінових агентств, перелік яких визначається Кабінетом Міністрів України, регульованих цін (тарифів), нормативів, середньозважених цін на електроенергію на ринку \"на добу наперед\", що застосовуються в договорі про закупівлю, у разі встановлення в договорі про закупівлю порядку зміни ціни",
+      "title_uk": "Підпункт 7 пункту 19",
+      "uri": "https://zakon.rada.gov.ua/laws/show/1178-2022-%D0%BF/conv#n426",
+      "scheme": "DECREE1178"
+    },
+    "volumeCuts": {
+      "description_en": "Reduction of the procurement's volume, particularly taking into account the actual expenditures of the procuring entity",
+      "title_en": "Subparagraph 1 of paragraph 19",
+      "description_uk": "Зменшення обсягів закупівлі, зокрема з урахуванням фактичного обсягу видатків замовника",
+      "title_uk": "Підпункт 1 пункту 19",
+      "uri": "https://zakon.rada.gov.ua/laws/show/1178-2022-%D0%BF/conv#n426",
+      "scheme": "DECREE1178"
+    },
+    "restoration": {
+      "description_en": "Reduction in the volume of procurement and/or price under contracts for construction works of real estate objects in accordance with the Resolution of the Cabinet of Ministers of Ukraine dated April 25, 2023, No. 382 \"On the implementation of an experimental project for the restoration of settlements affected by the armed aggression of the Russian Federation\" (Official Bulletin of Ukraine, 2023, No. 46, Article 2466), if the development of project documentation is entrusted to the contractor, after the expert review and approval of the project documentation in accordance with the procedure established by law",
+      "title_en": "Subparagraph 9 of paragraph 19",
+      "description_uk": "Зменшення обсягів закупівлі та/або ціни згідно з договорами про закупівлю робіт з будівництва об’єктів нерухомого майна відповідно до постанови Кабінету Міністрів України від 25 квітня 2023 р. № 382 \"Про реалізацію експериментального проекту щодо відновлення населених пунктів, які постраждали внаслідок збройної агресії Російської Федерації\" (Офіційний вісник України, 2023 р., № 46, ст. 2466), якщо розроблення проектної документації покладено на підрядника, після проведення експертизи та затвердження проектної документації в установленому законодавством порядку",
+      "title_uk": "Підпункт 9 пункту 19",
+      "uri": "https://zakon.rada.gov.ua/laws/show/1178-2022-%D0%BF/conv#n426",
+      "scheme": "DECREE1178"
+    },
+    "projectDocumentation": {
+      "description_en": "Calculation of the contract price, specified (agreed) in accordance with the approved project documentation to the procurement contract specified in the third paragraph of part one of Article 41 of the Law. Such notification shall be accompanied by the specified contract price (including documents containing information on prices for material resources) in machine-readable format",
+      "title_en": "Paragraph 16 of Clause 20",
+      "description_uk": "Складення договірної ціни, уточненої (узгодженої) відповідно до затвердженої проектної документації до договору про закупівлю, зазначеного в абзаці третьому частини першої статті 41 Закону. До такого повідомлення додається уточнена договірна ціна (у тому числі документи, що містять інформацію про ціни на матеріальні ресурси) у машинозчитувальному форматі",
+      "title_uk": "Абзац 16 пункту 20",
+      "uri": "https://zakon.rada.gov.ua/laws/show/1178-2022-%D0%BF/conv#n426",
+      "scheme": "DECREE1178"
+    },
+    "emergencyReconstruction": {
+      "description_en": "The procurement of goods, works, and services for/from construction, repair, and other engineering and technical measures to protect facilities is carried out: critical infrastructure of the fuel and energy sector critical infrastructure; the life support systems sector of critical infrastructure as part of the implementation of a pilot project in accordance with Resolution No. 142 of the Cabinet of Ministers of Ukraine dated February 7, 2025, \"On the implementation of a pilot project for new construction, reconstruction, major repairs, repair, and other engineering and technical measures to protect critical infrastructure facilities in the fuel and energy sector of critical infrastructure\" (Official Gazette of Ukraine, 2025, No. 20, p. 1335) under procurement contracts concluded before March 1, 2026",
+      "title_en": "Subparagraph 13 of paragraph 13",
+      "description_uk": "Здійснюється закупівля товарів, робіт та послуг для/з будівництва, ремонту та інших інженерно-технічних заходів із захисту об’єктів: критичної інфраструктури паливно-енергетичного сектору критичної інфраструктури; сектору систем життєзабезпечення критичної інфраструктури в рамках реалізації експериментального проекту відповідно до постанови Кабінету Міністрів України від 7 лютого 2025 р. № 142 \"Про реалізацію експериментального проекту щодо нового будівництва, реконструкції, капітального ремонту, ремонту та інших інженерно-технічних заходів із захисту об’єктів критичної інфраструктури паливно-енергетичного сектору критичної інфраструктури\" (Офіційний вісник України, 2025 р., № 20, ст. 1335) за договорами про закупівлю, які укладаються до 1 березня 2026 року",
+      "title_uk": "Підпункт 13 пункту 13",
+      "uri": "https://zakon.rada.gov.ua/laws/show/1178-2022-%D0%BF/conv#n426",
+      "scheme": "DECREE1178"
+    },
+    "infrastructureProtection": {
+      "description_en": "The procurement of goods, works, and services for measures aimed at ensuring the protection of facilities belonging to enterprises, institutions, and organizations in the electric power, nuclear, coal, oil and gas industries, as well as critical infrastructure facilities in the railway transport subsector of the transport and postal sector, including for the organization of protection of their employees in terms of construction, creation, and arrangement of civil defense structures, for the restoration of such facilities destroyed or damaged as a result of the armed aggression of the Russian Federation, as well as for the implementation of priority emergency repair work on railway infrastructure facilities and the repair of traction and rolling stock",
+      "title_en": "Subparagraph 15 of paragraph 13",
+      "description_uk": "Здійснюється закупівля товарів, робіт і послуг для проведення заходів, спрямованих на забезпечення захисту об’єктів підприємств, установ та організацій електроенергетичного, ядерно-промислового, вугільно-промислового, нафтогазового комплексів та об’єктів критичної інфраструктури підсектору залізничного транспорту сектору транспорту і пошти, у тому числі для організації захисту їх працівників у частині будівництва, створення та облаштування об’єктів фонду захисних споруд цивільного захисту, для відновлення зруйнованих або пошкоджених внаслідок збройної агресії Російської Федерації таких об’єктів, а також для проведення першочергових аварійно-відбудовних робіт на об’єктах залізничної інфраструктури та ремонту тягового і рухомого складу",
+      "title_uk": "Підпункт 15 пункту 13",
+      "uri": "https://zakon.rada.gov.ua/laws/show/1178-2022-%D0%BF/conv#n426",
+      "scheme": "DECREE1178"
+    },
+    "externalCofinancing": {
+      "description_en": "Co-financing in the amount of not less than 75 percent of the price of the procurement contract concluded by the electricity transmission system operator, using funds from loans, credits, and grants provided in accordance with Ukraine's international agreements by the organizations specified in the second part of Article 6 of the Law, with the subsequent application of the rules and procedures established by the organization providing such co-financing",
+      "title_en": "Subparagraph 10 of paragraph 19",
+      "description_uk": "Співфінансування в обсязі не менш як 75 відсотків ціни договору про закупівлю, укладеного оператором системи передачі електричної енергії, за кошти кредитів, позик, грантів, що надаються відповідно до міжнародних договорів України організаціями, зазначеними у другій частині статті 6 Закону, із подальшим застосуванням правил і процедур, встановлених організацією, що здійснює таке співфінансування",
+      "title_uk": "Підпункт 10 пункту 19",
+      "uri": "https://zakon.rada.gov.ua/laws/show/1178-2022-%D0%BF/conv#n426",
+      "scheme": "DECREE1178"
+    },
+    "emergencyElectricitySupply": {
+      "description_en": "Changes in purchase volumes, prices, and other terms of the contract for the supply of electricity, effective as of the date of entry into force of Resolution of the Cabinet of Ministers of Ukraine No. 44 dated January 17, 2026, \"On Amendments to Clause 19 of the Specifics of Public Procurement of Goods, Works, and Services for Customers Provided for by the Law of Ukraine \"On Public Procurement,\" for the period of the legal regime of martial law in Ukraine and for 90 days from the date of its termination or cancellation,\" in order to comply with the requirements set forth in paragraph 6 of Resolution of the Cabinet of Ministers of Ukraine No. 39 dated January 15, 2026, \"Certain Issues of Overcoming the Consequences of a State-Level Emergency in Electric Power Systems,\" as amended by Resolution of the Cabinet of Ministers of Ukraine No. 43 dated January 17, 2026",
+      "title_en": "Subparagraph 11 of paragraph 19",
+      "description_uk": "Зміни обсягів закупівлі, ціни та інших умов договору про закупівлю на постачання електричної енергії, чинного на дату набрання чинності постановою Кабінету Міністрів України від 17 січня 2026 р. № 44 \"Про внесення зміни до пункту 19 особливостей здійснення публічних закупівель товарів, робіт і послуг для замовників, передбачених Законом України \"Про публічні закупівлі\", на період дії правового режиму воєнного стану в Україні та протягом 90 днів з дня його припинення або скасування\", для виконання вимог, визначених пунктом 6 постанови Кабінету Міністрів України від 15 січня 2026 р. № 39 \"Деякі питання подолання наслідків надзвичайної ситуації державного рівня в електроенергетичних системах\", - із змінами, внесеними постановою Кабінету Міністрів України від 17 січня 2026 р. № 43",
+      "title_uk": "Підпункт 11 пункту 19",
+      "uri": "https://zakon.rada.gov.ua/laws/show/1178-2022-%D0%BF/conv#n426",
+      "scheme": "DECREE1178"
+    },
+    "culturalProjectAmendments": {
+      "description_en": "Amendments to the terms of the contract for the procurement of services related to the production (creation) cultural and artistic projects or works, concluded based on the results of artistic competitions in accordance with Resolution No. 404 of the Cabinet of Ministers of Ukraine dated March 25, 2026, \"Certain Issues Regarding the Organization and Conduct of Artistic Competitions for the Selection of Cultural and Artistic Projects Aimed at Implementing the Initiative of the President of Ukraine to Create a Ukrainian Cultural Product\" (Official Gazette of Ukraine, 2026, No. 32, Art. 2187), regarding the reallocation of expenditures among individual budget line items within the total amount of budgetary funding, the increase in the artistic competition winner’s own contribution under co-financing terms without changing the scope of the procurement, as well as regarding changes to the amount and structure of the budget line items provided for in the cost estimate, and the adjustment of the total estimated cost of a cultural and artistic project or work by changing such co-financing, provided that the amount of budgetary funding under the contract does not increase",
+      "title_en": "Subparagraph 13 of paragraph 19",
+      "description_uk": "Зміни умов договору про закупівлю послуг з виробництва (створення) культурно-мистецьких проектів або творів, укладеного за результатами проведення мистецьких конкурсів відповідно до постанови Кабінету Міністрів України від 25 березня 2026 р. № 404 \"Деякі питання організації та проведення мистецьких конкурсів з відбору культурномистецьких проектів, спрямованих на реалізацію ініціативи Президента України із створення українського культурного продукту\" (Офіційний вісник України, 2026 р., № 32, ст. 2187), в частині перерозподілу витрат між окремими статтями (позиціями) кошторису в межах загальної суми бюджетного фінансування, збільшення власної частки переможця мистецького конкурсу на умовах співфінансування без зміни обсягу предмета закупівлі, а також в частині зміни розміру, структури статей витрат, передбачених кошторисом, і коригування загальної кошторисної вартості культурно-мистецького проекту або твору за рахунок зміни такого співфінансування за умови, що сума бюджетного фінансування за договором не збільшується",
+      "title_uk": "Підпункт 13 пункту 19",
+      "uri": "https://zakon.rada.gov.ua/laws/show/1178-2022-%D0%BF/conv#n426",
+      "scheme": "DECREE1178"
+    }
+  },
+  "milestones": [
+    {
+      "id": "b05fee26b259405e8ab6c0b5d8dab02c",
+      "title": "signingTheContract",
+      "description": "Період зазначено орієнтовно та буде узгоджено календарним графіком.",
+      "type": "delivery",
+      "code": "standard",
+      "percentage": 100.0,
+      "duration": {
+        "days": 5,
+        "type": "calendar"
+      },
+      "sequenceNumber": 1,
+      "relatedLot": "1faba8308ba2444a92cc2d9ed0b5a3d2"
+    },
+    {
+      "id": "56f14392c7ee4c4893b43002ee62ec2d",
+      "title": "dateOfInvoicing",
+      "description": "\nРозрахунки проводяться шляхом оплати Замовником після підписання Сторонами «Довідки про вартість виконаних будівельних робіт та витрати» по формі №КБ-3 та «Акту приймання виконаних будівельних робіт» форми №КБ-2в або попередньої оплати (при необхідності), яка здійснюється на підставі Постанови КМУ від 04.12.2019 №1070 «Деякі питання здійснення розпорядниками (одержувачами) бюджетних коштів попередньої оплати товарів, робіт і послуг, що закуповуються за бюджетні кошти» у термін до 3-х місяців в розмірі, що не перевищує 30% вартості річного обсягу робіт, на підставі рахунку протягом 10 робочих днів з дня виставлення рахунку.",
+      "type": "financing",
+      "code": "prepayment",
+      "percentage": 30.0,
+      "duration": {
+        "days": 10,
+        "type": "working"
+      },
+      "sequenceNumber": 2,
+      "relatedLot": "1faba8308ba2444a92cc2d9ed0b5a3d2"
+    },
+    {
+      "id": "d4c04d21d2bb495aac102af13be7442d",
+      "title": "executionOfWorks",
+      "description": "\nЗамовник здійснює по мірі надходження коштів з міського бюджету проміжні платежі Підряднику за виконані роботи на підставі «Довідки про вартість виконаних будівельних робіт та витрати» по формі №КБ-3 та «Акту приймання виконаних будівельних робіт» по формі №КБ-2в протягом 10 робочих днів з дня підписання таких документів.",
+      "type": "financing",
+      "code": "postpayment",
+      "percentage": 65.0,
+      "duration": {
+        "days": 10,
+        "type": "working"
+      },
+      "sequenceNumber": 3,
+      "relatedLot": "1faba8308ba2444a92cc2d9ed0b5a3d2"
+    },
+    {
+      "id": "847f796c2a8a4527bf69ab3e89c39a11",
+      "title": "executionOfWorks",
+      "description": "Кінцева оплата за виконані роботи з Підрядником здійснюються в 30-денний термін після закінчення Підрядником всіх передбачених договором робіт, але за умови наявності коштів у міському бюджеті.",
+      "type": "financing",
+      "code": "postpayment",
+      "percentage": 5.0,
+      "duration": {
+        "days": 30,
+        "type": "calendar"
+      },
+      "sequenceNumber": 4,
+      "relatedLot": "1faba8308ba2444a92cc2d9ed0b5a3d2"
+    }
+  ],
+  "items": [
+    {
+      "id": "c66e414869f04933bbc6c0b177185f6e",
+      "description": "Нове будівництво захисної споруди цивільного захисту (протирадіаційне укриття) на території КУ Сумська СШ № 29, м. Суми за адресою: м. Суми, вул. Заливна, 25, Коригування",
+      "unit": {
+        "name": "робота",
+        "code": "E51"
+      },
+      "quantity": 1.0,
+      "classification": {
+        "description": "Будівництво освітніх та науково-дослідних закладів",
+        "scheme": "ДК021",
+        "id": "45214000-0"
+      },
+      "deliveryDate": {
+        "endDate": "2027-08-31T00:00:00+03:00"
+      },
+      "deliveryAddress": {
+        "streetAddress": "вул. Заливна, 25",
+        "locality": "м. Суми",
+        "region": "Сумська область",
+        "countryName": "Україна"
+      },
+      "relatedLot": "1faba8308ba2444a92cc2d9ed0b5a3d2"
+    }
+  ],
+  "procurementMethodType": "negotiation",
+  "procuringEntity": {
+    "name": "Управління капітального будівництва та дорожнього господарства Сумської міської ради",
+    "identifier": {
+      "scheme": "UA-EDR",
+      "id": "00433331",
+      "legalName": "Управління капітального будівництва та дорожнього господарства Сумської міської ради"
+    },
+    "address": {
+      "streetAddress": "ВУЛИЦЯ ПЕТРОПАВЛІВСЬКА, будинок 91",
+      "locality": "Суми",
+      "region": "Сумська область",
+      "postalCode": "40030",
+      "countryName": "Україна"
+    },
+    "contactPoint": {
+      "name": "Людмила Висоцька",
+      "email": "lyudmila.vysotska@ukr.net",
+      "telephone": "+380542225521"
+    },
+    "kind": "authority"
+  },
+  "value": {
+    "currency": "UAH",
+    "valueAddedTaxIncluded": false,
+    "amount": 19199990.14
+  },
+  "causeDetails": {
+    "code": "additionalConstruction",
+    "title": "Підпункт 5 пункту 13",
+    "title_en": "Sub-clause 5 of clause 13",
+    "scheme": "DECREE1178",
+    "description": "Управлінням капітального будівництва та дорожнього господарства Сумської міської ради за результатами проведеної процедури відкритих торгів (ідентифікатор закупівлі UA-2026-06-17-010906-a) укладено Договір про закупівлю робіт за державні кошти №22/26 \nвід 29.07.2026 (далі - Основний договір) з Товариством з обмеженою відповідальністю «Сумимостобуд» на виконання робіт по об’єкту «Нове будівництво захисної споруди цивільного захисту (протирадіаційне укриття) на території КУ Сумська СШ № 29, м. Суми за адресою: м. Суми, вул. Заливна, 25» (далі – Об’єкт), на загальну вартість 154 270 901,36 гривень.\nОсновний договір визначає та закріплює обсяг робіт, що підлягають виконанню відповідно до затвердженої проєктно-кошторисної документації, встановлює детальний порядок і графік фінансування, регламентує процедуру внесення змін до істотних умов договору, а також визначає взаємну відповідальність Сторін за невиконання або неналежне виконання договірних зобов’язань. З моменту набрання договором чинності Підрядник приступив до виконання передбачених ним робіт відповідно до встановленого графіка.\nВиконання робіт за Основним договором здійснюється на підставі та в межах затвердженої проєктно-кошторисної документації, яка є обов’язковою для сторін і визначає як перелік робіт, так і порядок їх виконання. Підрядник не має права самовільно змінювати обсяги, характер або послідовність робіт, відступати від передбачених проєктом конструктивних, технологічних та інженерних рішень, замінювати матеріали або вносити інші зміни до проєктних рішень без відповідного погодження та належного оформлення змін у проєктній документації. Дотримання такого підходу забезпечує єдність технічних рішень, цілісність об’єкта будівництва та відповідність виконаних робіт чинним будівельним нормам і правилам. Проте безпосередньо в процесі виконання будівельних робіт за Основним договором були виявлені технічні обставини, що вимагають виконання додаткових робіт, пов’язаних з предметом закупівлі Основного договору, які не могли бути враховані при розробці проєктної документації на попередній стадії. \nОб’єктивна необхідність додаткових робіт підтверджена листом Товариства з обмеженою відповідальністю «Сумимостобуд» від 16.11.2026 №167, який став підставою для коригування проєктної документації та охоплює ключові напрями, необхідні для забезпечення повноцінної функціональності, безпеки та відповідності Об’єкта чинним нормам і зовнішнім інженерним умовам.\nВодночас визначальною підставою для прийняття рішення щодо необхідності виконання додаткових робіт є скоригована проєктно-кошторисна документація, яка пройшла експертизу та отримала позитивний експертний звіт, що підтверджує технічну обґрунтованість та необхідність включення відповідних робіт до складу проєкту. Зокрема, у процесі реалізації проєкту, з урахуванням фактичних умов будівельного майданчика, уточнення конструктивних та інженерно-технічних рішень, а також необхідності забезпечення повної функціональності, надійності та безпечної експлуатації майбутньої захисної споруди, виникла необхідність у коригуванні проєктно-кошторисної документації та включенні до неї додаткових видів робіт, які є технологічно та функціонально необхідними для завершення будівництва об'єкта. За результатами опрацювання та коригування проєктних рішень було визначено додаткові обсяги робіт за окремими розділами проєктної документації, необхідність виконання яких обумовлена взаємопов'язаністю конструктивних, архітектурних, інженерних та зовнішніх елементів об'єкта. Необхідність виконання додаткових робіт обумовлена такими обставинами. У процесі виконання робіт з демонтажу існуючої будівлі басейну, передбачених умовами основного Договору, після проведення безпосередніх демонтажних робіт та уточнення фактичних параметрів конструкцій було встановлено, що фактичні обсяги робіт перевищують обсяги, визначені початковою проєктно-кошторисною документацією. Зокрема, фактичний стан будівлі, її конструктивні особливості та обсяги елементів, що підлягають демонтажу, зумовили необхідність збільшення обсягів розбирання конструкцій, навантаження, вивезення та переміщення будівельного сміття, а також виконання супутніх технологічних операцій. Зазначені обставини об'єктивно не могли бути повною мірою встановлені на етапі початкового визначення обсягів робіт, оскільки їх фактична кількість та склад могли бути уточнені безпосередньо в процесі виконання демонтажу. Збільшення зазначених обсягів є необхідним для повного завершення демонтажу існуючої будівлі, належного звільнення території будівельного майданчика, забезпечення можливості подальшого виконання передбачених проєктом будівельних робіт та дотримання технологічної послідовності реалізації об'єкта. Крім того, уточнення архітектурних рішень зумовило необхідність виготовлення та монтажу додаткових металевих конструкцій, зокрема сходів, огороджень, поручнів, кріпильних та опорних елементів, а також конструкцій для забезпечення належного функціонування систем димовидалення та відведення конденсату.\nОкремо передбачено виготовлення та встановлення металевих баків для відведення конденсату системи димовидалення, відповідних металевих коробів, штуцерів та запірної арматури. Їх улаштування є необхідним для забезпечення належної роботи інженерних систем та відведення конденсату, що утворюється під час експлуатації обладнання. Також уточненими рішеннями передбачено встановлення додаткових огороджувальних конструкцій, у тому числі з нержавіючої сталі, та індивідуальних металоконструкцій із відповідними анкерними кріпленнями. Зазначені елементи необхідні для забезпечення безпечного пересування людей, належного облаштування сходів та інших конструктивних ділянок споруди. У процесі уточнення конструктивних рішень та фактичних умов виконання будівництва виникла необхідність у додаткових роботах із підготовки основи споруди та забезпечення належних характеристик ґрунтової основи. Зокрема, передбачено додаткові обсяги перевезення ґрунту, улаштування прошарку з геотекстильного матеріалу, підготовку та вирівнювання основи із застосуванням щебеню. Виконання зазначених робіт необхідне для забезпечення стабільності, рівномірності та належної несучої здатності основи, формування передбачених проєктом конструктивних шарів та створення належних умов для подальшого виконання монолітних залізобетонних конструкцій. Також до уточнених конструктивних рішень включено додаткові роботи з улаштування залізобетонного перекриття вентиляційної шахти із застосуванням бетонної суміші відповідного класу та додаткового армування. Зазначені роботи є невід'ємною частиною конструктивної цілісності споруди та необхідні для забезпечення надійності її окремих елементів, захисту інженерних комунікацій і належного функціонування вентиляційної системи. Під час коригування проєктних рішень щодо інженерного забезпечення захисної споруди було уточнено склад обладнання та елементів систем опалення і вентиляції, необхідних для забезпечення нормативних умов перебування людей в укритті. Зокрема, передбачено встановлення додаткових опалювальних конвекторів, що необхідно для забезпечення належного температурного режиму в приміщеннях захисної споруди. Також уточнено склад вентиляційного обладнання та повітроводів, передбачено встановлення додаткових вентиляційних решіток, герметичних люків різних діаметрів, повітроводів, шумоглушника та відповідних елементів автоматизації. Виконання зазначених робіт обумовлено необхідністю забезпечення належного повітрообміну, регулювання та функціонування систем вентиляції, можливості герметичного перекриття відповідних ділянок інженерних систем, а також забезпечення ефективної та безпечної експлуатації укриття за призначенням. Зокрема, встановлення герметичних люків та відповідних елементів системи вентиляції має важливе значення для забезпечення передбачених проєктом захисних характеристик споруди. Уточнення проєктних рішень щодо системи протидимного захисту зумовило необхідність передбачення додаткових ділянок повітроводів, їх теплоізоляції та вогнезахисного облицювання. Зокрема, додатковими роботами передбачено прокладання повітроводів з оцинкованої сталі, улаштування мінераловатної ізоляції, застосування спеціалізованої системи вогнезахисту «Брандізол-Тех» із показником вогнестійкості ЕІ 45, а також виконання захисного покриття ізоляційних матеріалів.\nНеобхідність виконання зазначених робіт пов'язана із забезпеченням нормативних характеристик системи протидимного захисту, збереженням її працездатності під час пожежі та обмеженням поширення небезпечних факторів пожежі через інженерні комунікації.\nВраховуючи призначення об'єкта як захисної споруди цивільного захисту, належне функціонування систем протипожежного та протидимного захисту є однією з ключових умов безпечного перебування людей у приміщеннях укриття. Під час уточнення трас прокладання кабельних мереж та їх взаємного розташування з іншими інженерними комунікаціями було визначено необхідність виконання додаткових робіт у місцях перетину кабельних ліній із кабельними траншеями, трубопроводами та теплопроводами.\nЗазначені роботи передбачають виконання відповідних технологічних операцій для забезпечення належного проходження кабельних мереж у місцях перетину з іншими комунікаціями, дотримання вимог щодо їх прокладання, механічного захисту та безпечної подальшої експлуатації. Необхідність виконання таких робіт обумовлена фактичним розташуванням інженерних мереж на території будівництва та уточненням проєктних трас електропостачання. Виконання зазначених заходів є необхідним для забезпечення надійного електропостачання об'єкта, безперебійної роботи інженерного обладнання та недопущення пошкодження кабельних мереж під час експлуатації. У процесі уточнення генерального плану та рішень щодо благоустрою території виникла необхідність у додатковому облаштуванні прилеглої території захисної споруди, забезпеченні належного водовідведення, організації безпечного пересування людей та відновленні покриттів. До складу додаткових робіт включено демонтаж окремих ділянок існуючого покриття, підготовку піщаних основ, улаштування армованого бетонного вимощення, гідроізоляційного шару із шиповидної мембрани, щебеневої основи, встановлення бортових каменів та укладання фігурних елементів мощення (ФЕМ).\nТакож передбачено облаштування водовідвідних лотків для організованого відведення поверхневих вод та запобігання їх накопиченню на прилеглій території. Проєктом та умовами основного Договору передбачено виконання робіт з обваловування території захисної споруди. Водночас у процесі уточнення організації виконання зазначених робіт та визначення фактичної потреби в матеріальних ресурсах виникла необхідність у додатковому врахуванні витрат на перевезення ґрунту, необхідного для формування передбаченого проєктом обваловування. Початковою договірною ціною витрати на перевезення відповідного обсягу ґрунту не були враховані в повному обсязі, у зв'язку з чим виникла необхідність передбачити додаткові транспортні роботи, пов'язані з його доставкою до місця виконання робіт. Зазначені роботи є технологічно необхідними для забезпечення виконання обваловування у передбачених проєктом обсягах, оскільки без належного матеріально-технічного забезпечення та доставки необхідного обсягу ґрунту виконання зазначеного комплексу робіт у повному обсязі є неможливим. Таким чином, додаткові витрати на перевезення ґрунту безпосередньо пов'язані з виконанням передбачених основним договором робіт з обваловування території та необхідні для їх належної реалізації відповідно до проєктних рішень. Виконання робіт із благоустрою є важливою складовою завершення будівництва, оскільки без належного облаштування прилеглої території неможливо забезпечити повноцінну та безпечну експлуатацію об'єкта за його функціональним призначенням. З огляду на особливості організації будівельного майданчика, необхідність забезпечення під'їзду великогабаритного транспорту, доставки будівельних матеріалів, конструкцій та обладнання, виникла потреба в улаштуванні тимчасового дорожнього покриття із застосуванням збірних залізобетонних плит. Зазначене рішення обумовлене необхідністю забезпечення належної прохідності та несучої здатності під'їзних шляхів в умовах інтенсивного руху будівельної техніки і транспортних засобів, недопущення пошкодження існуючих під'їзних шляхів та забезпечення безперервності будівельного процесу.\nДо складу робіт включено транспортування збірних залізобетонних плит, їх укладання для формування тимчасового дорожнього покриття, а також подальше розбирання після завершення необхідних будівельних процесів із передбаченням повернення придатних матеріалів. Виконання зазначених робіт має важливе організаційно-технологічне значення, оскільки забезпечує належні умови для доставки матеріалів та обладнання, безпечного переміщення будівельної техніки й ефективної організації робіт на об'єкті.\nТаким чином, перелічені додаткові роботи є взаємопов'язаними складовими єдиного комплексу будівництва захисної споруди цивільного захисту та спрямовані на забезпечення відповідності об'єкта уточненим проєктним рішенням, вимогам будівельних норм, стандартів і правил. Їх невиконання або виключення з комплексу будівельних робіт може призвести до порушення технологічної послідовності будівництва, неповноцінного функціонування окремих інженерних систем, погіршення експлуатаційних характеристик споруди та неможливості забезпечення її використання за цільовим призначенням у повному обсязі.\nДетальний перелік додаткових робіт визначений у складі скоригованої проєктно-кошторисної документації та відображений у відповідних кошторисних розрахунках, що пройшли експертизу. Відомості, наведені у листі Товариства з обмеженою відповідальністю «Сумимостобуд», були враховані під час коригування проєктних рішень. Згідно з пунктом 13 Особливостей, переговорна процедура закупівлі, відповідно до якої замовник укладає договір про закупівлю після проведення переговорів щодо ціни та інших умов договору про закупівлю з одним або кількома учасниками процедури закупівлі, застосовується замовником як виняток, в тому числі і у разі застосування положень підпункту 5 пункту 13 Особливостей, коли в замовника після укладення договору про закупівлю виникла необхідність у закупівлі додаткових робіт чи послуг, пов’язаних з предметом закупівлі основного договору про закупівлю, у того самого виконавця робіт/надавача послуг. Можливість і умови виконання таких додаткових робіт чи надання послуг можуть бути передбачені в основному договорі про закупівлю, укладеному за результатами проведення відкритих торгів. Закупівля додаткових робіт чи послуг у того самого виконавця робіт/надавача послуг здійснюється протягом трьох років після укладення договору про закупівлю, якщо загальна вартість таких робіт чи послуг не перевищує 50 відсотків ціни основного договору про закупівлю без урахування податку на додану вартість, укладеного за результатами проведення відкритих торгів.",
+    "description_en": "When, after the conclusion of a procurement contract, the customer needs to procure additional work or services related to the subject matter of the main procurement contract from the same contractor or service provider. The possibility and conditions for performing such additional work or providing such services may be provided for in the main procurement contract concluded following the results of the procurement procedure. The procurement of additional works or services from the same contractor or service provider shall be carried out within three years after the conclusion of the procurement contract, provided that the total cost of such works or services does not exceed 50 percent of the price of the main procurement contract, excluding value-added tax, concluded following the results of the procurement procedure",
+    "uri": "https://zakon.rada.gov.ua/laws/show/1178-2022-%D0%BF/ed20260901#n426"
+  },
+  "lots": [
+    {
+      "title": "Нове будівництво захисної споруди цивільного захисту (протирадіаційне укриття) на території КУ Сумська СШ № 29, м. Суми за адресою: м. Суми, вул. Заливна, 25, Коригування, ДК 021:2015, код 45214000-0 «Будівництво освітніх та науково-дослідних закладів»",
+      "description": "",
+      "status": "active",
+      "id": "1faba8308ba2444a92cc2d9ed0b5a3d2",
+      "date": "2026-12-22T16:22:12.839108+02:00",
+      "value": {
+        "currency": "UAH",
+        "valueAddedTaxIncluded": false,
+        "amount": 19199990.14
+      }
+    }
+  ],
+  "awards": [
+    {
+      "id": "a35ba471b4ea41f6b87b4ccb03ec5290",
+      "status": "active",
+      "date": "2026-12-22T16:29:11.134760+02:00",
+      "suppliers": [
+        {
+          "name": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"СУМИМОСТОБУД\"",
+          "identifier": {
+            "scheme": "UA-EDR",
+            "id": "21118361",
+            "legalName": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"СУМИМОСТОБУД\""
+          },
+          "address": {
+            "streetAddress": "пр.Перемоги будинок 32",
+            "locality": "місто Суми",
+            "region": "Сумська область",
+            "postalCode": "40020",
+            "countryName": "Україна"
+          },
+          "contactPoint": {
+            "name": "Артем Безручко",
+            "telephone": "0542653341"
+          },
+          "scale": "mid"
+        }
+      ],
+      "lotID": "1faba8308ba2444a92cc2d9ed0b5a3d2",
+      "documents": [
+        {
+          "confidentiality": "public",
+          "documentType": "notice",
+          "id": "9f9af7ab30cd4768b88867affcefadb4",
+          "datePublished": "2026-12-22T16:29:10.898861+02:00",
+          "hash": "md5:a02aff72647c24dc07921791e7626a67",
+          "title": "sign.p7s",
+          "format": "application/pkcs7-signature",
+          "url": "https://public-docs.prozorro.gov.ua/get/907ed28926dc4e9cbc5a1b658d7f5d19?Signature=pkIIO%2FQYS2ccTEtERrwnuKszQ2dlowesY1H4kU0w%2FsLSxveRaz%2FG3uTN5v9tu07MiF%2FGDg1Sot78lj7C1tuiAw%3D%3D&KeyID=52462340",
+          "documentOf": "tender",
+          "dateModified": "2026-12-22T16:29:10.898861+02:00",
+          "author": "tender_owner",
+          "language": "uk"
+        }
+      ],
+      "qualified": true,
+      "value": {
+        "amount": 19199990.14,
+        "valueAddedTaxIncluded": false,
+        "currency": "UAH"
+      },
+      "complaintPeriod": {
+        "startDate": "2026-12-22T16:29:11.134760+02:00",
+        "endDate": "2026-12-28T00:00:00+02:00"
+      }
+    }
+  ],
+  "contracts": [
+    {
+      "id": "e03e4cd84d7847a1b784bd5cf8b0405d",
+      "status": "pending",
+      "awardID": "a35ba471b4ea41f6b87b4ccb03ec5290",
+      "date": "2026-12-22T16:29:11.134760+02:00",
+      "contractID": "UA-2026-12-22-020671-a-a1",
+      "title": "Нове будівництво захисної споруди цивільного захисту (протирадіаційне укриття) на території КУ Сумська СШ № 29, м. Суми за адресою: м. Суми, вул. Заливна, 25, Коригування, ДК 021:2015, код 45214000-0 «Будівництво освітніх та науково-дослідних закладів»",
+      "description": "",
+      "value": {
+        "amount": 19199990.14,
+        "valueAddedTaxIncluded": false,
+        "currency": "UAH",
+        "amountNet": 19199990.14
+      }
+    }
+  ],
+  "id": "2898a89c1f80487a865296e61a531960"
+}

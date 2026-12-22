@@ -1,0 +1,308 @@
+[
+  {
+    "company_1": "34252469",
+    "company_2": "40148165",
+    "co_bid_count": 1,
+    "p_value": 0.026674677685182658,
+    "bonferroni_threshold": 3.62844702467344e-05,
+    "is_red_flag": false,
+    "label": "Statistical red flag only"
+  },
+  {
+    "company_1": "41716575",
+    "company_2": "42622923",
+    "co_bid_count": 1,
+    "p_value": 0.026674677685182658,
+    "bonferroni_threshold": 3.62844702467344e-05,
+    "is_red_flag": false,
+    "label": "Statistical red flag only"
+  },
+  {
+    "company_1": "41716575",
+    "company_2": "46364783",
+    "co_bid_count": 1,
+    "p_value": 0.026674677685182658,
+    "bonferroni_threshold": 3.62844702467344e-05,
+    "is_red_flag": false,
+    "label": "Statistical red flag only"
+  },
+  {
+    "company_1": "42622923",
+    "company_2": "46364783",
+    "co_bid_count": 1,
+    "p_value": 0.026674677685182658,
+    "bonferroni_threshold": 3.62844702467344e-05,
+    "is_red_flag": false,
+    "label": "Statistical red flag only"
+  },
+  {
+    "company_1": "21053839",
+    "company_2": "41514580",
+    "co_bid_count": 1,
+    "p_value": 0.026674677685182658,
+    "bonferroni_threshold": 3.62844702467344e-05,
+    "is_red_flag": false,
+    "label": "Statistical red flag only"
+  },
+  {
+    "company_1": "21053839",
+    "company_2": "42166830",
+    "co_bid_count": 1,
+    "p_value": 0.026674677685182658,
+    "bonferroni_threshold": 3.62844702467344e-05,
+    "is_red_flag": false,
+    "label": "Statistical red flag only"
+  },
+  {
+    "company_1": "21053839",
+    "company_2": "43410098",
+    "co_bid_count": 1,
+    "p_value": 0.026674677685182658,
+    "bonferroni_threshold": 3.62844702467344e-05,
+    "is_red_flag": false,
+    "label": "Statistical red flag only"
+  },
+  {
+    "company_1": "41514580",
+    "company_2": "42166830",
+    "co_bid_count": 1,
+    "p_value": 0.026674677685182658,
+    "bonferroni_threshold": 3.62844702467344e-05,
+    "is_red_flag": false,
+    "label": "Statistical red flag only"
+  },
+  {
+    "company_1": "41514580",
+    "company_2": "43410098",
+    "co_bid_count": 1,
+    "p_value": 0.026674677685182658,
+    "bonferroni_threshold": 3.62844702467344e-05,
+    "is_red_flag": false,
+    "label": "Statistical red flag only"
+  },
+  {
+    "company_1": "42166830",
+    "company_2": "43410098",
+    "co_bid_count": 1,
+    "p_value": 0.026674677685182658,
+    "bonferroni_threshold": 3.62844702467344e-05,
+    "is_red_flag": false,
+    "label": "Statistical red flag only"
+  },
+  {
+    "company_1": "38808393",
+    "company_2": "45204758",
+    "co_bid_count": 1,
+    "p_value": 0.026674677685182658,
+    "bonferroni_threshold": 3.62844702467344e-05,
+    "is_red_flag": false,
+    "label": "Statistical red flag only"
+  },
+  {
+    "company_1": "37131764",
+    "company_2": "40993322",
+    "co_bid_count": 1,
+    "p_value": 0.026674677685182658,
+    "bonferroni_threshold": 3.62844702467344e-05,
+    "is_red_flag": false,
+    "label": "Statistical red flag only"
+  },
+  {
+    "company_1": "37131764",
+    "company_2": "41130604",
+    "co_bid_count": 1,
+    "p_value": 0.026674677685182658,
+    "bonferroni_threshold": 3.62844702467344e-05,
+    "is_red_flag": false,
+    "label": "Statistical red flag only"
+  },
+  {
+    "company_1": "37131764",
+    "company_2": "42796803",
+    "co_bid_count": 1,
+    "p_value": 0.026674677685182658,
+    "bonferroni_threshold": 3.62844702467344e-05,
+    "is_red_flag": false,
+    "label": "Statistical red flag only"
+  },
+  {
+    "company_1": "37131764",
+    "company_2": "45197711",
+    "co_bid_count": 1,
+    "p_value": 0.026674677685182658,
+    "bonferroni_threshold": 3.62844702467344e-05,
+    "is_red_flag": false,
+    "label": "Statistical red flag only"
+  },
+  {
+    "company_1": "40993322",
+    "company_2": "41130604",
+    "co_bid_count": 1,
+    "p_value": 0.026674677685182658,
+    "bonferroni_threshold": 3.62844702467344e-05,
+    "is_red_flag": false,
+    "label": "Statistical red flag only"
+  },
+  {
+    "company_1": "40993322",
+    "company_2": "42796803",
+    "co_bid_count": 1,
+    "p_value": 0.026674677685182658,
+    "bonferroni_threshold": 3.62844702467344e-05,
+    "is_red_flag": false,
+    "label": "Statistical red flag only"
+  },
+  {
+    "company_1": "40993322",
+    "company_2": "45197711",
+    "co_bid_count": 1,
+    "p_value": 0.026674677685182658,
+    "bonferroni_threshold": 3.62844702467344e-05,
+    "is_red_flag": false,
+    "label": "Statistical red flag only"
+  },
+  {
+    "company_1": "41130604",
+    "company_2": "42796803",
+    "co_bid_count": 1,
+    "p_value": 0.026674677685182658,
+    "bonferroni_threshold": 3.62844702467344e-05,
+    "is_red_flag": false,
+    "label": "Statistical red flag only"
+  },
+  {
+    "company_1": "41130604",
+    "company_2": "45197711",
+    "co_bid_count": 1,
+    "p_value": 0.026674677685182658,
+    "bonferroni_threshold": 3.62844702467344e-05,
+    "is_red_flag": false,
+    "label": "Statistical red flag only"
+  },
+  {
+    "company_1": "42796803",
+    "company_2": "45197711",
+    "co_bid_count": 1,
+    "p_value": 0.026674677685182658,
+    "bonferroni_threshold": 3.62844702467344e-05,
+    "is_red_flag": false,
+    "label": "Statistical red flag only"
+  },
+  {
+    "company_1": "33526166",
+    "company_2": "37432564",
+    "co_bid_count": 1,
+    "p_value": 0.026674677685182658,
+    "bonferroni_threshold": 3.62844702467344e-05,
+    "is_red_flag": false,
+    "label": "Statistical red flag only"
+  },
+  {
+    "company_1": "3282804495",
+    "company_2": "43408780",
+    "co_bid_count": 1,
+    "p_value": 0.026674677685182658,
+    "bonferroni_threshold": 3.62844702467344e-05,
+    "is_red_flag": false,
+    "label": "Statistical red flag only"
+  },
+  {
+    "company_1": "37563856",
+    "company_2": "38807940",
+    "co_bid_count": 1,
+    "p_value": 0.026674677685182658,
+    "bonferroni_threshold": 3.62844702467344e-05,
+    "is_red_flag": false,
+    "label": "Statistical red flag only"
+  },
+  {
+    "company_1": "34280208",
+    "company_2": "44046484",
+    "co_bid_count": 1,
+    "p_value": 0.026674677685182658,
+    "bonferroni_threshold": 3.62844702467344e-05,
+    "is_red_flag": false,
+    "label": "Statistical red flag only"
+  },
+  {
+    "company_1": "39346430",
+    "company_2": "45448977",
+    "co_bid_count": 1,
+    "p_value": 0.026674677685182658,
+    "bonferroni_threshold": 3.62844702467344e-05,
+    "is_red_flag": false,
+    "label": "Statistical red flag only"
+  },
+  {
+    "company_1": "21053839",
+    "company_2": "37425507",
+    "co_bid_count": 1,
+    "p_value": 0.05265654709684627,
+    "bonferroni_threshold": 3.62844702467344e-05,
+    "is_red_flag": false,
+    "label": "Statistical red flag only"
+  },
+  {
+    "company_1": "37425507",
+    "company_2": "41514580",
+    "co_bid_count": 1,
+    "p_value": 0.05265654709684627,
+    "bonferroni_threshold": 3.62844702467344e-05,
+    "is_red_flag": false,
+    "label": "Statistical red flag only"
+  },
+  {
+    "company_1": "37425507",
+    "company_2": "42166830",
+    "co_bid_count": 1,
+    "p_value": 0.05265654709684627,
+    "bonferroni_threshold": 3.62844702467344e-05,
+    "is_red_flag": false,
+    "label": "Statistical red flag only"
+  },
+  {
+    "company_1": "37425507",
+    "company_2": "43410098",
+    "co_bid_count": 1,
+    "p_value": 0.05265654709684627,
+    "bonferroni_threshold": 3.62844702467344e-05,
+    "is_red_flag": false,
+    "label": "Statistical red flag only"
+  },
+  {
+    "company_1": "36873827",
+    "company_2": "37425507",
+    "co_bid_count": 1,
+    "p_value": 0.05265654709684627,
+    "bonferroni_threshold": 3.62844702467344e-05,
+    "is_red_flag": false,
+    "label": "Statistical red flag only"
+  },
+  {
+    "company_1": "37563856",
+    "company_2": "39894111",
+    "co_bid_count": 1,
+    "p_value": 0.05265654709684627,
+    "bonferroni_threshold": 3.62844702467344e-05,
+    "is_red_flag": false,
+    "label": "Statistical red flag only"
+  },
+  {
+    "company_1": "38807940",
+    "company_2": "39894111",
+    "co_bid_count": 1,
+    "p_value": 0.05265654709684627,
+    "bonferroni_threshold": 3.62844702467344e-05,
+    "is_red_flag": false,
+    "label": "Statistical red flag only"
+  },
+  {
+    "company_1": "38202783",
+    "company_2": "39894111",
+    "co_bid_count": 1,
+    "p_value": 0.05265654709684627,
+    "bonferroni_threshold": 3.62844702467344e-05,
+    "is_red_flag": false,
+    "label": "Statistical red flag only"
+  }
+]

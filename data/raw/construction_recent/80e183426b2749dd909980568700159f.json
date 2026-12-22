@@ -1,0 +1,215 @@
+{
+  "date": "2026-12-22T17:02:03.281975+02:00",
+  "dateModified": "2026-12-22T17:02:03.281975+02:00",
+  "dateCreated": "2026-12-22T16:55:30.509271+02:00",
+  "tenderID": "UA-2026-12-22-022168-a",
+  "status": "complete",
+  "owner": "netcast.com.ua",
+  "title": "Поточний ремонт Алеї Пам'яті в селі Біла Кам'янець-Подільського району Хмельницької області",
+  "mainProcurementCategory": "services",
+  "procurementMethod": "limited",
+  "plans": [
+    {
+      "id": "4ee69a7a165c4bdd810fa82ea5ef1367"
+    }
+  ],
+  "contractChangeRationaleTypes": {
+    "durationExtension": {
+      "description_en": "Extension of the period of the procurement contract duration and the term of obligations fulfilment regarding the transfer of goods, implementation of works and provision of services in case of documented objective circumstances that led to such extension, including circumstances of force majeure, delays in funding of procuring entitys expenditures, provided that such changes will not increase the sum of money specified in the procurement contract",
+      "title_en": "Clause 4, Part 5, Article 41",
+      "description_uk": "Продовження строку дії договору про закупівлю та строку виконання зобов’язань щодо передачі товару, виконання робіт, надання послуг у разі виникнення документально підтверджених об’єктивних обставин, що спричинили таке продовження, у тому числі обставин непереборної сили, затримки фінансування витрат замовника, за умови що такі зміни не призведуть до збільшення суми, визначеної в договорі про закупівлю",
+      "title_uk": "Пункт 4 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "fiscalYearExtension": {
+      "description_en": "Еffect of the procurement contract may be extended for a period sufficient for conduction of the procurement procedure/simplified procurement at the beginning of the next year in volume that does not exceed 20% of the sum specified in the initial procurement contract concluded in the previous year, if expenditures for achieving this goal are approved in the prescribed manner",
+      "title_en": "Part 6 of Article 41",
+      "description_uk": "Дія договору про закупівлю може бути продовжена на строк, достатній для проведення процедури закупівлі/спрощеної закупівлі на початку наступного року в обсязі, що не перевищує 20 відсотків суми, визначеної в початковому договорі про закупівлю, укладеному в попередньому році, якщо видатки на досягнення цієї цілі затверджено в установленому порядку",
+      "title_uk": "Частина 6 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "priceClarification": {
+      "description_en": "Drawing up a contract price, specified in accordance with the approved project documentation for the purchase contract, specified in paragraph three of part one of this article",
+      "title_en": "Clause 2, Part 7, Article 41",
+      "description_uk": "Складання договірної ціни, уточненої відповідно до затвердженої проектної документації до договору про закупівлю, зазначеного в абзаці третьому частини першої цієї статті",
+      "title_uk": "Пункт 2 частини 7 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "itemPriceVariation": {
+      "description_en": "An increase in the price per unit of goods by up to 10 percent in proportion to the increase in the market price of such goods in the event of fluctuations in the market price of such goods, provided that such a change does not lead to an increase in the amount specified in the procurement contract; - no more than once every 90 days from the date of signing the procurement contract/making changes to such a contract regarding an increase in the price per unit of goods. The restriction on the timing of changes in the price per unit of goods does not apply in cases of changes in the terms of the contract for the procurement of gasoline and diesel fuel, natural gas, and electricity",
+      "title_en": "Clause 2, Part 5, Article 41",
+      "description_uk": "Збільшення ціни за одиницю товару до 10 відсотків пропорційно збільшенню ціни такого товару на ринку у разі коливання ціни такого товару на ринку за умови, що така зміна не призведе до збільшення суми, визначеної в договорі про закупівлю, - не частіше ніж один раз на 90 днів з моменту підписання договору про закупівлю/внесення змін до такого договору щодо збільшення ціни за одиницю товару. Обмеження щодо строків зміни ціни за одиницю товару не застосовується у випадках зміни умов договору про закупівлю бензину та дизельного пального, природного газу та електричної енергії",
+      "title_uk": "Пункт 2 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "priceReduction": {
+      "description_en": "Аpproval of price changes in the procurement contract in the direction of reduction (without changing the quantity (volume) and quality of goods, works and services), including in case of fluctuations in the price of goods on the market",
+      "title_en": "Clause 5, Part 5, Article 41",
+      "description_uk": "Погодження зміни ціни в договорі про закупівлю в бік зменшення (без зміни кількості (обсягу) та якості товарів, робіт і послуг), у тому числі у разі коливання ціни товару на ринку",
+      "title_uk": "Пункт 5 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "qualityImprovement": {
+      "description_en": "Іmprovement of the item's quality, provided that such improvement will not increase the sum of money specified in the procurement contract",
+      "title_en": "Clause 3, Part 5, Article 41",
+      "description_uk": "Покращення якості предмета закупівлі, за умови що таке покращення не призведе до збільшення суми, визначеної в договорі про закупівлю",
+      "title_uk": "Пункт 3 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "taxRate": {
+      "description_en": "Changes in the price in the purchase contract due to changes in tax and duty rates and/or changes in the conditions for granting tax benefits - in proportion to the change in such rates and/or tax benefits",
+      "title_en": "Clause 6, Part 5, Article 41",
+      "description_uk": "Зміни ціни в договорі про закупівлю у зв’язку зі зміною ставок податків і зборів та/або зміною умов щодо надання пільг з оподаткування - пропорційно до зміни таких ставок та/або пільг з оподаткування",
+      "title_uk": "Пункт 6 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "thirdParty": {
+      "description_en": "Changes in the consumer price index established in accordance with the legislation by state statistics bodies, changes in foreign currency exchange rates, changes in stock market quotes or Platts, ARGUS indicators of regulated prices (tariffs) and standards applied in the procurement contract, if the procurement contract establishes the procedure for changing the price",
+      "title_en": "Clause 7, Part 5, Article 41",
+      "description_uk": "Зміни встановленого згідно із законодавством органами державної статистики індексу споживчих цін, зміни курсу іноземної валюти, зміни біржових котирувань або показників Platts, ARGUS регульованих цін (тарифів) і нормативів, що застосовуються в договорі про закупівлю, у разі встановлення в договорі про закупівлю порядку зміни ціни",
+      "title_uk": "Пункт 7 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "volumeCuts": {
+      "description_en": "Reduction of the procurement's volume, particularly taking into account the actual expenditures of the procuring entity",
+      "title_en": "Clause 1, Part 5, Article 41",
+      "description_uk": "Зменшення обсягів закупівлі, зокрема з урахуванням фактичного обсягу видатків замовника",
+      "title_uk": "Пункт 1 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    }
+  },
+  "items": [
+    {
+      "id": "6e11b9592771ef901b3eb21e471c1b67",
+      "description": "Поточний ремонт Алеї Пам'яті в селі Біла Кам'янець-Подільського району Хмельницької області",
+      "unit": {
+        "name": "послуга",
+        "code": "E48"
+      },
+      "quantity": 1.0,
+      "classification": {
+        "description": "Будівництво трубопроводів, ліній зв’язку та електропередач, шосе, доріг, аеродромів і залізничних доріг; вирівнювання поверхонь",
+        "scheme": "ДК021",
+        "id": "45230000-8"
+      },
+      "deliveryDate": {
+        "endDate": "2026-12-31T17:00:30+02:00"
+      },
+      "deliveryAddress": {
+        "streetAddress": "Алея Пам'яті",
+        "locality": "с.Біла",
+        "region": "Хмельницька область",
+        "postalCode": "31643",
+        "countryName": "Україна"
+      }
+    }
+  ],
+  "procurementMethodType": "reporting",
+  "procuringEntity": {
+    "name": "ВІДДІЛ ЖИТЛОВО-КОМУНАЛЬНОГО ГОСПОДАРСТВА,  ІНФРАСТРУКТУРИ, БУДІВНИЦТВА ТА ЦИВІЛЬНОГО ЗАХИСТУ  НАСЕЛЕННЯ ЧЕМЕРОВЕЦЬКОЇ СЕЛИЩНОЇ РАДИ",
+    "identifier": {
+      "scheme": "UA-EDR",
+      "id": "43969452",
+      "legalName": "ВІДДІЛ ЖИТЛОВО-КОМУНАЛЬНОГО ГОСПОДАРСТВА,  ІНФРАСТРУКТУРИ, БУДІВНИЦТВА ТА ЦИВІЛЬНОГО ЗАХИСТУ  НАСЕЛЕННЯ ЧЕМЕРОВЕЦЬКОЇ СЕЛИЩНОЇ РАДИ"
+    },
+    "address": {
+      "streetAddress": "вул.Центральна,40",
+      "locality": "селище Чемерівці",
+      "region": "Хмельницька область",
+      "postalCode": "31601",
+      "countryName": "Україна"
+    },
+    "contactPoint": {
+      "name": "Вільчинська Тетяна Миколаївна",
+      "name_en": "  ",
+      "name_ru": "  ",
+      "email": "chemtg_jkg@ukr.net",
+      "telephone": "+380964268003"
+    },
+    "kind": "authority"
+  },
+  "value": {
+    "amount": 158368.38,
+    "currency": "UAH",
+    "valueAddedTaxIncluded": true
+  },
+  "awards": [
+    {
+      "id": "c194832524cb4e0a9c0c6e0d97b4bf16",
+      "status": "active",
+      "date": "2026-12-22T16:56:49.727815+02:00",
+      "qualified": true,
+      "suppliers": [
+        {
+          "name": "Комунальне підприємство \"Комунсервіс\" Чемеровецької селищної ради",
+          "identifier": {
+            "scheme": "UA-EDR",
+            "id": "37127831"
+          },
+          "address": {
+            "streetAddress": "вул. Івана Франка, 5",
+            "locality": "селище Чемерівці",
+            "region": "Хмельницька область",
+            "postalCode": "31601",
+            "countryName": "Україна"
+          },
+          "scale": "sme",
+          "contactPoint": {
+            "name": "Олійник Василь Іванович",
+            "telephone": "0385991210"
+          }
+        }
+      ],
+      "value": {
+        "amount": 158368.38,
+        "currency": "UAH",
+        "valueAddedTaxIncluded": true
+      }
+    }
+  ],
+  "contracts": [
+    {
+      "id": "280e01099ebd4613b65adf40d2e21e81",
+      "status": "active",
+      "awardID": "c194832524cb4e0a9c0c6e0d97b4bf16",
+      "date": "2026-12-22T17:02:03.281975+02:00",
+      "contractID": "UA-2026-12-22-022168-a-a1",
+      "title": "Поточний ремонт Алеї Пам'яті в селі Біла Кам'янець-Подільського району Хмельницької області",
+      "value": {
+        "amount": 158368.38,
+        "currency": "UAH",
+        "valueAddedTaxIncluded": true,
+        "amountNet": 131973.65
+      }
+    }
+  ],
+  "documents": [
+    {
+      "confidentiality": "public",
+      "documentType": "notice",
+      "title_en": "sign.p7s",
+      "title_ru": "sign.p7s",
+      "description": "SHA1: c3b8d60dc94081678498baf5a8506a238fd065c1",
+      "hash": "md5:610a9b4443b89622da3d2ec35a24d33f",
+      "title": "sign.p7s",
+      "format": "application/pkcs7-signature",
+      "url": "https://public-docs.prozorro.gov.ua/get/1cdd3e1f82b244c2b4dd3f3b05647582?Signature=aKjK6lpWDt8k4KMsGJ2GhLRsDGNpRveO1zwIh%2FFzbMayosiD8ql3FC%2BRyLUbBXAQwtA2ijH4hxpoUpWDn2rcCA%3D%3D&KeyID=52462340",
+      "documentOf": "tender",
+      "language": "uk",
+      "id": "3f04e46e366e4b859d405d3e101b1af3",
+      "datePublished": "2026-12-22T16:59:52.925408+02:00",
+      "dateModified": "2026-12-22T16:59:52.925408+02:00",
+      "author": "tender_owner"
+    }
+  ],
+  "id": "80e183426b2749dd909980568700159f"
+}

@@ -1,0 +1,657 @@
+{
+  "description": "в",
+  "date": "2026-12-22T17:35:25.520454+02:00",
+  "dateModified": "2026-12-22T17:38:17.832889+02:00",
+  "dateCreated": "2026-12-22T17:35:14.730861+02:00",
+  "tenderID": "UA-2026-12-22-023234-a",
+  "documents": [
+    {
+      "confidentiality": "public",
+      "documentType": "biddingDocuments",
+      "id": "b9581220d9844c588ce951dd58e09531",
+      "datePublished": "2026-12-22T17:35:18.790561+02:00",
+      "hash": "md5:06fd24ec7b1c2928c38c74c291c8b6ce",
+      "title": "564-в.pdf",
+      "format": "application/pdf",
+      "url": "https://public-docs.prozorro.gov.ua/get/e247ef95aef44e5ca1f195ce74c7c498?Signature=VSBirWrbKY6kRhglcAFObDzBxX40v6grdOTgNF15BOBOYztToWS452V0pQ7FZ4x%2B8eJwjM0fQ9OTlpEdJDM2Dw%3D%3D&KeyID=52462340",
+      "documentOf": "tender",
+      "dateModified": "2026-12-22T17:35:18.790561+02:00",
+      "author": "tender_owner",
+      "language": "uk"
+    },
+    {
+      "confidentiality": "public",
+      "documentType": "biddingDocuments",
+      "id": "d5a973503aaf4421a78bae42346dca3a",
+      "datePublished": "2026-12-22T17:35:18.790561+02:00",
+      "hash": "md5:02febc4190f53c3dabe999828262116c",
+      "title": "565-в.pdf",
+      "format": "application/pdf",
+      "url": "https://public-docs.prozorro.gov.ua/get/d7f945884d034c5c893f3b7601378f46?Signature=ztxi0J3FVaEY7AczXDh3C9M04JXwSkYqyLL8fdA3Kg5y3gLJ2GCC1bdud9BFpyJEiZrfknNFpcqfRFC1CzjqDA%3D%3D&KeyID=52462340",
+      "documentOf": "tender",
+      "dateModified": "2026-12-22T17:35:18.790561+02:00",
+      "author": "tender_owner",
+      "language": "uk"
+    },
+    {
+      "confidentiality": "public",
+      "documentType": "biddingDocuments",
+      "id": "9ef51413581e4a868eddd37a13d25372",
+      "datePublished": "2026-12-22T17:35:18.790561+02:00",
+      "hash": "md5:278ed4d26fdef3ce7e4fc30d7c3b28bb",
+      "title": "ВИписка оновлена адреса.pdf",
+      "format": "application/pdf",
+      "url": "https://public-docs.prozorro.gov.ua/get/32db9f183e744fe2b17ffb9a7240b373?Signature=4%2Fq3TyGKGFQuUasAqi7dkr3UbOydbr%2Bwx7ZsQBMFV11NADfcNJjok6ti195L1e3tV6No28P1bG9RTQpWBgC6CQ%3D%3D&KeyID=52462340",
+      "documentOf": "tender",
+      "dateModified": "2026-12-22T17:35:18.790561+02:00",
+      "author": "tender_owner",
+      "language": "uk"
+    },
+    {
+      "confidentiality": "public",
+      "documentType": "biddingDocuments",
+      "id": "fafa4423751b49768d67492fdd4b5935",
+      "datePublished": "2026-12-22T17:35:18.790561+02:00",
+      "hash": "md5:8863fb6daf04b3b5b6b19979fb9def6c",
+      "title": "Витяг оновлений.pdf",
+      "format": "application/pdf",
+      "url": "https://public-docs.prozorro.gov.ua/get/9416aad4dc524958b5d063346ffc746b?Signature=BU2vtLmVnSV%2F6%2BnXPjAiYaUJ3D2F5Otxdpk9NeJeJBN2YlTIslSa1bjO3JAkcl4iCdMqLedFNaBWxpx%2BibSCAA%3D%3D&KeyID=52462340",
+      "documentOf": "tender",
+      "dateModified": "2026-12-22T17:35:18.790561+02:00",
+      "author": "tender_owner",
+      "language": "uk"
+    },
+    {
+      "confidentiality": "public",
+      "documentType": "biddingDocuments",
+      "id": "2e99e027820a47fea7a59bc66009f50c",
+      "datePublished": "2026-12-22T17:35:18.790561+02:00",
+      "hash": "md5:b542c5dd64bbd30de4ec9657ab65b3f9",
+      "title": "Витяг ПДВ.pdf",
+      "format": "application/pdf",
+      "url": "https://public-docs.prozorro.gov.ua/get/758bb1890e5446769b8c335b96817b3c?Signature=o2G5vnLJEIVKzWn8LY8N4ZXbcTIS%2BiXpbTS4B%2FSDEj71ZboflAJmnuRWTVffeRHekQsLJCo2WkW8h7jzXn9BAA%3D%3D&KeyID=52462340",
+      "documentOf": "tender",
+      "dateModified": "2026-12-22T17:35:18.790561+02:00",
+      "author": "tender_owner",
+      "language": "uk"
+    },
+    {
+      "confidentiality": "public",
+      "documentType": "biddingDocuments",
+      "id": "0b9e6d03104b4849a2352a59e3245a24",
+      "datePublished": "2026-12-22T17:35:18.790561+02:00",
+      "hash": "md5:0184802f59dfdc38e8c7787ec9f0a305",
+      "title": "намір.pdf",
+      "format": "application/pdf",
+      "url": "https://public-docs.prozorro.gov.ua/get/57ebbcb5e77a4f0290880002f865a14d?Signature=7UkutA2GJukO3E4GnIyxDEdm1jqPeB2QchY1CcvLqIPSKbQeNTfv6ISzPuuxyPwhThHcdttChLk8zzOzV0m5Cw%3D%3D&KeyID=52462340",
+      "documentOf": "tender",
+      "dateModified": "2026-12-22T17:35:18.790561+02:00",
+      "author": "tender_owner",
+      "language": "uk"
+    },
+    {
+      "confidentiality": "public",
+      "documentType": "biddingDocuments",
+      "id": "142ff5e82c1d4bdc987b7dcf6987e11b",
+      "datePublished": "2026-12-22T17:35:18.790561+02:00",
+      "hash": "md5:245ad48d8beb21749bb79c7582705bc2",
+      "title": "Обгрунтування.pdf",
+      "format": "application/pdf",
+      "url": "https://public-docs.prozorro.gov.ua/get/05e6c0ea79cd4e14a8531804a6c826ae?Signature=6AGY3CgFCm8UJ3sW%2BhmrzTXwVrvQQrviswz32OW%2FqPWRr2kpThzDq6jF%2BDAKIlkHBjD0rP18Qb3jQvPbMAdRCw%3D%3D&KeyID=52462340",
+      "documentOf": "tender",
+      "dateModified": "2026-12-22T17:35:18.790561+02:00",
+      "author": "tender_owner",
+      "language": "uk"
+    },
+    {
+      "confidentiality": "public",
+      "documentType": "biddingDocuments",
+      "id": "b536351955e34fc398bfa1f1e3b6547f",
+      "datePublished": "2026-12-22T17:35:18.790561+02:00",
+      "hash": "md5:e13fb82874fa0fa4794d6f85c61fa2bf",
+      "title": "паспорт директор  С. В. Руснак.pdf",
+      "format": "application/pdf",
+      "url": "https://public-docs.prozorro.gov.ua/get/80e7e8b9e28247b3b6da0cb09c590310?Signature=F%2FMPrSjej9co3G%2BziNhRzIGJEoefrH7RvK50ozDiOFJI1N0jIUrDuf%2BKqy8ZSo03ZMP2ahYVrpf6f43DIG9GBg%3D%3D&KeyID=52462340",
+      "documentOf": "tender",
+      "dateModified": "2026-12-22T17:35:18.790561+02:00",
+      "author": "tender_owner",
+      "language": "uk"
+    },
+    {
+      "confidentiality": "public",
+      "documentType": "biddingDocuments",
+      "id": "52977fcdabff4ab6b2cf5bb271e89de9",
+      "datePublished": "2026-12-22T17:35:18.790561+02:00",
+      "hash": "md5:44ab64e6b5e931e57f1b164b8123036f",
+      "title": "Рішення єдиного учасника № 24-05.pdf",
+      "format": "application/pdf",
+      "url": "https://public-docs.prozorro.gov.ua/get/dfd995330ef84fae99784f7bd1b526c2?Signature=vIgX5TmpGET2djF3r6WHUUU9y4AZnGoFpHjf62At2nJ%2Fo5EuHCnjHvtHcDeV1khh%2BSNnpAdrl75NgaBp8nedCA%3D%3D&KeyID=52462340",
+      "documentOf": "tender",
+      "dateModified": "2026-12-22T17:35:18.790561+02:00",
+      "author": "tender_owner",
+      "language": "uk"
+    },
+    {
+      "confidentiality": "public",
+      "documentType": "biddingDocuments",
+      "id": "737e08b1148e469ca0452bcc02c85cc7",
+      "datePublished": "2026-12-22T17:35:18.790561+02:00",
+      "hash": "md5:56e9848b1c91b323bd0a2ba47a49a7ae",
+      "title": "Рішення засновника№1.pdf",
+      "format": "application/pdf",
+      "url": "https://public-docs.prozorro.gov.ua/get/6fe4b19141dc4fedaf6cea6fcaa31b7a?Signature=JMboMvez96PXNvol0NwYD45ovAQe6qtkIasKRF3%2Ft6kQCKFJ2UivPlGqnnyZTXFzWPkcvagPYJodS8rixwmVDw%3D%3D&KeyID=52462340",
+      "documentOf": "tender",
+      "dateModified": "2026-12-22T17:35:18.790561+02:00",
+      "author": "tender_owner",
+      "language": "uk"
+    },
+    {
+      "confidentiality": "public",
+      "documentType": "biddingDocuments",
+      "id": "5fa9c1714bba424ea6bc34faaf4107f5",
+      "datePublished": "2026-12-22T17:35:18.790561+02:00",
+      "hash": "md5:648979d8adc1e5d29d18a2b55df7ae40",
+      "title": "Статут.pdf",
+      "format": "application/pdf",
+      "url": "https://public-docs.prozorro.gov.ua/get/01096362db734cb7991d26b9c7f0ad65?Signature=c67d1wnWRa8nvsucl%2BNqbrQAns6QIrsGg7%2F9vxt%2BS%2F83wwIJYoRSEmJD6oUGUk7GxW%2FL8TMW4bOZeqdf540dCg%3D%3D&KeyID=52462340",
+      "documentOf": "tender",
+      "dateModified": "2026-12-22T17:35:18.790561+02:00",
+      "author": "tender_owner",
+      "language": "uk"
+    },
+    {
+      "confidentiality": "public",
+      "documentType": "notice",
+      "id": "237f0ed606aa44908afc07e71ae79a49",
+      "datePublished": "2026-12-22T17:35:24.869261+02:00",
+      "hash": "md5:c7592b1532356e989fea93f7cfb43d09",
+      "title": "sign.p7s",
+      "format": "application/pkcs7-signature",
+      "url": "https://public-docs.prozorro.gov.ua/get/6fe77f3b36444e82943cb00d0b3bd0ab?Signature=clikvX6x9e4a3PF60ey8%2B7Q5%2FSpJMzYmfk8xF8U198Jy4nWIhI3S5xVwK7DbcPuwFgBnr5ExcY6u1fMRuZ%2BsAw%3D%3D&KeyID=52462340",
+      "documentOf": "tender",
+      "dateModified": "2026-12-22T17:35:24.869261+02:00",
+      "author": "tender_owner",
+      "language": "uk"
+    }
+  ],
+  "status": "active",
+  "owner": "it.ua",
+  "title": "Усунення аварій в житловому фонді (поточний ремонт покрівлі  у житловому будинку, розташованому за адресою: м. Дніпро, вул. Магдебурзького права, буд.1)",
+  "mainProcurementCategory": "services",
+  "procurementMethod": "limited",
+  "plans": [
+    {
+      "id": "48fc93a6651e458ebee7eecf12ea3983"
+    }
+  ],
+  "contractChangeRationaleTypes": {
+    "durationExtension": {
+      "description_en": "Еxtension of the period of the procurement contract duration and the term of obligations fulfilment regarding the transfer of goods, implementation of works and provision of services in case of documented objective circumstances that led to such extension, including circumstances of force majeure, delays in funding of procuring entitys expenditures, provided that such changes will not increase the sum of money specified in the procurement contract",
+      "title_en": "Subparagraph 4 of paragraph 19",
+      "description_uk": "Продовження строку дії договору про закупівлю та/або строку виконання зобов’язань щодо передачі товару, виконання робіт, надання послуг у разі виникнення документально підтверджених об’єктивних обставин, що спричинили таке продовження, у тому числі обставин непереборної сили, затримки фінансування витрат замовника, за умови, що такі зміни не призведуть до збільшення суми, визначеної в договорі про закупівлю",
+      "title_uk": "Підпункт 4 пункту 19",
+      "uri": "https://zakon.rada.gov.ua/laws/show/1178-2022-%D0%BF/conv#n426",
+      "scheme": "DECREE1178"
+    },
+    "fiscalYearExtension": {
+      "description_en": "The validity of the procurement contract may be extended for a period sufficient to conduct the procurement/simplified procurement procedure at the beginning of the following year in an amount not exceeding 20 percent of the amount specified in the initial procurement contract concluded in the previous year, if the expenditures to achieve this goal have been approved in accordance with the established procedure",
+      "title_en": "Subparagraph 8 of paragraph 19",
+      "description_uk": "Дія договору про закупівлю може бути продовжена на строк, достатній для проведення процедури закупівлі/спрощеної закупівлі на початку наступного року в обсязі, що не перевищує 20 відсотків суми, визначеної в початковому договорі про закупівлю, укладеному в попередньому році, якщо видатки на досягнення цієї цілі затверджено в установленому порядку",
+      "title_uk": "Підпункт 8 пункту 19",
+      "uri": "https://zakon.rada.gov.ua/laws/show/1178-2022-%D0%BF/conv#n426",
+      "scheme": "DECREE1178"
+    },
+    "itemPriceChange": {
+      "description_en": "An increase in the price per unit of goods agreed by the parties by no more than 10 percent in proportion to the fluctuation in the price of such goods on the market that occurred from the date of conclusion of the procurement contract (in the event of an increase in the price per unit of goods under this subparagraph for the first time) or from the date of the last amendment to the procurement contract in terms of price changes (in the event of an increase in the price per unit of goods under this subparagraph for the second and subsequent times), subject to documentary confirmation of such fluctuations. Such amendments to the procurement contract may be made no earlier than 90 days from the date of signing the procurement contract or making amendments to it regarding an increase in the unit price of the goods, provided that such amendments do not lead to an increase in the amount specified in the procurement contract. The restriction on the timing of amendments to the procurement contract regarding an increase in the unit price of goods shall not apply in the event of a change in the terms of the procurement contract for gasoline and diesel fuel, natural gas, and electricity. The restriction on increasing the unit price by no more than 10 percent applies to each individual case of increasing the unit price (without limiting the number of changes). The changed unit price shall not exceed 50 percent of the unit price specified in the initial procurement contract",
+      "title_en": "Subparagraph 2 of paragraph 19",
+      "description_uk": "Узгодженого сторонами збільшення ціни за одиницю товару не більше ніж на 10 відсотків пропорційно коливанню ціни такого товару на ринку, що відбулося з дня укладення договору про закупівлю (у разі збільшення ціни за одиницю товару за цим підпунктом вперше) або з дня останнього внесення змін до договору про закупівлю в частині зміни ціни (у разі збільшення ціни за одиницю товару за цим підпунктом вдруге і далі), за умови документального підтвердження такого коливання. Такі зміни до договору про закупівлю можуть бути внесені не раніше 90 днів з дня підписання договору про закупівлю або внесення до нього змін щодо збільшення ціни за одиницю товару за умови, що такі зміни не призведуть до збільшення суми, визначеної в договорі про закупівлю. Обмеження стосовно строків внесення змін до договору про закупівлю щодо збільшення ціни за одиницю товару не застосовується у разі зміни умов договору про закупівлю бензину та дизельного пального, природного газу та електричної енергії. Обмеження щодо збільшення ціни за одиницю товару не більше ніж на 10 відсотків застосовується щодо кожного окремого випадку збільшення ціни за одиницю товару (без обмеження кількості змін). Змінена ціна за одиницю товару не повинна перевищувати 50 відсотків ціни за одиницю товару, що передбачена в початковому договорі про закупівлю",
+      "title_uk": "Підпункт 2 пункту 19",
+      "uri": "https://zakon.rada.gov.ua/laws/show/1178-2022-%D0%BF/conv#n426",
+      "scheme": "DECREE1178"
+    },
+    "priceReductionWithoutQuantity": {
+      "description_en": "Approval of a price change in a procurement contract in a downward direction (without changing the quantity (volume) and quality of goods, works and services), including in the event of fluctuations in the price of goods on the market",
+      "title_en": "Subparagraph 5 of paragraph 19",
+      "description_uk": "Погодження зміни ціни в договорі про закупівлю в бік зменшення (без зміни кількості (обсягу) та якості товарів, робіт і послуг), у тому числі у разі коливання ціни товару на ринку",
+      "title_uk": "Підпункт 5 пункту 19",
+      "uri": "https://zakon.rada.gov.ua/laws/show/1178-2022-%D0%BF/conv#n426",
+      "scheme": "DECREE1178"
+    },
+    "qualityImprovement": {
+      "description_en": "Іmprovement of the item's quality, provided that such improvement will not increase the sum of money specified in the procurement contract",
+      "title_en": "Subparagraph 3 of paragraph 19",
+      "description_uk": "Покращення якості предмета закупівлі за умови, що таке покращення не призведе до збільшення суми, визначеної в договорі про закупівлю",
+      "title_uk": "Підпункт 3 пункту 19",
+      "uri": "https://zakon.rada.gov.ua/laws/show/1178-2022-%D0%BF/conv#n426",
+      "scheme": "DECREE1178"
+    },
+    "taxationSystem": {
+      "description_en": "Changes in the price in the purchase contract due to changes in tax and duty rates and/or changes in the conditions for granting tax benefits - in proportion to the change in such rates and/or tax benefits, as well as in connection with changes in the taxation system in proportion to the change in the tax burden as a result of changes in the taxation system",
+      "title_en": "Subparagraph 6 of paragraph 19",
+      "description_uk": "Зміни ціни в договорі про закупівлю у зв’язку з зміною ставок податків і зборів та/або зміною умов щодо надання пільг з оподаткування - пропорційно до зміни таких ставок та/або пільг з оподаткування, а також у зв’язку із зміною системи оподаткування пропорційно до зміни податкового навантаження внаслідок зміни системи оподаткування",
+      "title_uk": "Підпункт 6 пункту 19",
+      "uri": "https://zakon.rada.gov.ua/laws/show/1178-2022-%D0%BF/conv#n426",
+      "scheme": "DECREE1178"
+    },
+    "externalIndicators": {
+      "description_en": "Changes in the consumer price index established by state statistics agencies in accordance with the law; changes in foreign exchange rates; changes in stock market quotations or indicators from international price agencies, the list of which is determined by the Cabinet of Ministers of Ukraine; regulated prices (tariffs), standards, and weighted average prices for electricity on the \"day-ahead\" market, as applied in the procurement contract, if the procurement contract establishes a procedure for price adjustments",
+      "title_en": "Subparagraph 7 of paragraph 19",
+      "description_uk": "Зміни встановленого згідно із законодавством органами державної статистики індексу споживчих цін, зміни курсу іноземної валюти, зміни біржових котирувань або показників міжнародних цінових агентств, перелік яких визначається Кабінетом Міністрів України, регульованих цін (тарифів), нормативів, середньозважених цін на електроенергію на ринку \"на добу наперед\", що застосовуються в договорі про закупівлю, у разі встановлення в договорі про закупівлю порядку зміни ціни",
+      "title_uk": "Підпункт 7 пункту 19",
+      "uri": "https://zakon.rada.gov.ua/laws/show/1178-2022-%D0%BF/conv#n426",
+      "scheme": "DECREE1178"
+    },
+    "volumeCuts": {
+      "description_en": "Reduction of the procurement's volume, particularly taking into account the actual expenditures of the procuring entity",
+      "title_en": "Subparagraph 1 of paragraph 19",
+      "description_uk": "Зменшення обсягів закупівлі, зокрема з урахуванням фактичного обсягу видатків замовника",
+      "title_uk": "Підпункт 1 пункту 19",
+      "uri": "https://zakon.rada.gov.ua/laws/show/1178-2022-%D0%BF/conv#n426",
+      "scheme": "DECREE1178"
+    },
+    "restoration": {
+      "description_en": "Reduction in the volume of procurement and/or price under contracts for construction works of real estate objects in accordance with the Resolution of the Cabinet of Ministers of Ukraine dated April 25, 2023, No. 382 \"On the implementation of an experimental project for the restoration of settlements affected by the armed aggression of the Russian Federation\" (Official Bulletin of Ukraine, 2023, No. 46, Article 2466), if the development of project documentation is entrusted to the contractor, after the expert review and approval of the project documentation in accordance with the procedure established by law",
+      "title_en": "Subparagraph 9 of paragraph 19",
+      "description_uk": "Зменшення обсягів закупівлі та/або ціни згідно з договорами про закупівлю робіт з будівництва об’єктів нерухомого майна відповідно до постанови Кабінету Міністрів України від 25 квітня 2023 р. № 382 \"Про реалізацію експериментального проекту щодо відновлення населених пунктів, які постраждали внаслідок збройної агресії Російської Федерації\" (Офіційний вісник України, 2023 р., № 46, ст. 2466), якщо розроблення проектної документації покладено на підрядника, після проведення експертизи та затвердження проектної документації в установленому законодавством порядку",
+      "title_uk": "Підпункт 9 пункту 19",
+      "uri": "https://zakon.rada.gov.ua/laws/show/1178-2022-%D0%BF/conv#n426",
+      "scheme": "DECREE1178"
+    },
+    "projectDocumentation": {
+      "description_en": "Calculation of the contract price, specified (agreed) in accordance with the approved project documentation to the procurement contract specified in the third paragraph of part one of Article 41 of the Law. Such notification shall be accompanied by the specified contract price (including documents containing information on prices for material resources) in machine-readable format",
+      "title_en": "Paragraph 16 of Clause 20",
+      "description_uk": "Складення договірної ціни, уточненої (узгодженої) відповідно до затвердженої проектної документації до договору про закупівлю, зазначеного в абзаці третьому частини першої статті 41 Закону. До такого повідомлення додається уточнена договірна ціна (у тому числі документи, що містять інформацію про ціни на матеріальні ресурси) у машинозчитувальному форматі",
+      "title_uk": "Абзац 16 пункту 20",
+      "uri": "https://zakon.rada.gov.ua/laws/show/1178-2022-%D0%BF/conv#n426",
+      "scheme": "DECREE1178"
+    },
+    "emergencyReconstruction": {
+      "description_en": "The procurement of goods, works, and services for/from construction, repair, and other engineering and technical measures to protect facilities is carried out: critical infrastructure of the fuel and energy sector critical infrastructure; the life support systems sector of critical infrastructure as part of the implementation of a pilot project in accordance with Resolution No. 142 of the Cabinet of Ministers of Ukraine dated February 7, 2025, \"On the implementation of a pilot project for new construction, reconstruction, major repairs, repair, and other engineering and technical measures to protect critical infrastructure facilities in the fuel and energy sector of critical infrastructure\" (Official Gazette of Ukraine, 2025, No. 20, p. 1335) under procurement contracts concluded before March 1, 2026",
+      "title_en": "Subparagraph 13 of paragraph 13",
+      "description_uk": "Здійснюється закупівля товарів, робіт та послуг для/з будівництва, ремонту та інших інженерно-технічних заходів із захисту об’єктів: критичної інфраструктури паливно-енергетичного сектору критичної інфраструктури; сектору систем життєзабезпечення критичної інфраструктури в рамках реалізації експериментального проекту відповідно до постанови Кабінету Міністрів України від 7 лютого 2025 р. № 142 \"Про реалізацію експериментального проекту щодо нового будівництва, реконструкції, капітального ремонту, ремонту та інших інженерно-технічних заходів із захисту об’єктів критичної інфраструктури паливно-енергетичного сектору критичної інфраструктури\" (Офіційний вісник України, 2025 р., № 20, ст. 1335) за договорами про закупівлю, які укладаються до 1 березня 2026 року",
+      "title_uk": "Підпункт 13 пункту 13",
+      "uri": "https://zakon.rada.gov.ua/laws/show/1178-2022-%D0%BF/conv#n426",
+      "scheme": "DECREE1178"
+    },
+    "infrastructureProtection": {
+      "description_en": "The procurement of goods, works, and services for measures aimed at ensuring the protection of facilities belonging to enterprises, institutions, and organizations in the electric power, nuclear, coal, oil and gas industries, as well as critical infrastructure facilities in the railway transport subsector of the transport and postal sector, including for the organization of protection of their employees in terms of construction, creation, and arrangement of civil defense structures, for the restoration of such facilities destroyed or damaged as a result of the armed aggression of the Russian Federation, as well as for the implementation of priority emergency repair work on railway infrastructure facilities and the repair of traction and rolling stock",
+      "title_en": "Subparagraph 15 of paragraph 13",
+      "description_uk": "Здійснюється закупівля товарів, робіт і послуг для проведення заходів, спрямованих на забезпечення захисту об’єктів підприємств, установ та організацій електроенергетичного, ядерно-промислового, вугільно-промислового, нафтогазового комплексів та об’єктів критичної інфраструктури підсектору залізничного транспорту сектору транспорту і пошти, у тому числі для організації захисту їх працівників у частині будівництва, створення та облаштування об’єктів фонду захисних споруд цивільного захисту, для відновлення зруйнованих або пошкоджених внаслідок збройної агресії Російської Федерації таких об’єктів, а також для проведення першочергових аварійно-відбудовних робіт на об’єктах залізничної інфраструктури та ремонту тягового і рухомого складу",
+      "title_uk": "Підпункт 15 пункту 13",
+      "uri": "https://zakon.rada.gov.ua/laws/show/1178-2022-%D0%BF/conv#n426",
+      "scheme": "DECREE1178"
+    },
+    "externalCofinancing": {
+      "description_en": "Co-financing in the amount of not less than 75 percent of the price of the procurement contract concluded by the electricity transmission system operator, using funds from loans, credits, and grants provided in accordance with Ukraine's international agreements by the organizations specified in the second part of Article 6 of the Law, with the subsequent application of the rules and procedures established by the organization providing such co-financing",
+      "title_en": "Subparagraph 10 of paragraph 19",
+      "description_uk": "Співфінансування в обсязі не менш як 75 відсотків ціни договору про закупівлю, укладеного оператором системи передачі електричної енергії, за кошти кредитів, позик, грантів, що надаються відповідно до міжнародних договорів України організаціями, зазначеними у другій частині статті 6 Закону, із подальшим застосуванням правил і процедур, встановлених організацією, що здійснює таке співфінансування",
+      "title_uk": "Підпункт 10 пункту 19",
+      "uri": "https://zakon.rada.gov.ua/laws/show/1178-2022-%D0%BF/conv#n426",
+      "scheme": "DECREE1178"
+    },
+    "emergencyElectricitySupply": {
+      "description_en": "Changes in purchase volumes, prices, and other terms of the contract for the supply of electricity, effective as of the date of entry into force of Resolution of the Cabinet of Ministers of Ukraine No. 44 dated January 17, 2026, \"On Amendments to Clause 19 of the Specifics of Public Procurement of Goods, Works, and Services for Customers Provided for by the Law of Ukraine \"On Public Procurement,\" for the period of the legal regime of martial law in Ukraine and for 90 days from the date of its termination or cancellation,\" in order to comply with the requirements set forth in paragraph 6 of Resolution of the Cabinet of Ministers of Ukraine No. 39 dated January 15, 2026, \"Certain Issues of Overcoming the Consequences of a State-Level Emergency in Electric Power Systems,\" as amended by Resolution of the Cabinet of Ministers of Ukraine No. 43 dated January 17, 2026",
+      "title_en": "Subparagraph 11 of paragraph 19",
+      "description_uk": "Зміни обсягів закупівлі, ціни та інших умов договору про закупівлю на постачання електричної енергії, чинного на дату набрання чинності постановою Кабінету Міністрів України від 17 січня 2026 р. № 44 \"Про внесення зміни до пункту 19 особливостей здійснення публічних закупівель товарів, робіт і послуг для замовників, передбачених Законом України \"Про публічні закупівлі\", на період дії правового режиму воєнного стану в Україні та протягом 90 днів з дня його припинення або скасування\", для виконання вимог, визначених пунктом 6 постанови Кабінету Міністрів України від 15 січня 2026 р. № 39 \"Деякі питання подолання наслідків надзвичайної ситуації державного рівня в електроенергетичних системах\", - із змінами, внесеними постановою Кабінету Міністрів України від 17 січня 2026 р. № 43",
+      "title_uk": "Підпункт 11 пункту 19",
+      "uri": "https://zakon.rada.gov.ua/laws/show/1178-2022-%D0%BF/conv#n426",
+      "scheme": "DECREE1178"
+    },
+    "culturalProjectAmendments": {
+      "description_en": "Amendments to the terms of the contract for the procurement of services related to the production (creation) cultural and artistic projects or works, concluded based on the results of artistic competitions in accordance with Resolution No. 404 of the Cabinet of Ministers of Ukraine dated March 25, 2026, \"Certain Issues Regarding the Organization and Conduct of Artistic Competitions for the Selection of Cultural and Artistic Projects Aimed at Implementing the Initiative of the President of Ukraine to Create a Ukrainian Cultural Product\" (Official Gazette of Ukraine, 2026, No. 32, Art. 2187), regarding the reallocation of expenditures among individual budget line items within the total amount of budgetary funding, the increase in the artistic competition winner’s own contribution under co-financing terms without changing the scope of the procurement, as well as regarding changes to the amount and structure of the budget line items provided for in the cost estimate, and the adjustment of the total estimated cost of a cultural and artistic project or work by changing such co-financing, provided that the amount of budgetary funding under the contract does not increase",
+      "title_en": "Subparagraph 13 of paragraph 19",
+      "description_uk": "Зміни умов договору про закупівлю послуг з виробництва (створення) культурно-мистецьких проектів або творів, укладеного за результатами проведення мистецьких конкурсів відповідно до постанови Кабінету Міністрів України від 25 березня 2026 р. № 404 \"Деякі питання організації та проведення мистецьких конкурсів з відбору культурномистецьких проектів, спрямованих на реалізацію ініціативи Президента України із створення українського культурного продукту\" (Офіційний вісник України, 2026 р., № 32, ст. 2187), в частині перерозподілу витрат між окремими статтями (позиціями) кошторису в межах загальної суми бюджетного фінансування, збільшення власної частки переможця мистецького конкурсу на умовах співфінансування без зміни обсягу предмета закупівлі, а також в частині зміни розміру, структури статей витрат, передбачених кошторисом, і коригування загальної кошторисної вартості культурно-мистецького проекту або твору за рахунок зміни такого співфінансування за умови, що сума бюджетного фінансування за договором не збільшується",
+      "title_uk": "Підпункт 13 пункту 19",
+      "uri": "https://zakon.rada.gov.ua/laws/show/1178-2022-%D0%BF/conv#n426",
+      "scheme": "DECREE1178"
+    }
+  },
+  "milestones": [
+    {
+      "id": "f5b1834dd8dd40c8bccbd42e1d436302",
+      "title": "submittingServices",
+      "type": "financing",
+      "code": "postpayment",
+      "percentage": 100.0,
+      "duration": {
+        "days": 30,
+        "type": "working"
+      },
+      "sequenceNumber": 1,
+      "relatedLot": "8f1b2a11ae924d01a92726f81f359da1"
+    },
+    {
+      "id": "3c6bc2c599e845f995599e5f8a39c462",
+      "title": "signingTheContract",
+      "type": "delivery",
+      "code": "standard",
+      "percentage": 100.0,
+      "duration": {
+        "days": 9,
+        "type": "calendar"
+      },
+      "sequenceNumber": 2,
+      "relatedLot": "8f1b2a11ae924d01a92726f81f359da1"
+    }
+  ],
+  "items": [
+    {
+      "id": "88dbfc88cf0447aa8c6232c02290a13c",
+      "description": "Усунення аварій в житловому фонді (поточний ремонт покрівлі  у житловому будинку, розташованому за адресою: м. Дніпро, вул. Магдебурзького права, буд.1)",
+      "unit": {
+        "name": "послуга",
+        "code": "E48"
+      },
+      "quantity": 1.0,
+      "classification": {
+        "description": "Покрівельні роботи та інші спеціалізовані будівельні роботи",
+        "scheme": "ДК021",
+        "id": "45260000-7"
+      },
+      "deliveryDate": {
+        "endDate": "2026-12-30T00:00:00+02:00"
+      },
+      "deliveryAddress": {
+        "streetAddress": "вул. Магдебурзького права, буд.1",
+        "locality": "Дніпро",
+        "region": "Дніпропетровська область",
+        "postalCode": "49000",
+        "countryName": "Україна"
+      },
+      "relatedLot": "8f1b2a11ae924d01a92726f81f359da1"
+    }
+  ],
+  "procurementMethodType": "negotiation",
+  "procuringEntity": {
+    "name": "ДЕПАРТАМЕНТ З ПИТАНЬ САМООРГАНІЗАЦІЇ НАСЕЛЕННЯ ДНІПРОВСЬКОЇ МІСЬКОЇ РАДИ",
+    "identifier": {
+      "scheme": "UA-EDR",
+      "id": "44124263",
+      "legalName": "ДЕПАРТАМЕНТ З ПИТАНЬ САМООРГАНІЗАЦІЇ НАСЕЛЕННЯ ДНІПРОВСЬКОЇ МІСЬКОЇ РАДИ"
+    },
+    "address": {
+      "streetAddress": "пр. Яворницького Дмитра, будинок 75",
+      "locality": "Дніпро",
+      "region": "Дніпропетровська область",
+      "postalCode": "49000",
+      "countryName": "Україна"
+    },
+    "contactPoint": {
+      "name": "Ткаченко Святослав Миколайович",
+      "email": "amysekretik@gmail.com",
+      "telephone": "380633409477"
+    },
+    "kind": "authority"
+  },
+  "value": {
+    "currency": "UAH",
+    "valueAddedTaxIncluded": false,
+    "amount": 410371.83
+  },
+  "causeDetails": {
+    "code": "additionalConstruction",
+    "title": "Підпункт 5 пункту 13",
+    "title_en": "Sub-clause 5 of clause 13",
+    "scheme": "DECREE1178",
+    "description": "Коли в замовника після укладення договору про закупівлю виникла необхідність у закупівлі додаткових робіт чи послуг, пов’язаних з предметом закупівлі основного договору про закупівлю, у того самого виконавця робіт/надавача послуг. Можливість і умови виконання таких додаткових робіт чи надання послуг можуть бути передбачені в основному договорі про закупівлю, укладеному за результатами проведення процедури закупівлі. Закупівля додаткових робіт чи послуг у того самого виконавця робіт/надавача послуг здійснюється протягом трьох років після укладення договору про закупівлю, якщо загальна вартість таких робіт чи послуг не перевищує 50 відсотків ціни основного договору про закупівлю без урахування податку на додану вартість, укладеного за результатами проведення процедури закупівлі",
+    "uri": "https://zakon.rada.gov.ua/laws/show/1178-2022-%D0%BF/ed20260901#n426"
+  },
+  "lots": [
+    {
+      "title": "Усунення аварій в житловому фонді (поточний ремонт покрівлі  у житловому будинку, розташованому за адресою: м. Дніпро, вул. Магдебурзького права, буд.1)",
+      "status": "active",
+      "id": "8f1b2a11ae924d01a92726f81f359da1",
+      "date": "2026-12-22T17:35:14.730861+02:00",
+      "value": {
+        "currency": "UAH",
+        "valueAddedTaxIncluded": false,
+        "amount": 410371.83
+      }
+    }
+  ],
+  "awards": [
+    {
+      "id": "04ed805240f94b508eed5bcd0e28e656",
+      "status": "active",
+      "date": "2026-12-22T17:38:17.832889+02:00",
+      "suppliers": [
+        {
+          "name": "ТОВ \"БК БУДКОМПЛЕКТ ДИЗАЙН\"",
+          "identifier": {
+            "scheme": "UA-EDR",
+            "id": "45199298",
+            "legalName": "ТОВ \"БК БУДКОМПЛЕКТ ДИЗАЙН\""
+          },
+          "address": {
+            "streetAddress": "вул. Сірка Івана, буд. 26, кімната 2-21",
+            "locality": "Нікополь",
+            "region": "Дніпропетровська область",
+            "postalCode": "53211",
+            "countryName": "Україна"
+          },
+          "contactPoint": {
+            "name": "Світлана Руснак",
+            "email": "bkbudkomplektdizayn1@ukr.net",
+            "telephone": "380503628781"
+          },
+          "scale": "sme"
+        }
+      ],
+      "lotID": "8f1b2a11ae924d01a92726f81f359da1",
+      "subcontractingDetails": "нет",
+      "documents": [
+        {
+          "confidentiality": "public",
+          "documentType": "winningBid",
+          "id": "757fa7f2cf6541b6a98c5b98f2a89ed5",
+          "datePublished": "2026-12-22T17:38:05.257395+02:00",
+          "hash": "md5:06fd24ec7b1c2928c38c74c291c8b6ce",
+          "title": "564-в.pdf",
+          "format": "application/pdf",
+          "url": "https://public-docs.prozorro.gov.ua/get/3f146d8ce6a04ddc9465a9392e0a2f0d?Signature=V11vrmQ3IMSOlHTxX22dZGHXffW1kCLksqfu1aIkQbYfZs11HIe1JI0eXj%2FajEmMpdXFR%2BTYHHV2g4ji1iAlCQ%3D%3D&KeyID=52462340",
+          "documentOf": "tender",
+          "dateModified": "2026-12-22T17:38:05.257395+02:00",
+          "author": "tender_owner",
+          "language": "uk"
+        },
+        {
+          "confidentiality": "public",
+          "documentType": "winningBid",
+          "id": "d2bb48411ecf4d43bf5ec9552f3435b0",
+          "datePublished": "2026-12-22T17:38:05.595619+02:00",
+          "hash": "md5:02febc4190f53c3dabe999828262116c",
+          "title": "565-в.pdf",
+          "format": "application/pdf",
+          "url": "https://public-docs.prozorro.gov.ua/get/af1bff86ffe4484a99b76bd598c7dba0?Signature=dVVRlkgGabG4XQRRrOIIAfmEIh2we3XkD%2FKRohwXe%2F5ZAv0JiJ9WMp2ySJhPZUI%2BbgOfDQsON7l6FPtPnfdtAw%3D%3D&KeyID=52462340",
+          "documentOf": "tender",
+          "dateModified": "2026-12-22T17:38:05.595619+02:00",
+          "author": "tender_owner",
+          "language": "uk"
+        },
+        {
+          "confidentiality": "public",
+          "documentType": "winningBid",
+          "id": "f1e3070129eb46baa2afa82bb26b26fa",
+          "datePublished": "2026-12-22T17:38:06.116124+02:00",
+          "hash": "md5:278ed4d26fdef3ce7e4fc30d7c3b28bb",
+          "title": "ВИписка оновлена адреса.pdf",
+          "format": "application/pdf",
+          "url": "https://public-docs.prozorro.gov.ua/get/f19cf62b820f4a70ab814fc266686642?Signature=O2KYDnW9EW1JWLtVe48DmoHjHqwlMqBzopisShT4njxoXWjrKI08WqJvXK8DjAj6oyguJbvRNEhNW5kMtTJ6Bw%3D%3D&KeyID=52462340",
+          "documentOf": "tender",
+          "dateModified": "2026-12-22T17:38:06.116124+02:00",
+          "author": "tender_owner",
+          "language": "uk"
+        },
+        {
+          "confidentiality": "public",
+          "documentType": "winningBid",
+          "id": "151d0079f23a4bcc905307c334419c8d",
+          "datePublished": "2026-12-22T17:38:06.483142+02:00",
+          "hash": "md5:8863fb6daf04b3b5b6b19979fb9def6c",
+          "title": "Витяг оновлений.pdf",
+          "format": "application/pdf",
+          "url": "https://public-docs.prozorro.gov.ua/get/dae5452068614786aeca15f76ce41f7d?Signature=pECa1g9tWvVGL57FtvuBUyPc3OdWOd2PyiT4pzegGFEr2KWQhLm8lapfejNJUrig2qLX84DURPf5Bu8JnJU6Dg%3D%3D&KeyID=52462340",
+          "documentOf": "tender",
+          "dateModified": "2026-12-22T17:38:06.483142+02:00",
+          "author": "tender_owner",
+          "language": "uk"
+        },
+        {
+          "confidentiality": "public",
+          "documentType": "winningBid",
+          "id": "0946566b768d465995d424143479901a",
+          "datePublished": "2026-12-22T17:38:06.907412+02:00",
+          "hash": "md5:b542c5dd64bbd30de4ec9657ab65b3f9",
+          "title": "Витяг ПДВ.pdf",
+          "format": "application/pdf",
+          "url": "https://public-docs.prozorro.gov.ua/get/489911d0df5e4971b607c3f24bde9841?Signature=4lsw54ia%2Bs0ddB23CM9DLW0A0J9kwlCavfneCfP386o5pu%2B224xaCI8IQLdqfU6yJqnJNwXa6Im%2Fpnn1D7rrBA%3D%3D&KeyID=52462340",
+          "documentOf": "tender",
+          "dateModified": "2026-12-22T17:38:06.907412+02:00",
+          "author": "tender_owner",
+          "language": "uk"
+        },
+        {
+          "confidentiality": "public",
+          "documentType": "winningBid",
+          "id": "4f0924c23c8c4ed5b391e112ab293ca4",
+          "datePublished": "2026-12-22T17:38:07.301872+02:00",
+          "hash": "md5:0184802f59dfdc38e8c7787ec9f0a305",
+          "title": "намір.pdf",
+          "format": "application/pdf",
+          "url": "https://public-docs.prozorro.gov.ua/get/670abdd24c09455da6df2c6f5cdde1bd?Signature=zRsM6KQhFDRl50XusOHGJjKCMDLx71JbjKNIczRP3mbSTFCgVql%2FyQ%2Fe54F%2BU0t%2F3JsdBZESy6m6ln70iJjDBA%3D%3D&KeyID=52462340",
+          "documentOf": "tender",
+          "dateModified": "2026-12-22T17:38:07.301872+02:00",
+          "author": "tender_owner",
+          "language": "uk"
+        },
+        {
+          "confidentiality": "public",
+          "documentType": "winningBid",
+          "id": "4f12d870b40944c28b69e01ce3704ca6",
+          "datePublished": "2026-12-22T17:38:07.650632+02:00",
+          "hash": "md5:245ad48d8beb21749bb79c7582705bc2",
+          "title": "Обгрунтування.pdf",
+          "format": "application/pdf",
+          "url": "https://public-docs.prozorro.gov.ua/get/370dfedac6be4790add106449c02f1b9?Signature=YdKV9Yb6c7nbLQR%2F0nYz5i0f%2B%2FIjej9PENtE8tQKKQYroq%2BMVlstxSFeydBRQDaPTOoLgMEZlBd5jz7cdB4CAA%3D%3D&KeyID=52462340",
+          "documentOf": "tender",
+          "dateModified": "2026-12-22T17:38:07.650632+02:00",
+          "author": "tender_owner",
+          "language": "uk"
+        },
+        {
+          "confidentiality": "public",
+          "documentType": "winningBid",
+          "id": "07c929c2733142b9a8a356a1eb2b8031",
+          "datePublished": "2026-12-22T17:38:07.995288+02:00",
+          "hash": "md5:e13fb82874fa0fa4794d6f85c61fa2bf",
+          "title": "паспорт директор  С. В. Руснак.pdf",
+          "format": "application/pdf",
+          "url": "https://public-docs.prozorro.gov.ua/get/04f39a2fe6164c3bb279169dda08c933?Signature=zVOCqnY5CKt82xOs1jh6GRFs%2Fx1bH%2B9oAHqUoKlh2iDIIOlXzzUSeFqrIdM4jxztQm%2FgnPxqYp%2FArTCrGBEoCg%3D%3D&KeyID=52462340",
+          "documentOf": "tender",
+          "dateModified": "2026-12-22T17:38:07.995288+02:00",
+          "author": "tender_owner",
+          "language": "uk"
+        },
+        {
+          "confidentiality": "public",
+          "documentType": "winningBid",
+          "id": "a72104e2765149e992c73c0fb74fd4e3",
+          "datePublished": "2026-12-22T17:38:08.481375+02:00",
+          "hash": "md5:44ab64e6b5e931e57f1b164b8123036f",
+          "title": "Рішення єдиного учасника № 24-05.pdf",
+          "format": "application/pdf",
+          "url": "https://public-docs.prozorro.gov.ua/get/5482ff14550d4158b767f9922ddbb14d?Signature=pMnhbSHFBL1R9%2FO8kLldNz6o4DBeY2Xntytfr%2FJMfI6aAIdB8fOvCTUnuf7lxsx3tvVlqzNEit9UG%2FCfyYKIDQ%3D%3D&KeyID=52462340",
+          "documentOf": "tender",
+          "dateModified": "2026-12-22T17:38:08.481375+02:00",
+          "author": "tender_owner",
+          "language": "uk"
+        },
+        {
+          "confidentiality": "public",
+          "documentType": "winningBid",
+          "id": "9452fe51d5df440eb2173a12dbae609b",
+          "datePublished": "2026-12-22T17:38:08.828880+02:00",
+          "hash": "md5:56e9848b1c91b323bd0a2ba47a49a7ae",
+          "title": "Рішення засновника№1.pdf",
+          "format": "application/pdf",
+          "url": "https://public-docs.prozorro.gov.ua/get/e6ea797c4cc140638764a1c24d23d968?Signature=UdNaH%2F5NcXa2RXDvddHo34X0FlK3fNfzIGUPcCCOhmCCV9Im6INosiMgCGoB0dBPQxuVBvKj0eklGZ4XZf6vDA%3D%3D&KeyID=52462340",
+          "documentOf": "tender",
+          "dateModified": "2026-12-22T17:38:08.828880+02:00",
+          "author": "tender_owner",
+          "language": "uk"
+        },
+        {
+          "confidentiality": "public",
+          "documentType": "winningBid",
+          "id": "3ed4ec2212514f5e8af8158f270d75e1",
+          "datePublished": "2026-12-22T17:38:09.316839+02:00",
+          "hash": "md5:648979d8adc1e5d29d18a2b55df7ae40",
+          "title": "Статут.pdf",
+          "format": "application/pdf",
+          "url": "https://public-docs.prozorro.gov.ua/get/f601d2e5069244189a725456ff54c3e8?Signature=d9w4jrFVaFblUIwjIXx1Ve9NV95VsWyVS3QGwohbbo%2FoynhnP6d3IEBhJBxAywOz4f4AoCRDKfacMl8%2F7p5oBA%3D%3D&KeyID=52462340",
+          "documentOf": "tender",
+          "dateModified": "2026-12-22T17:38:09.316839+02:00",
+          "author": "tender_owner",
+          "language": "uk"
+        },
+        {
+          "confidentiality": "public",
+          "documentType": "winningBid",
+          "id": "12ecdb9bc2ba4649a592870df893d8c6",
+          "datePublished": "2026-12-22T17:38:09.787151+02:00",
+          "hash": "md5:1dbd2cadcf407f32535d4aafe1b4cdfc",
+          "title": "06_Пропозиція_та_підтвердження_п47.pdf",
+          "format": "application/pdf",
+          "url": "https://public-docs.prozorro.gov.ua/get/935f48d73a054727bf85b4740809c242?Signature=iuIE5OFlNjl5q%2Bpf2fzrD3joG9HIb9HEBuWz1ef643tc%2F7WcqR39yQ7rICXGb0jWC9Y2a6eGDBqznfl%2B%2BofhBg%3D%3D&KeyID=52462340",
+          "documentOf": "tender",
+          "dateModified": "2026-12-22T17:38:09.787151+02:00",
+          "author": "tender_owner",
+          "language": "uk"
+        },
+        {
+          "confidentiality": "public",
+          "documentType": "notice",
+          "id": "89efd3c1f0ef40118ad50feb9ce303c5",
+          "datePublished": "2026-12-22T17:38:16.868392+02:00",
+          "hash": "md5:aa6adbc6f476c1e7d790e94da7c5b052",
+          "title": "sign.p7s",
+          "format": "application/pkcs7-signature",
+          "url": "https://public-docs.prozorro.gov.ua/get/3feec49dff374bfe8b56a3e2688b144c?Signature=cKvDhCsSOkfRxLgQ7Wd4EvH6OuPmRs3MZ4y436wwxUu4%2BZ7t%2BUpSE1jOltQKJuqVPTOkEfL7XiULkt364cHKAQ%3D%3D&KeyID=52462340",
+          "documentOf": "tender",
+          "dateModified": "2026-12-22T17:38:16.868392+02:00",
+          "author": "tender_owner",
+          "language": "uk"
+        }
+      ],
+      "qualified": true,
+      "title": "Визнаний переможцем",
+      "description": "ВИРІШИЛА: 1. Прийняти рішення про намір укласти договір про закупівлю з ТОВ «БК Будкомплект Дизайн», код ЄДРПОУ 45199298, 53211, Україна, Дніпропетровська область, Нікопольський р-н, місто Нікополь, вулиця Сірка Івана, буд. 26, кімната 2-21 bkbudkomplektdizayn@ukr.net  2. Затвердити узгоджену ціну: 492 446,20 грн. (чотириста дев’яносто дві тисячі чотириста сорок шість грн 20 коп.)  у т.ч. ПДВ – 82 074,37 грн.  3. Протягом одного дня оприлюднити повідомлення про намір укласти договір (додаток 1) разом з обґрунтуванням та підтвердними документами. 4. Укласти договір не раніше ніж через 5 днів і не пізніше ніж через 35 днів з дня оприлюднення повідомлення.",
+      "value": {
+        "amount": 410371.83,
+        "valueAddedTaxIncluded": false,
+        "currency": "UAH"
+      },
+      "complaintPeriod": {
+        "startDate": "2026-12-22T17:38:17.832889+02:00",
+        "endDate": "2026-12-28T00:00:00+02:00"
+      }
+    }
+  ],
+  "contracts": [
+    {
+      "id": "389a14d5ec834e23b0e8292987d91f0d",
+      "status": "pending",
+      "awardID": "04ed805240f94b508eed5bcd0e28e656",
+      "date": "2026-12-22T17:38:17.832889+02:00",
+      "contractID": "UA-2026-12-22-023234-a-a1",
+      "title": "Усунення аварій в житловому фонді (поточний ремонт покрівлі  у житловому будинку, розташованому за адресою: м. Дніпро, вул. Магдебурзького права, буд.1)",
+      "value": {
+        "amount": 410371.83,
+        "valueAddedTaxIncluded": false,
+        "currency": "UAH",
+        "amountNet": 410371.83
+      }
+    }
+  ],
+  "id": "fa8942dbb8794d03a01171d7e363b089"
+}

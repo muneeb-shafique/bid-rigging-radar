@@ -1,0 +1,227 @@
+{
+  "description": "",
+  "date": "2026-12-22T16:50:46.397709+02:00",
+  "dateModified": "2026-12-22T16:50:46.397709+02:00",
+  "dateCreated": "2026-12-22T16:49:39.564597+02:00",
+  "tenderID": "UA-2026-12-22-021942-a",
+  "documents": [
+    {
+      "confidentiality": "public",
+      "description": "SHA1:03e64392a9046a72bff7cdcfc98eacda83a1295b;SHA2-384:0918cdf0d0b2410608f110d07905bad65409807eb9cb1f618a15db955c42af1325ac8307231710ccd4fd6c92b4a48bce;Antivirus: ESET Antivirus",
+      "relatedItem": "ab9857612101438c843939b1dee98249",
+      "id": "13da3f86879345d586b8ec636b823464",
+      "datePublished": "2026-12-22T16:50:07.599100+02:00",
+      "hash": "md5:78d7a136d5612a7f18c5bded193e63c2",
+      "title": "КБВ ФОП Русін.pdf",
+      "format": "application/pdf",
+      "url": "https://public-docs.prozorro.gov.ua/get/b316112c76644a589198c0b6879910bc?Signature=aJoJAr0yELLp54b22diP9NVPyUGfDWo0KUEoe3XYkHKvo6o7LrRcJbJEVONxIiAUoiPMLcPeM0uFrcIIwoHxBg%3D%3D&KeyID=52462340",
+      "documentOf": "tender",
+      "dateModified": "2026-12-22T16:50:07.599100+02:00",
+      "author": "tender_owner",
+      "language": "uk"
+    },
+    {
+      "confidentiality": "public",
+      "documentType": "notice",
+      "description": "SHA1:6de9a445b7e71f4879133ccef66dbad44edf2b30;SHA2-384:35b7cbb73470cbea9d71eb1621c22db8a114792d969a34d599cc304bda6ebef573238f3d2d9fd3822b3549af4aef96fb;Antivirus: ESET Antivirus",
+      "id": "1b885083563542938ce2e4418abc913d",
+      "datePublished": "2026-12-22T16:50:39.411917+02:00",
+      "hash": "md5:2dfbff0476fc457cdb770c7cd2e26240",
+      "title": "sign.p7s",
+      "format": "application/pkcs7-signature",
+      "url": "https://public-docs.prozorro.gov.ua/get/323b655278fb474aac665f8222f4ea55?Signature=FrP8axYIemYott74teDK7PbHWSuCNvPo2rHdItcRl0aOQj0uPvhO8iLiXu7gYvZGWWQA%2BXrur96mjaDvRuKQAQ%3D%3D&KeyID=52462340",
+      "documentOf": "tender",
+      "dateModified": "2026-12-22T16:50:39.657642+02:00",
+      "author": "tender_owner",
+      "language": "uk"
+    }
+  ],
+  "status": "complete",
+  "owner": "prom.ua",
+  "title": "«Електромонтажні роботи» (код 45310000-3 за ДК 021:2015) (Монтаж та пусконалагодження системи резервного живлення на базі гібридного трифазного інвертора Deye SUN-15K-SG05LP3-EU-SM2 та акумуляторних батарей Deye SE-F16-A)",
+  "mainProcurementCategory": "services",
+  "procurementMethod": "limited",
+  "plans": [
+    {
+      "id": "81d8ee3085cb4389b465844e0a7514a7"
+    }
+  ],
+  "contractChangeRationaleTypes": {
+    "durationExtension": {
+      "description_en": "Extension of the period of the procurement contract duration and the term of obligations fulfilment regarding the transfer of goods, implementation of works and provision of services in case of documented objective circumstances that led to such extension, including circumstances of force majeure, delays in funding of procuring entitys expenditures, provided that such changes will not increase the sum of money specified in the procurement contract",
+      "title_en": "Clause 4, Part 5, Article 41",
+      "description_uk": "Продовження строку дії договору про закупівлю та строку виконання зобов’язань щодо передачі товару, виконання робіт, надання послуг у разі виникнення документально підтверджених об’єктивних обставин, що спричинили таке продовження, у тому числі обставин непереборної сили, затримки фінансування витрат замовника, за умови що такі зміни не призведуть до збільшення суми, визначеної в договорі про закупівлю",
+      "title_uk": "Пункт 4 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "fiscalYearExtension": {
+      "description_en": "Еffect of the procurement contract may be extended for a period sufficient for conduction of the procurement procedure/simplified procurement at the beginning of the next year in volume that does not exceed 20% of the sum specified in the initial procurement contract concluded in the previous year, if expenditures for achieving this goal are approved in the prescribed manner",
+      "title_en": "Part 6 of Article 41",
+      "description_uk": "Дія договору про закупівлю може бути продовжена на строк, достатній для проведення процедури закупівлі/спрощеної закупівлі на початку наступного року в обсязі, що не перевищує 20 відсотків суми, визначеної в початковому договорі про закупівлю, укладеному в попередньому році, якщо видатки на досягнення цієї цілі затверджено в установленому порядку",
+      "title_uk": "Частина 6 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "priceClarification": {
+      "description_en": "Drawing up a contract price, specified in accordance with the approved project documentation for the purchase contract, specified in paragraph three of part one of this article",
+      "title_en": "Clause 2, Part 7, Article 41",
+      "description_uk": "Складання договірної ціни, уточненої відповідно до затвердженої проектної документації до договору про закупівлю, зазначеного в абзаці третьому частини першої цієї статті",
+      "title_uk": "Пункт 2 частини 7 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "itemPriceVariation": {
+      "description_en": "An increase in the price per unit of goods by up to 10 percent in proportion to the increase in the market price of such goods in the event of fluctuations in the market price of such goods, provided that such a change does not lead to an increase in the amount specified in the procurement contract; - no more than once every 90 days from the date of signing the procurement contract/making changes to such a contract regarding an increase in the price per unit of goods. The restriction on the timing of changes in the price per unit of goods does not apply in cases of changes in the terms of the contract for the procurement of gasoline and diesel fuel, natural gas, and electricity",
+      "title_en": "Clause 2, Part 5, Article 41",
+      "description_uk": "Збільшення ціни за одиницю товару до 10 відсотків пропорційно збільшенню ціни такого товару на ринку у разі коливання ціни такого товару на ринку за умови, що така зміна не призведе до збільшення суми, визначеної в договорі про закупівлю, - не частіше ніж один раз на 90 днів з моменту підписання договору про закупівлю/внесення змін до такого договору щодо збільшення ціни за одиницю товару. Обмеження щодо строків зміни ціни за одиницю товару не застосовується у випадках зміни умов договору про закупівлю бензину та дизельного пального, природного газу та електричної енергії",
+      "title_uk": "Пункт 2 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "priceReduction": {
+      "description_en": "Аpproval of price changes in the procurement contract in the direction of reduction (without changing the quantity (volume) and quality of goods, works and services), including in case of fluctuations in the price of goods on the market",
+      "title_en": "Clause 5, Part 5, Article 41",
+      "description_uk": "Погодження зміни ціни в договорі про закупівлю в бік зменшення (без зміни кількості (обсягу) та якості товарів, робіт і послуг), у тому числі у разі коливання ціни товару на ринку",
+      "title_uk": "Пункт 5 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "qualityImprovement": {
+      "description_en": "Іmprovement of the item's quality, provided that such improvement will not increase the sum of money specified in the procurement contract",
+      "title_en": "Clause 3, Part 5, Article 41",
+      "description_uk": "Покращення якості предмета закупівлі, за умови що таке покращення не призведе до збільшення суми, визначеної в договорі про закупівлю",
+      "title_uk": "Пункт 3 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "taxRate": {
+      "description_en": "Changes in the price in the purchase contract due to changes in tax and duty rates and/or changes in the conditions for granting tax benefits - in proportion to the change in such rates and/or tax benefits",
+      "title_en": "Clause 6, Part 5, Article 41",
+      "description_uk": "Зміни ціни в договорі про закупівлю у зв’язку зі зміною ставок податків і зборів та/або зміною умов щодо надання пільг з оподаткування - пропорційно до зміни таких ставок та/або пільг з оподаткування",
+      "title_uk": "Пункт 6 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "thirdParty": {
+      "description_en": "Changes in the consumer price index established in accordance with the legislation by state statistics bodies, changes in foreign currency exchange rates, changes in stock market quotes or Platts, ARGUS indicators of regulated prices (tariffs) and standards applied in the procurement contract, if the procurement contract establishes the procedure for changing the price",
+      "title_en": "Clause 7, Part 5, Article 41",
+      "description_uk": "Зміни встановленого згідно із законодавством органами державної статистики індексу споживчих цін, зміни курсу іноземної валюти, зміни біржових котирувань або показників Platts, ARGUS регульованих цін (тарифів) і нормативів, що застосовуються в договорі про закупівлю, у разі встановлення в договорі про закупівлю порядку зміни ціни",
+      "title_uk": "Пункт 7 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "volumeCuts": {
+      "description_en": "Reduction of the procurement's volume, particularly taking into account the actual expenditures of the procuring entity",
+      "title_en": "Clause 1, Part 5, Article 41",
+      "description_uk": "Зменшення обсягів закупівлі, зокрема з урахуванням фактичного обсягу видатків замовника",
+      "title_uk": "Пункт 1 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    }
+  },
+  "items": [
+    {
+      "id": "4deb6579207d41c1acaa51a4de04a06a",
+      "description": "Монтаж та пусконалагодження системи резервного живлення на базі гібридного трифазного інвертора Deye SUN-15K-SG05LP3-EU-SM2 та акумуляторних батарей Deye SE-F16-A",
+      "unit": {
+        "name": "послуга",
+        "code": "E48"
+      },
+      "quantity": 1.0,
+      "classification": {
+        "description": "Електромонтажні роботи",
+        "scheme": "ДК021",
+        "id": "45310000-3"
+      },
+      "deliveryDate": {
+        "endDate": "2026-12-25T00:00:00+02:00"
+      },
+      "deliveryAddress": {
+        "streetAddress": "Петра Нестерова, буд. 4",
+        "locality": "Київ",
+        "region": "м. Київ",
+        "postalCode": "03057",
+        "countryName": "Україна"
+      }
+    }
+  ],
+  "procurementMethodType": "reporting",
+  "procuringEntity": {
+    "name": "Державне підприємство \"Голос України\"",
+    "identifier": {
+      "scheme": "UA-EDR",
+      "id": "13670848",
+      "legalName": "Державне підприємство \"Голос України\"",
+      "uri": "https://www.golos.com.ua/"
+    },
+    "address": {
+      "streetAddress": "вул. Петра Нестерова, буд. 4",
+      "locality": "м. Київ",
+      "region": "м. Київ",
+      "postalCode": "03057",
+      "countryName": "Україна"
+    },
+    "contactPoint": {
+      "name": "Ольга Віцюк",
+      "email": "13670848ukr@ukr.net",
+      "telephone": "+380444566022",
+      "url": "https://www.golos.com.ua/"
+    },
+    "kind": "general"
+  },
+  "value": {
+    "amount": 47896.64,
+    "currency": "UAH",
+    "valueAddedTaxIncluded": false
+  },
+  "awards": [
+    {
+      "id": "6b95b636558b4c1dbac5f5bc5e0e9827",
+      "status": "active",
+      "date": "2026-12-22T16:50:40.593459+02:00",
+      "qualified": true,
+      "suppliers": [
+        {
+          "name": "РУСІН ОЛЕКСАНДР СЕРГІЙОВИЧ",
+          "identifier": {
+            "scheme": "UA-EDR",
+            "id": "3222219578",
+            "legalName": "РУСІН ОЛЕКСАНДР СЕРГІЙОВИЧ"
+          },
+          "address": {
+            "streetAddress": "вул.Козицького Пилипа будинок 5 квартира 19",
+            "locality": "м. Київ",
+            "region": "м. Київ",
+            "postalCode": "03087",
+            "countryName": "Україна"
+          },
+          "scale": "sme"
+        }
+      ],
+      "value": {
+        "amount": 47896.64,
+        "currency": "UAH",
+        "valueAddedTaxIncluded": false
+      }
+    }
+  ],
+  "contracts": [
+    {
+      "id": "4c71b2aabce44e8898fdd3efe131f87a",
+      "status": "active",
+      "awardID": "6b95b636558b4c1dbac5f5bc5e0e9827",
+      "date": "2026-12-22T16:50:46.397709+02:00",
+      "contractID": "UA-2026-12-22-021942-a-a1",
+      "title": "«Електромонтажні роботи» (код 45310000-3 за ДК 021:2015) (Монтаж та пусконалагодження системи резервного живлення на базі гібридного трифазного інвертора Deye SUN-15K-SG05LP3-EU-SM2 та акумуляторних батарей Deye SE-F16-A)",
+      "description": "",
+      "value": {
+        "amount": 47896.64,
+        "currency": "UAH",
+        "valueAddedTaxIncluded": false,
+        "amountNet": 47896.64
+      }
+    }
+  ],
+  "id": "ab9857612101438c843939b1dee98249"
+}

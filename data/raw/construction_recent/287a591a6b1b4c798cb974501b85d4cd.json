@@ -1,0 +1,227 @@
+{
+  "description": "",
+  "date": "2026-12-22T16:53:45.718670+02:00",
+  "dateModified": "2026-12-22T16:53:45.718670+02:00",
+  "dateCreated": "2026-12-22T16:53:05.312309+02:00",
+  "tenderID": "UA-2026-12-22-022074-a",
+  "documents": [
+    {
+      "confidentiality": "public",
+      "description": "SHA1:d7be0c4a70955514eed8b09c69cb5f1df1397e48;SHA2-384:e449d752a486aacd66be53469f82bb93b4fbd0bfb3b2a1c178a7710f6f9599498ec254b2560211582c0c539a9cc892ef;Antivirus: ESET Antivirus",
+      "relatedItem": "287a591a6b1b4c798cb974501b85d4cd",
+      "id": "c31981d3cbff4dad86e563ffa133b9d8",
+      "datePublished": "2026-12-22T16:53:06.347708+02:00",
+      "hash": "md5:1d3f582e07c43e3662a4625e536164fd",
+      "title": "інформація про бенефеціарного власника Захід торг буд.pdf",
+      "format": "application/pdf",
+      "url": "https://public-docs.prozorro.gov.ua/get/fc8a7e15ded9457d84bfebb09ecf3190?Signature=KHREXJC4HpuHOkog99CUNritgmchJj9qTm1TvbIIm02FQKbVAtlNtGySev%2FuSbS7WK0ZHYPlbJ0LsEj5it0kDw%3D%3D&KeyID=52462340",
+      "documentOf": "tender",
+      "dateModified": "2026-12-22T16:53:06.347708+02:00",
+      "author": "tender_owner",
+      "language": "uk"
+    },
+    {
+      "confidentiality": "public",
+      "documentType": "notice",
+      "description": "SHA1:b85e2a348a7eae34d0a99843858085eba5ed5c41;SHA2-384:3253c46f498f88de3eaacc3cf5e4693fb343a829a0d2a09b722ba86e00a0dd39e7290503dae72036e6208632f95b9f09;Antivirus: ESET Antivirus",
+      "id": "e3ec5fc5a9b04ab5ab80a4996a4dffec",
+      "datePublished": "2026-12-22T16:53:40.986322+02:00",
+      "hash": "md5:49ea4b406b5eb2de47b19ac76c38a253",
+      "title": "sign.p7s",
+      "format": "application/pkcs7-signature",
+      "url": "https://public-docs.prozorro.gov.ua/get/16f8de54b4ee4f41822f0fbbbacf2264?Signature=nhGmCoaqAuwmAuV%2FuHz%2BmEOETxk0srEcpM89l5K5bC0wG5HW6p6gpyugbxGWr3%2FwRNAwCxDzewra1UULyJtpAQ%3D%3D&KeyID=52462340",
+      "documentOf": "tender",
+      "dateModified": "2026-12-22T16:53:41.205497+02:00",
+      "author": "tender_owner",
+      "language": "uk"
+    }
+  ],
+  "status": "complete",
+  "owner": "prom.ua",
+  "title": "послуги з поточного ремонту вимощення комунального закладу «Луцький заклад дошкільної освіти (ясла-садок) № 40 Луцької міської ради» за адресою: м.Луцьк, вул. Липинського, 6",
+  "mainProcurementCategory": "services",
+  "procurementMethod": "limited",
+  "plans": [
+    {
+      "id": "8c9b1c6978bc4e01986911dba0e03774"
+    }
+  ],
+  "contractChangeRationaleTypes": {
+    "durationExtension": {
+      "description_en": "Extension of the period of the procurement contract duration and the term of obligations fulfilment regarding the transfer of goods, implementation of works and provision of services in case of documented objective circumstances that led to such extension, including circumstances of force majeure, delays in funding of procuring entitys expenditures, provided that such changes will not increase the sum of money specified in the procurement contract",
+      "title_en": "Clause 4, Part 5, Article 41",
+      "description_uk": "Продовження строку дії договору про закупівлю та строку виконання зобов’язань щодо передачі товару, виконання робіт, надання послуг у разі виникнення документально підтверджених об’єктивних обставин, що спричинили таке продовження, у тому числі обставин непереборної сили, затримки фінансування витрат замовника, за умови що такі зміни не призведуть до збільшення суми, визначеної в договорі про закупівлю",
+      "title_uk": "Пункт 4 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "fiscalYearExtension": {
+      "description_en": "Еffect of the procurement contract may be extended for a period sufficient for conduction of the procurement procedure/simplified procurement at the beginning of the next year in volume that does not exceed 20% of the sum specified in the initial procurement contract concluded in the previous year, if expenditures for achieving this goal are approved in the prescribed manner",
+      "title_en": "Part 6 of Article 41",
+      "description_uk": "Дія договору про закупівлю може бути продовжена на строк, достатній для проведення процедури закупівлі/спрощеної закупівлі на початку наступного року в обсязі, що не перевищує 20 відсотків суми, визначеної в початковому договорі про закупівлю, укладеному в попередньому році, якщо видатки на досягнення цієї цілі затверджено в установленому порядку",
+      "title_uk": "Частина 6 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "priceClarification": {
+      "description_en": "Drawing up a contract price, specified in accordance with the approved project documentation for the purchase contract, specified in paragraph three of part one of this article",
+      "title_en": "Clause 2, Part 7, Article 41",
+      "description_uk": "Складання договірної ціни, уточненої відповідно до затвердженої проектної документації до договору про закупівлю, зазначеного в абзаці третьому частини першої цієї статті",
+      "title_uk": "Пункт 2 частини 7 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "itemPriceVariation": {
+      "description_en": "An increase in the price per unit of goods by up to 10 percent in proportion to the increase in the market price of such goods in the event of fluctuations in the market price of such goods, provided that such a change does not lead to an increase in the amount specified in the procurement contract; - no more than once every 90 days from the date of signing the procurement contract/making changes to such a contract regarding an increase in the price per unit of goods. The restriction on the timing of changes in the price per unit of goods does not apply in cases of changes in the terms of the contract for the procurement of gasoline and diesel fuel, natural gas, and electricity",
+      "title_en": "Clause 2, Part 5, Article 41",
+      "description_uk": "Збільшення ціни за одиницю товару до 10 відсотків пропорційно збільшенню ціни такого товару на ринку у разі коливання ціни такого товару на ринку за умови, що така зміна не призведе до збільшення суми, визначеної в договорі про закупівлю, - не частіше ніж один раз на 90 днів з моменту підписання договору про закупівлю/внесення змін до такого договору щодо збільшення ціни за одиницю товару. Обмеження щодо строків зміни ціни за одиницю товару не застосовується у випадках зміни умов договору про закупівлю бензину та дизельного пального, природного газу та електричної енергії",
+      "title_uk": "Пункт 2 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "priceReduction": {
+      "description_en": "Аpproval of price changes in the procurement contract in the direction of reduction (without changing the quantity (volume) and quality of goods, works and services), including in case of fluctuations in the price of goods on the market",
+      "title_en": "Clause 5, Part 5, Article 41",
+      "description_uk": "Погодження зміни ціни в договорі про закупівлю в бік зменшення (без зміни кількості (обсягу) та якості товарів, робіт і послуг), у тому числі у разі коливання ціни товару на ринку",
+      "title_uk": "Пункт 5 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "qualityImprovement": {
+      "description_en": "Іmprovement of the item's quality, provided that such improvement will not increase the sum of money specified in the procurement contract",
+      "title_en": "Clause 3, Part 5, Article 41",
+      "description_uk": "Покращення якості предмета закупівлі, за умови що таке покращення не призведе до збільшення суми, визначеної в договорі про закупівлю",
+      "title_uk": "Пункт 3 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "taxRate": {
+      "description_en": "Changes in the price in the purchase contract due to changes in tax and duty rates and/or changes in the conditions for granting tax benefits - in proportion to the change in such rates and/or tax benefits",
+      "title_en": "Clause 6, Part 5, Article 41",
+      "description_uk": "Зміни ціни в договорі про закупівлю у зв’язку зі зміною ставок податків і зборів та/або зміною умов щодо надання пільг з оподаткування - пропорційно до зміни таких ставок та/або пільг з оподаткування",
+      "title_uk": "Пункт 6 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "thirdParty": {
+      "description_en": "Changes in the consumer price index established in accordance with the legislation by state statistics bodies, changes in foreign currency exchange rates, changes in stock market quotes or Platts, ARGUS indicators of regulated prices (tariffs) and standards applied in the procurement contract, if the procurement contract establishes the procedure for changing the price",
+      "title_en": "Clause 7, Part 5, Article 41",
+      "description_uk": "Зміни встановленого згідно із законодавством органами державної статистики індексу споживчих цін, зміни курсу іноземної валюти, зміни біржових котирувань або показників Platts, ARGUS регульованих цін (тарифів) і нормативів, що застосовуються в договорі про закупівлю, у разі встановлення в договорі про закупівлю порядку зміни ціни",
+      "title_uk": "Пункт 7 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "volumeCuts": {
+      "description_en": "Reduction of the procurement's volume, particularly taking into account the actual expenditures of the procuring entity",
+      "title_en": "Clause 1, Part 5, Article 41",
+      "description_uk": "Зменшення обсягів закупівлі, зокрема з урахуванням фактичного обсягу видатків замовника",
+      "title_uk": "Пункт 1 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    }
+  },
+  "items": [
+    {
+      "id": "6abbd60e13434c5c91ab5489e97e03a4",
+      "description": "послуги з поточного ремонту вимощення комунального закладу «Луцький заклад дошкільної освіти (ясла-садок) № 40 Луцької міської ради» за адресою: м.Луцьк, вул. Липинського, 6",
+      "unit": {
+        "name": "послуга",
+        "code": "E48"
+      },
+      "quantity": 1.0,
+      "classification": {
+        "description": "Покрівельні роботи та інші спеціалізовані будівельні роботи",
+        "scheme": "ДК021",
+        "id": "45260000-7"
+      },
+      "deliveryDate": {
+        "endDate": "2026-12-31T00:00:00+02:00"
+      },
+      "deliveryAddress": {
+        "streetAddress": "вул. Липинського, 6",
+        "locality": "Луцьк",
+        "region": "Волинська область",
+        "postalCode": "43000",
+        "countryName": "Україна"
+      }
+    }
+  ],
+  "procurementMethodType": "reporting",
+  "procuringEntity": {
+    "name": "Департамент освіти Луцької міської ради",
+    "identifier": {
+      "scheme": "UA-EDR",
+      "id": "44186267",
+      "legalName": "Департамент освіти Луцької міської ради",
+      "uri": "http://lutsk.osv.org.ua/"
+    },
+    "address": {
+      "streetAddress": "вул. Шевченка, буд. 1",
+      "locality": "м. Луцьк",
+      "region": "Волинська область",
+      "postalCode": "43025",
+      "countryName": "Україна"
+    },
+    "contactPoint": {
+      "name": "Катерина Рибка",
+      "email": "departamentzvit2022@gmail.com",
+      "telephone": "+380332783557",
+      "url": "http://lutsk.osv.org.ua/"
+    },
+    "kind": "authority"
+  },
+  "value": {
+    "amount": 194856.62,
+    "currency": "UAH",
+    "valueAddedTaxIncluded": true
+  },
+  "awards": [
+    {
+      "id": "671b28f51c454e51b03bf33baab093ca",
+      "status": "active",
+      "date": "2026-12-22T16:53:41.918434+02:00",
+      "qualified": true,
+      "suppliers": [
+        {
+          "name": "ПРИВАТНЕ ПІДПРИЄМСТВО \"ЗАХІД-ТОРГ-БУД\"",
+          "identifier": {
+            "scheme": "UA-EDR",
+            "id": "36279786",
+            "legalName": "ПРИВАТНЕ ПІДПРИЄМСТВО \"ЗАХІД-ТОРГ-БУД\""
+          },
+          "address": {
+            "streetAddress": "Луцький р-н селище міського типу Рокині ВУЛИЦЯ ЛЕСІ УКРАЇНКИ будинок 1 квартира 25",
+            "locality": "",
+            "region": "Волинська область",
+            "postalCode": "45626",
+            "countryName": "Україна"
+          },
+          "scale": "sme"
+        }
+      ],
+      "value": {
+        "amount": 194856.62,
+        "currency": "UAH",
+        "valueAddedTaxIncluded": true
+      }
+    }
+  ],
+  "contracts": [
+    {
+      "id": "5cdf9eb4e5e149629ae78f985181d256",
+      "status": "active",
+      "awardID": "671b28f51c454e51b03bf33baab093ca",
+      "date": "2026-12-22T16:53:45.718670+02:00",
+      "contractID": "UA-2026-12-22-022074-a-a1",
+      "title": "послуги з поточного ремонту вимощення комунального закладу «Луцький заклад дошкільної освіти (ясла-садок) № 40 Луцької міської ради» за адресою: м.Луцьк, вул. Липинського, 6",
+      "description": "",
+      "value": {
+        "amount": 194856.62,
+        "currency": "UAH",
+        "valueAddedTaxIncluded": true,
+        "amountNet": 162380.52
+      }
+    }
+  ],
+  "id": "287a591a6b1b4c798cb974501b85d4cd"
+}

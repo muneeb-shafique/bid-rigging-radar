@@ -1,0 +1,254 @@
+{
+  "date": "2026-12-22T16:27:29.101103+02:00",
+  "dateModified": "2026-12-22T16:27:29.101103+02:00",
+  "dateCreated": "2026-12-22T15:38:57.913226+02:00",
+  "tenderID": "UA-2026-12-22-018284-a",
+  "status": "complete",
+  "owner": "netcast.com.ua",
+  "title": "Капітальний ремонт приміщень харчоблоку Ізяславської початкової №7 Ізяславської міської ради за адресою:вул.Миколи Микитюка,буд.106 Ї,м.Ізяслав,Шепетівський район,Хмельницька область",
+  "mainProcurementCategory": "works",
+  "procurementMethod": "limited",
+  "plans": [
+    {
+      "id": "04825d89dab145529d5c79c636d9ecc3"
+    }
+  ],
+  "contractChangeRationaleTypes": {
+    "durationExtension": {
+      "description_en": "Extension of the period of the procurement contract duration and the term of obligations fulfilment regarding the transfer of goods, implementation of works and provision of services in case of documented objective circumstances that led to such extension, including circumstances of force majeure, delays in funding of procuring entitys expenditures, provided that such changes will not increase the sum of money specified in the procurement contract",
+      "title_en": "Clause 4, Part 5, Article 41",
+      "description_uk": "Продовження строку дії договору про закупівлю та строку виконання зобов’язань щодо передачі товару, виконання робіт, надання послуг у разі виникнення документально підтверджених об’єктивних обставин, що спричинили таке продовження, у тому числі обставин непереборної сили, затримки фінансування витрат замовника, за умови що такі зміни не призведуть до збільшення суми, визначеної в договорі про закупівлю",
+      "title_uk": "Пункт 4 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "fiscalYearExtension": {
+      "description_en": "Еffect of the procurement contract may be extended for a period sufficient for conduction of the procurement procedure/simplified procurement at the beginning of the next year in volume that does not exceed 20% of the sum specified in the initial procurement contract concluded in the previous year, if expenditures for achieving this goal are approved in the prescribed manner",
+      "title_en": "Part 6 of Article 41",
+      "description_uk": "Дія договору про закупівлю може бути продовжена на строк, достатній для проведення процедури закупівлі/спрощеної закупівлі на початку наступного року в обсязі, що не перевищує 20 відсотків суми, визначеної в початковому договорі про закупівлю, укладеному в попередньому році, якщо видатки на досягнення цієї цілі затверджено в установленому порядку",
+      "title_uk": "Частина 6 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "priceClarification": {
+      "description_en": "Drawing up a contract price, specified in accordance with the approved project documentation for the purchase contract, specified in paragraph three of part one of this article",
+      "title_en": "Clause 2, Part 7, Article 41",
+      "description_uk": "Складання договірної ціни, уточненої відповідно до затвердженої проектної документації до договору про закупівлю, зазначеного в абзаці третьому частини першої цієї статті",
+      "title_uk": "Пункт 2 частини 7 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "itemPriceVariation": {
+      "description_en": "An increase in the price per unit of goods by up to 10 percent in proportion to the increase in the market price of such goods in the event of fluctuations in the market price of such goods, provided that such a change does not lead to an increase in the amount specified in the procurement contract; - no more than once every 90 days from the date of signing the procurement contract/making changes to such a contract regarding an increase in the price per unit of goods. The restriction on the timing of changes in the price per unit of goods does not apply in cases of changes in the terms of the contract for the procurement of gasoline and diesel fuel, natural gas, and electricity",
+      "title_en": "Clause 2, Part 5, Article 41",
+      "description_uk": "Збільшення ціни за одиницю товару до 10 відсотків пропорційно збільшенню ціни такого товару на ринку у разі коливання ціни такого товару на ринку за умови, що така зміна не призведе до збільшення суми, визначеної в договорі про закупівлю, - не частіше ніж один раз на 90 днів з моменту підписання договору про закупівлю/внесення змін до такого договору щодо збільшення ціни за одиницю товару. Обмеження щодо строків зміни ціни за одиницю товару не застосовується у випадках зміни умов договору про закупівлю бензину та дизельного пального, природного газу та електричної енергії",
+      "title_uk": "Пункт 2 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "priceReduction": {
+      "description_en": "Аpproval of price changes in the procurement contract in the direction of reduction (without changing the quantity (volume) and quality of goods, works and services), including in case of fluctuations in the price of goods on the market",
+      "title_en": "Clause 5, Part 5, Article 41",
+      "description_uk": "Погодження зміни ціни в договорі про закупівлю в бік зменшення (без зміни кількості (обсягу) та якості товарів, робіт і послуг), у тому числі у разі коливання ціни товару на ринку",
+      "title_uk": "Пункт 5 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "qualityImprovement": {
+      "description_en": "Іmprovement of the item's quality, provided that such improvement will not increase the sum of money specified in the procurement contract",
+      "title_en": "Clause 3, Part 5, Article 41",
+      "description_uk": "Покращення якості предмета закупівлі, за умови що таке покращення не призведе до збільшення суми, визначеної в договорі про закупівлю",
+      "title_uk": "Пункт 3 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "taxRate": {
+      "description_en": "Changes in the price in the purchase contract due to changes in tax and duty rates and/or changes in the conditions for granting tax benefits - in proportion to the change in such rates and/or tax benefits",
+      "title_en": "Clause 6, Part 5, Article 41",
+      "description_uk": "Зміни ціни в договорі про закупівлю у зв’язку зі зміною ставок податків і зборів та/або зміною умов щодо надання пільг з оподаткування - пропорційно до зміни таких ставок та/або пільг з оподаткування",
+      "title_uk": "Пункт 6 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "thirdParty": {
+      "description_en": "Changes in the consumer price index established in accordance with the legislation by state statistics bodies, changes in foreign currency exchange rates, changes in stock market quotes or Platts, ARGUS indicators of regulated prices (tariffs) and standards applied in the procurement contract, if the procurement contract establishes the procedure for changing the price",
+      "title_en": "Clause 7, Part 5, Article 41",
+      "description_uk": "Зміни встановленого згідно із законодавством органами державної статистики індексу споживчих цін, зміни курсу іноземної валюти, зміни біржових котирувань або показників Platts, ARGUS регульованих цін (тарифів) і нормативів, що застосовуються в договорі про закупівлю, у разі встановлення в договорі про закупівлю порядку зміни ціни",
+      "title_uk": "Пункт 7 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "volumeCuts": {
+      "description_en": "Reduction of the procurement's volume, particularly taking into account the actual expenditures of the procuring entity",
+      "title_en": "Clause 1, Part 5, Article 41",
+      "description_uk": "Зменшення обсягів закупівлі, зокрема з урахуванням фактичного обсягу видатків замовника",
+      "title_uk": "Пункт 1 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    }
+  },
+  "milestones": [
+    {
+      "id": "2160a3fb02014bb993247a42aea19760",
+      "title": "executionOfWorks",
+      "description": "Замовник здійснює платежі за виконані роботи на підставі підписаних актів приймання виконаних будівельних робіт (ПФ № КБ-2в), інших актів та довідки про вартість виконаних будівельних робіт та витрати (ПФ № КБ-3) протягом 10 робочих днів після надходження коштів з бюджету на реєстраційний рахунок Замовника.",
+      "type": "financing",
+      "code": "postpayment",
+      "percentage": 100.0,
+      "duration": {
+        "days": 10,
+        "type": "working"
+      },
+      "sequenceNumber": 1
+    }
+  ],
+  "items": [
+    {
+      "id": "75611cb6468aeebc91c687dd81049bda",
+      "description": "Капітальний ремонт приміщень харчоблоку Ізяславської початкової №7 Ізяславської міської ради за адресою:вул.Миколи Микитюка,буд.106 Ї,м.Ізяслав,Шепетівський район,Хмельницька область",
+      "unit": {
+        "name": "робота",
+        "value": {
+          "amount": 705383.0,
+          "currency": "UAH",
+          "valueAddedTaxIncluded": false
+        },
+        "code": "E51"
+      },
+      "quantity": 1.0,
+      "classification": {
+        "description": "Капітальний ремонт і реставрація",
+        "scheme": "ДК021",
+        "id": "45453000-7"
+      },
+      "deliveryDate": {
+        "startDate": "2026-12-22T15:43:57+02:00",
+        "endDate": "2026-12-31T15:43:57+02:00"
+      },
+      "deliveryAddress": {
+        "streetAddress": "вул.Миколи Микитюка 106,Ї",
+        "locality": "м.Ізяслав",
+        "region": "Хмельницька область",
+        "postalCode": "30300",
+        "countryName": "Україна"
+      }
+    }
+  ],
+  "procurementMethodType": "reporting",
+  "procuringEntity": {
+    "name": "Ізяславська початкова школа  №7\"Ізяславської міської ради",
+    "identifier": {
+      "scheme": "UA-EDR",
+      "id": "22766949",
+      "legalName": "Ізяславська початкова школа  №7\"Ізяславської міської ради"
+    },
+    "address": {
+      "streetAddress": "Миколи Микитюка, 106 Ї",
+      "locality": "Ізяслав",
+      "region": "Хмельницька область",
+      "postalCode": "30300",
+      "countryName": "Україна"
+    },
+    "contactPoint": {
+      "name": "Парфенюк Оксана Іванівна",
+      "name_en": "  ",
+      "name_ru": "  ",
+      "email": "mega.iz.nvk7@ukr.net",
+      "telephone": "+380385226534"
+    },
+    "kind": "general"
+  },
+  "value": {
+    "amount": 705383.0,
+    "currency": "UAH",
+    "valueAddedTaxIncluded": false
+  },
+  "documents": [
+    {
+      "confidentiality": "public",
+      "documentType": "biddingDocuments",
+      "title_en": "ПРОТОКОЛЕНЕ РІШЕННЯ.pdf",
+      "title_ru": "ПРОТОКОЛЕНЕ РІШЕННЯ.pdf",
+      "description": "SHA1: 3af0ea8506c291399a0bc0c01dcc135ef48c747a",
+      "hash": "md5:b7658a0b1bb0f5f31d2dc866ad965696",
+      "title": "ПРОТОКОЛЕНЕ РІШЕННЯ.pdf",
+      "format": "application/pdf",
+      "url": "https://public-docs.prozorro.gov.ua/get/3e158f1e3e7a40119a629f24c5dca77f?Signature=nwqtVlwq%2FTPUGpMR5RrB0iG%2BAnNmytiv6NKPYyP%2BZ3zf9kGS8km1xmRPc91HFOTnqRSkXvI9eobu4HVcdp9LCQ%3D%3D&KeyID=52462340",
+      "documentOf": "tender",
+      "language": "uk",
+      "id": "262ebf8533f64ee88ca459b73ed4e9a1",
+      "datePublished": "2026-12-22T15:38:58.972148+02:00",
+      "dateModified": "2026-12-22T15:38:58.972148+02:00",
+      "author": "tender_owner"
+    },
+    {
+      "confidentiality": "public",
+      "documentType": "notice",
+      "title_en": "sign.p7s",
+      "title_ru": "sign.p7s",
+      "description": "SHA1: 20cde7c2ce563f7094dded80d60aa33b91841925",
+      "hash": "md5:67d00dc6e99fa19c8312812d4c4bf993",
+      "title": "sign.p7s",
+      "format": "application/pkcs7-signature",
+      "url": "https://public-docs.prozorro.gov.ua/get/2870dac91e3a4ef5b9f287ac2249848a?Signature=TNXRDDHxRSzaHminQYRBJQ%2BfG3emBDN1RFSmUB121jjupuDDQv03aeI3ttVr%2F%2FB5%2BWMcDHXsHYM8FAeiLLrhCQ%3D%3D&KeyID=52462340",
+      "documentOf": "tender",
+      "language": "uk",
+      "id": "0a8844dcc3434a8d93975d6a14056d77",
+      "datePublished": "2026-12-22T16:25:20.724272+02:00",
+      "dateModified": "2026-12-22T16:25:20.724272+02:00",
+      "author": "tender_owner"
+    }
+  ],
+  "awards": [
+    {
+      "id": "720291bd15dd4f9fa645e526654666e4",
+      "status": "active",
+      "date": "2026-12-22T15:47:54.218841+02:00",
+      "qualified": true,
+      "suppliers": [
+        {
+          "name": "ФОП Кривий Сергій Васильович",
+          "identifier": {
+            "scheme": "UA-EDR",
+            "id": "3175310559"
+          },
+          "address": {
+            "streetAddress": "вулиця Шевченка 68 А",
+            "locality": "селище Білогір'я",
+            "region": "Хмельницька область",
+            "postalCode": "30200",
+            "countryName": "Україна"
+          },
+          "scale": "sme",
+          "contactPoint": {
+            "name": "Кривий Сергій Васильович",
+            "email": "serhiykruvuy@ukr.net",
+            "telephone": "0981326053"
+          }
+        }
+      ],
+      "value": {
+        "amount": 705383.0,
+        "currency": "UAH",
+        "valueAddedTaxIncluded": false
+      }
+    }
+  ],
+  "contracts": [
+    {
+      "id": "3b1ac4d4ce85439a891b4cc11b191d6b",
+      "status": "active",
+      "awardID": "720291bd15dd4f9fa645e526654666e4",
+      "date": "2026-12-22T16:27:29.101103+02:00",
+      "contractID": "UA-2026-12-22-018284-a-a1",
+      "title": "Капітальний ремонт приміщень харчоблоку Ізяславської початкової №7 Ізяславської міської ради за адресою:вул.Миколи Микитюка,буд.106 Ї,м.Ізяслав,Шепетівський район,Хмельницька область",
+      "value": {
+        "amount": 705383.0,
+        "currency": "UAH",
+        "valueAddedTaxIncluded": false,
+        "amountNet": 705383.0
+      }
+    }
+  ],
+  "id": "d84940d3449c4dad9427e1ebfd1ce7da"
+}

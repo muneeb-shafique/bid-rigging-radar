@@ -1,0 +1,401 @@
+{
+  "description": "",
+  "criteria": [
+    {
+      "id": "5e4b3aa0df9b419888e3532f36f0c56a",
+      "description": "Забезпечення тендерної пропозиції/пропозиції не повертається у разі: 1) відкликання тендерної пропозиції/пропозиції учасником після закінчення строку її подання, але до того, як сплив строк, протягом якого тендерні пропозиції вважаються дійсними; 2) непідписання договору про закупівлю учасником, який став переможцем тендеру/спрощеної закупівлі; 3) ненадання переможцем процедури закупівлі (крім переговорної процедури закупівлі) у строк, визначений частиною шостою статті 17 цього Закону, документів, що підтверджують відсутність підстав, установлених статтею 17 цього Закону; 4) ненадання переможцем процедури закупівлі (крім переговорної процедури закупівлі)/спрощеної закупівлі забезпечення виконання договору про закупівлю після отримання повідомлення про намір укласти договір про закупівлю, якщо надання такого забезпечення передбачено тендерною документацією/оголошенням про проведення спрощеної закупівлі",
+      "source": "tenderer",
+      "relatesTo": "lot",
+      "relatedItem": "eca64d97a8e7461dafcf444aa311dd6b",
+      "classification": {
+        "scheme": "LAW922",
+        "id": "CRITERION.OTHER.BID.GUARANTEE"
+      },
+      "title": "Забезпечення тендерних пропозицій",
+      "legislation": [
+        {
+          "version": "2025-10-31",
+          "identifier": {
+            "id": "922-VIII",
+            "legalName": "Закон України \"Про публічні закупівлі\"",
+            "uri": "https://zakon.rada.gov.ua/laws/show/922-19#n1398"
+          },
+          "type": "NATIONAL_LEGISLATION",
+          "article": "22.2.15"
+        },
+        {
+          "version": "2025-10-31",
+          "identifier": {
+            "id": "922-VIII",
+            "legalName": "Закон України \"Про публічні закупівлі\"",
+            "uri": "https://zakon.rada.gov.ua/laws/show/922-19#n1444"
+          },
+          "type": "NATIONAL_LEGISLATION",
+          "article": "25"
+        }
+      ],
+      "requirementGroups": [
+        {
+          "id": "9a8cdf6780424627a3a398ab2e8d5038",
+          "description": "Підтверджується, що",
+          "requirements": [
+            {
+              "id": "7351a2a0a63e4df6bba50d1b5fdb2df1",
+              "title": "Розмір забезпечення тендерної пропозиції/пропозиції у грошовому виразі у % від очікуваної вартості закупівлі",
+              "dataType": "number",
+              "eligibleEvidences": [
+                {
+                  "title": "Банківська гарантія забезпечення тендерної пропозиції/пропозиції",
+                  "type": "document",
+                  "id": "084d84c42f514679b9be2a9d193a0c65"
+                }
+              ],
+              "status": "active",
+              "unit": {
+                "code": "P1",
+                "name": "відсоток"
+              },
+              "expectedValue": 1,
+              "datePublished": "2026-12-22T16:26:11.849277+02:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fef81e90dd1648df9f74b3bc6c759115",
+      "description": "Переможець надає забезпечення виконання договору не пізніше дня його укладення: гарантію банку, страхової компанії чи іншої установи або кошти на рахунок замовника. Розмір забезпечення визначає замовник у тендерній документації або оголошенні про проведення спрощеної закупівлі (до 5 % вартості договору). Забезпечення повертається не пізніше 5 робочих днів після виконання договору або в інших випадках, визначених статтею 27 Закону України «Про публічні закупівлі».",
+      "source": "winner",
+      "relatesTo": "lot",
+      "relatedItem": "eca64d97a8e7461dafcf444aa311dd6b",
+      "classification": {
+        "scheme": "LAW922",
+        "id": "CRITERION.OTHER.CONTRACT.GUARANTEE"
+      },
+      "title": "Забезпечення виконання договору про закупівлю",
+      "legislation": [
+        {
+          "version": "2025-10-31",
+          "identifier": {
+            "id": "922-VIII",
+            "legalName": "Закон України \"Про публічні закупівлі\"",
+            "uri": "https://zakon.rada.gov.ua/laws/show/922-19#n1398"
+          },
+          "type": "NATIONAL_LEGISLATION",
+          "article": "22.2.16"
+        },
+        {
+          "version": "2025-10-31",
+          "identifier": {
+            "id": "922-VIII",
+            "legalName": "Закон України \"Про публічні закупівлі\"",
+            "uri": "https://zakon.rada.gov.ua/laws/show/922-19#n1483"
+          },
+          "type": "NATIONAL_LEGISLATION",
+          "article": "27"
+        }
+      ],
+      "requirementGroups": [
+        {
+          "id": "8c509e7ef7724fc1ad07cb465aadf2cc",
+          "description": "При застосуванні забезпечення шляхом перерахування коштів на рахунок замовника підтверджується, що:",
+          "requirements": [
+            {
+              "id": "34fcc3a49557426480d1ce53a8338da0",
+              "title": "Рахунок Замовника (IBAN) для зарахування коштів забезпечення",
+              "dataType": "string",
+              "eligibleEvidences": [
+                {
+                  "title": "Платіжний документ, що підтверджує перерахування коштів забезпечення",
+                  "type": "document",
+                  "id": "3d3499614ca7406c827cd001abd548cc"
+                }
+              ],
+              "status": "active",
+              "expectedValues": [
+                "UA778201720355199002000093389"
+              ],
+              "expectedMinItems": 1,
+              "expectedMaxItems": 1,
+              "datePublished": "2026-12-22T16:26:11.849277+02:00"
+            },
+            {
+              "id": "2a6c0870d1234ca9b6611e2e7d4462fe",
+              "title": "Розмір забезпечення, % від вартості Договору про закупівлю",
+              "dataType": "number",
+              "status": "active",
+              "unit": {
+                "code": "P1",
+                "name": "відсоток"
+              },
+              "expectedValue": 5,
+              "datePublished": "2026-12-22T16:26:11.849277+02:00"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-22T16:26:21.958616+02:00",
+  "dateModified": "2026-12-22T16:26:21.958616+02:00",
+  "dateCreated": "2026-12-22T16:26:10.475563+02:00",
+  "tenderID": "UA-2026-12-22-020866-a",
+  "documents": [
+    {
+      "confidentiality": "public",
+      "id": "6174120f753d4458aaf103cd47057942",
+      "datePublished": "2026-12-22T16:26:11.701712+02:00",
+      "hash": "md5:fe6f8dddcb782328bbb6341ab9af04a0",
+      "title": "Основні_креслення_склад_10х20х5.pdf",
+      "format": "application/pdf",
+      "url": "https://public-docs.prozorro.gov.ua/get/4d467070c4fd4c9aa42f8d0781ea8c9b?Signature=Tv%2F0PwgBT9GnKKb3ix8o2z4jiXfLs%2BYmIoSipxiv5y%2FxREHofo1oHlxRk%2FSO%2F21UG2x5xOYtwul2P1jylKlmCQ%3D%3D&KeyID=52462340",
+      "documentOf": "tender",
+      "dateModified": "2026-12-22T16:26:11.701712+02:00",
+      "author": "tender_owner",
+      "language": "uk"
+    },
+    {
+      "confidentiality": "public",
+      "documentType": "contractProforma",
+      "id": "85b23b7cf6a44759a785a08930c111c3",
+      "datePublished": "2026-12-22T16:26:11.701712+02:00",
+      "hash": "md5:240c20c1b2ce8069e982c04270cfec21",
+      "title": "ПРОЄКТ ДОГОВОРУ.doc",
+      "format": "application/msword",
+      "url": "https://public-docs.prozorro.gov.ua/get/5f0f82029e1d40d083e7f0885a21244d?Signature=VSYbcpbG6J7ayGW7lNFMIq7W6Y0HoBnuqCaaxKUNUVRtA0RG6HW7JMraB%2FI9ukMv3QugEEOgMT1vnApCOlwkCA%3D%3D&KeyID=52462340",
+      "documentOf": "tender",
+      "dateModified": "2026-12-22T16:26:11.701712+02:00",
+      "author": "tender_owner",
+      "language": "uk"
+    },
+    {
+      "confidentiality": "public",
+      "documentType": "biddingDocuments",
+      "id": "a45341a15a054f3593b8a434033a5a11",
+      "datePublished": "2026-12-22T16:26:11.701712+02:00",
+      "hash": "md5:b8430de552b513568e9cea9f11f49921",
+      "title": "Оголошення про проведення спрощенної закупівлі ().doc",
+      "format": "application/msword",
+      "url": "https://public-docs.prozorro.gov.ua/get/97e528ec747f48a9a0e4acac111c8b1f?Signature=BbGaWPR9pyRH3uY89HIJjQlHFEfhTgJWwuXnfniFX7mR6gxl6xOsSUnKaNUJ%2FIPacrjLrBXZawsAlIVVIpH6Bg%3D%3D&KeyID=52462340",
+      "documentOf": "tender",
+      "dateModified": "2026-12-22T16:26:11.701712+02:00",
+      "author": "tender_owner",
+      "language": "uk"
+    },
+    {
+      "confidentiality": "public",
+      "documentType": "notice",
+      "id": "cbf3223f3b7f4985b7fb15f700406e20",
+      "datePublished": "2026-12-22T16:26:20.089989+02:00",
+      "hash": "md5:128bcde4c3e9adf80a64564d76909fcc",
+      "title": "sign.p7s",
+      "format": "application/pkcs7-signature",
+      "url": "https://public-docs.prozorro.gov.ua/get/2daf1b352cc64e77813444b82ac0ecad?Signature=MPCkFqLl3JuFiTzPRgWxoHxjrSNL8D%2FXl9DKhw4rWKSJ1nTCQBV74kXMep11HJdZ1f0%2F2q9svx7x3YiDN3jKDg%3D%3D&KeyID=52462340",
+      "documentOf": "tender",
+      "dateModified": "2026-12-22T16:26:20.089989+02:00",
+      "author": "tender_owner",
+      "language": "uk"
+    }
+  ],
+  "status": "active.enquiries",
+  "owner": "it.ua",
+  "title": "Будівництво будівель",
+  "mainProcurementCategory": "works",
+  "procurementMethod": "open",
+  "contractChangeRationaleTypes": {
+    "durationExtension": {
+      "description_en": "Extension of the period of the procurement contract duration and the term of obligations fulfilment regarding the transfer of goods, implementation of works and provision of services in case of documented objective circumstances that led to such extension, including circumstances of force majeure, delays in funding of procuring entitys expenditures, provided that such changes will not increase the sum of money specified in the procurement contract",
+      "title_en": "Clause 4, Part 5, Article 41",
+      "description_uk": "Продовження строку дії договору про закупівлю та строку виконання зобов’язань щодо передачі товару, виконання робіт, надання послуг у разі виникнення документально підтверджених об’єктивних обставин, що спричинили таке продовження, у тому числі обставин непереборної сили, затримки фінансування витрат замовника, за умови що такі зміни не призведуть до збільшення суми, визначеної в договорі про закупівлю",
+      "title_uk": "Пункт 4 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "fiscalYearExtension": {
+      "description_en": "Еffect of the procurement contract may be extended for a period sufficient for conduction of the procurement procedure/simplified procurement at the beginning of the next year in volume that does not exceed 20% of the sum specified in the initial procurement contract concluded in the previous year, if expenditures for achieving this goal are approved in the prescribed manner",
+      "title_en": "Part 6 of Article 41",
+      "description_uk": "Дія договору про закупівлю може бути продовжена на строк, достатній для проведення процедури закупівлі/спрощеної закупівлі на початку наступного року в обсязі, що не перевищує 20 відсотків суми, визначеної в початковому договорі про закупівлю, укладеному в попередньому році, якщо видатки на досягнення цієї цілі затверджено в установленому порядку",
+      "title_uk": "Частина 6 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "priceClarification": {
+      "description_en": "Drawing up a contract price, specified in accordance with the approved project documentation for the purchase contract, specified in paragraph three of part one of this article",
+      "title_en": "Clause 2, Part 7, Article 41",
+      "description_uk": "Складання договірної ціни, уточненої відповідно до затвердженої проектної документації до договору про закупівлю, зазначеного в абзаці третьому частини першої цієї статті",
+      "title_uk": "Пункт 2 частини 7 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "itemPriceVariation": {
+      "description_en": "An increase in the price per unit of goods by up to 10 percent in proportion to the increase in the market price of such goods in the event of fluctuations in the market price of such goods, provided that such a change does not lead to an increase in the amount specified in the procurement contract; - no more than once every 90 days from the date of signing the procurement contract/making changes to such a contract regarding an increase in the price per unit of goods. The restriction on the timing of changes in the price per unit of goods does not apply in cases of changes in the terms of the contract for the procurement of gasoline and diesel fuel, natural gas, and electricity",
+      "title_en": "Clause 2, Part 5, Article 41",
+      "description_uk": "Збільшення ціни за одиницю товару до 10 відсотків пропорційно збільшенню ціни такого товару на ринку у разі коливання ціни такого товару на ринку за умови, що така зміна не призведе до збільшення суми, визначеної в договорі про закупівлю, - не частіше ніж один раз на 90 днів з моменту підписання договору про закупівлю/внесення змін до такого договору щодо збільшення ціни за одиницю товару. Обмеження щодо строків зміни ціни за одиницю товару не застосовується у випадках зміни умов договору про закупівлю бензину та дизельного пального, природного газу та електричної енергії",
+      "title_uk": "Пункт 2 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "priceReduction": {
+      "description_en": "Аpproval of price changes in the procurement contract in the direction of reduction (without changing the quantity (volume) and quality of goods, works and services), including in case of fluctuations in the price of goods on the market",
+      "title_en": "Clause 5, Part 5, Article 41",
+      "description_uk": "Погодження зміни ціни в договорі про закупівлю в бік зменшення (без зміни кількості (обсягу) та якості товарів, робіт і послуг), у тому числі у разі коливання ціни товару на ринку",
+      "title_uk": "Пункт 5 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "qualityImprovement": {
+      "description_en": "Іmprovement of the item's quality, provided that such improvement will not increase the sum of money specified in the procurement contract",
+      "title_en": "Clause 3, Part 5, Article 41",
+      "description_uk": "Покращення якості предмета закупівлі, за умови що таке покращення не призведе до збільшення суми, визначеної в договорі про закупівлю",
+      "title_uk": "Пункт 3 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "taxRate": {
+      "description_en": "Changes in the price in the purchase contract due to changes in tax and duty rates and/or changes in the conditions for granting tax benefits - in proportion to the change in such rates and/or tax benefits",
+      "title_en": "Clause 6, Part 5, Article 41",
+      "description_uk": "Зміни ціни в договорі про закупівлю у зв’язку зі зміною ставок податків і зборів та/або зміною умов щодо надання пільг з оподаткування - пропорційно до зміни таких ставок та/або пільг з оподаткування",
+      "title_uk": "Пункт 6 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "thirdParty": {
+      "description_en": "Changes in the consumer price index established in accordance with the legislation by state statistics bodies, changes in foreign currency exchange rates, changes in stock market quotes or Platts, ARGUS indicators of regulated prices (tariffs) and standards applied in the procurement contract, if the procurement contract establishes the procedure for changing the price",
+      "title_en": "Clause 7, Part 5, Article 41",
+      "description_uk": "Зміни встановленого згідно із законодавством органами державної статистики індексу споживчих цін, зміни курсу іноземної валюти, зміни біржових котирувань або показників Platts, ARGUS регульованих цін (тарифів) і нормативів, що застосовуються в договорі про закупівлю, у разі встановлення в договорі про закупівлю порядку зміни ціни",
+      "title_uk": "Пункт 7 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "volumeCuts": {
+      "description_en": "Reduction of the procurement's volume, particularly taking into account the actual expenditures of the procuring entity",
+      "title_en": "Clause 1, Part 5, Article 41",
+      "description_uk": "Зменшення обсягів закупівлі, зокрема з урахуванням фактичного обсягу видатків замовника",
+      "title_uk": "Пункт 1 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    }
+  },
+  "milestones": [
+    {
+      "id": "eb8ca9404c71419781096deae0abab82",
+      "title": "executionOfWorks",
+      "description": "Розрахунки за виконані Підрядником роботи, здійснюються виходячи з об’ємів виконаних робіт, їх вартості на підставі представлених Підрядником до 20 (двадцятого) числа кожного місяця актів виконаних робіт КБ-2в та довідки КБ-3 у строк протягом 10 (десяти) робочих днів з моменту прийняття фактично виконаних робіт Замовником",
+      "type": "financing",
+      "code": "postpayment",
+      "percentage": 100.0,
+      "duration": {
+        "days": 10,
+        "type": "working"
+      },
+      "sequenceNumber": 1,
+      "relatedLot": "eca64d97a8e7461dafcf444aa311dd6b"
+    },
+    {
+      "id": "aefdd02c21fd45fc92e4cb73f61d7911",
+      "title": "signingTheContract",
+      "description": "Роботи, які є предметом Договору повинні бути виконані та передані Підрядником Замовнику у повному обсязі за актами виконаних підрядних робіт (типової форми КБ-2в) та довідкою про вартість виконаних робіт та витрати (типової форми КБ-3)   до 28.05.2027 року.",
+      "type": "delivery",
+      "code": "standard",
+      "percentage": 100.0,
+      "duration": {
+        "days": 135,
+        "type": "calendar"
+      },
+      "sequenceNumber": 2,
+      "relatedLot": "eca64d97a8e7461dafcf444aa311dd6b"
+    }
+  ],
+  "submissionMethod": "electronicAuction",
+  "guarantee": {
+    "amount": 96338.08,
+    "currency": "UAH"
+  },
+  "enquiryPeriod": {
+    "startDate": "2026-12-22T16:26:10.475563+02:00",
+    "endDate": "2026-12-28T00:00:00+02:00",
+    "clarificationsUntil": "2026-12-29T00:00:00+02:00"
+  },
+  "tenderPeriod": {
+    "startDate": "2026-12-28T15:00:00+02:00",
+    "endDate": "2027-01-05T00:00:00+02:00"
+  },
+  "items": [
+    {
+      "id": "f578bc0598db41fe850293a099fed05a",
+      "description": "Нове будівництво складу універсального утепленого розміром 10м×20м×5м на території військового містечка №*** Міжнародного міжвідомчого багатопрофільного навчально-бойового центру підготовки підрозділів Національної гвардії України (військова частина 3070) за адресою:***",
+      "unit": {
+        "name": "робота",
+        "code": "E51"
+      },
+      "quantity": 1.0,
+      "classification": {
+        "description": "Будівництво будівель",
+        "scheme": "ДК021",
+        "id": "45210000-2"
+      },
+      "deliveryDate": {
+        "endDate": "2027-05-28T00:00:00+03:00"
+      },
+      "deliveryAddress": {
+        "locality": "Відповідно до документації",
+        "countryName": "Україна"
+      },
+      "relatedLot": "eca64d97a8e7461dafcf444aa311dd6b"
+    }
+  ],
+  "procurementMethodType": "belowThreshold",
+  "awardCriteria": "lowestCost",
+  "procuringEntity": {
+    "name": "МІЖНАРОДНИЙ МІЖВІДОМЧИЙ БАГАТОПРОФІЛЬНИЙ НАВЧАЛЬНО-БОЙОВИЙ ЦЕНТР ПІДГОТОВКИ ПІДРОЗДІЛІВ НАЦІОНАЛЬНОЇ ГВАРДІЇ УКРАЇНИ (ВІЙСЬКОВА ЧАСТИНА 3070)",
+    "identifier": {
+      "scheme": "UA-EDR",
+      "id": "40163246",
+      "legalName": "МІЖНАРОДНИЙ МІЖВІДОМЧИЙ БАГАТОПРОФІЛЬНИЙ НАВЧАЛЬНО-БОЙОВИЙ ЦЕНТР ПІДГОТОВКИ ПІДРОЗДІЛІВ НАЦІОНАЛЬНОЇ ГВАРДІЇ УКРАЇНИ (ВІЙСЬКОВА ЧАСТИНА 3070)"
+    },
+    "address": {
+      "region": "Київська область",
+      "countryName": "Україна"
+    },
+    "contactPoint": {
+      "name": "Середа Вікторія Миколаївна",
+      "email": "v.sereda1@ngu.gov.ua",
+      "telephone": "380934573704"
+    },
+    "kind": "defense"
+  },
+  "value": {
+    "currency": "UAH",
+    "valueAddedTaxIncluded": true,
+    "amount": 9633808.0
+  },
+  "lots": [
+    {
+      "title": "Нове будівництво складу універсального утепленого розміром 10м×20м×5м на території військового містечка №*** Міжнародного міжвідомчого багатопрофільного навчально-бойового центру підготовки підрозділів Національної гвардії України (військова частина 3070) за адресою:***",
+      "status": "active",
+      "id": "eca64d97a8e7461dafcf444aa311dd6b",
+      "date": "2026-12-22T16:26:10.475563+02:00",
+      "value": {
+        "currency": "UAH",
+        "valueAddedTaxIncluded": true,
+        "amount": 9633808.0
+      },
+      "minimalStep": {
+        "currency": "UAH",
+        "valueAddedTaxIncluded": true,
+        "amount": 96338.08
+      },
+      "guarantee": {
+        "amount": 96338.08,
+        "currency": "UAH"
+      },
+      "auctionPeriod": {
+        "startDate": "2027-01-05T12:53:02.758000+02:00",
+        "shouldStartAfter": "2027-01-05T00:00:00+02:00"
+      }
+    }
+  ],
+  "noticePublicationDate": "2026-12-22T16:26:21.958616+02:00",
+  "next_check": "2026-12-28T15:00:00+02:00",
+  "id": "b2e8023267eb407ea9556508fe502ca0"
+}

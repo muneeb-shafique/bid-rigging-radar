@@ -1,0 +1,264 @@
+{
+  "date": "2026-12-22T17:02:09.078358+02:00",
+  "dateModified": "2026-12-22T17:02:09.078358+02:00",
+  "dateCreated": "2026-12-22T17:01:33.003851+02:00",
+  "tenderID": "UA-2026-12-22-022359-a",
+  "status": "complete",
+  "owner": "e-tender.biz",
+  "title": "Поточний ремонт водопроводу по вул.Стуса (від вул.Чайковського), м.Долина",
+  "mainProcurementCategory": "services",
+  "procurementMethod": "limited",
+  "plans": [
+    {
+      "id": "3716310cc7f34c12bd00d9473b1f0ec2"
+    }
+  ],
+  "contractChangeRationaleTypes": {
+    "durationExtension": {
+      "description_en": "Extension of the period of the procurement contract duration and the term of obligations fulfilment regarding the transfer of goods, implementation of works and provision of services in case of documented objective circumstances that led to such extension, including circumstances of force majeure, delays in funding of procuring entitys expenditures, provided that such changes will not increase the sum of money specified in the procurement contract",
+      "title_en": "Clause 4, Part 5, Article 41",
+      "description_uk": "Продовження строку дії договору про закупівлю та строку виконання зобов’язань щодо передачі товару, виконання робіт, надання послуг у разі виникнення документально підтверджених об’єктивних обставин, що спричинили таке продовження, у тому числі обставин непереборної сили, затримки фінансування витрат замовника, за умови що такі зміни не призведуть до збільшення суми, визначеної в договорі про закупівлю",
+      "title_uk": "Пункт 4 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "fiscalYearExtension": {
+      "description_en": "Еffect of the procurement contract may be extended for a period sufficient for conduction of the procurement procedure/simplified procurement at the beginning of the next year in volume that does not exceed 20% of the sum specified in the initial procurement contract concluded in the previous year, if expenditures for achieving this goal are approved in the prescribed manner",
+      "title_en": "Part 6 of Article 41",
+      "description_uk": "Дія договору про закупівлю може бути продовжена на строк, достатній для проведення процедури закупівлі/спрощеної закупівлі на початку наступного року в обсязі, що не перевищує 20 відсотків суми, визначеної в початковому договорі про закупівлю, укладеному в попередньому році, якщо видатки на досягнення цієї цілі затверджено в установленому порядку",
+      "title_uk": "Частина 6 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "priceClarification": {
+      "description_en": "Drawing up a contract price, specified in accordance with the approved project documentation for the purchase contract, specified in paragraph three of part one of this article",
+      "title_en": "Clause 2, Part 7, Article 41",
+      "description_uk": "Складання договірної ціни, уточненої відповідно до затвердженої проектної документації до договору про закупівлю, зазначеного в абзаці третьому частини першої цієї статті",
+      "title_uk": "Пункт 2 частини 7 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "itemPriceVariation": {
+      "description_en": "An increase in the price per unit of goods by up to 10 percent in proportion to the increase in the market price of such goods in the event of fluctuations in the market price of such goods, provided that such a change does not lead to an increase in the amount specified in the procurement contract; - no more than once every 90 days from the date of signing the procurement contract/making changes to such a contract regarding an increase in the price per unit of goods. The restriction on the timing of changes in the price per unit of goods does not apply in cases of changes in the terms of the contract for the procurement of gasoline and diesel fuel, natural gas, and electricity",
+      "title_en": "Clause 2, Part 5, Article 41",
+      "description_uk": "Збільшення ціни за одиницю товару до 10 відсотків пропорційно збільшенню ціни такого товару на ринку у разі коливання ціни такого товару на ринку за умови, що така зміна не призведе до збільшення суми, визначеної в договорі про закупівлю, - не частіше ніж один раз на 90 днів з моменту підписання договору про закупівлю/внесення змін до такого договору щодо збільшення ціни за одиницю товару. Обмеження щодо строків зміни ціни за одиницю товару не застосовується у випадках зміни умов договору про закупівлю бензину та дизельного пального, природного газу та електричної енергії",
+      "title_uk": "Пункт 2 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "priceReduction": {
+      "description_en": "Аpproval of price changes in the procurement contract in the direction of reduction (without changing the quantity (volume) and quality of goods, works and services), including in case of fluctuations in the price of goods on the market",
+      "title_en": "Clause 5, Part 5, Article 41",
+      "description_uk": "Погодження зміни ціни в договорі про закупівлю в бік зменшення (без зміни кількості (обсягу) та якості товарів, робіт і послуг), у тому числі у разі коливання ціни товару на ринку",
+      "title_uk": "Пункт 5 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "qualityImprovement": {
+      "description_en": "Іmprovement of the item's quality, provided that such improvement will not increase the sum of money specified in the procurement contract",
+      "title_en": "Clause 3, Part 5, Article 41",
+      "description_uk": "Покращення якості предмета закупівлі, за умови що таке покращення не призведе до збільшення суми, визначеної в договорі про закупівлю",
+      "title_uk": "Пункт 3 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "taxRate": {
+      "description_en": "Changes in the price in the purchase contract due to changes in tax and duty rates and/or changes in the conditions for granting tax benefits - in proportion to the change in such rates and/or tax benefits",
+      "title_en": "Clause 6, Part 5, Article 41",
+      "description_uk": "Зміни ціни в договорі про закупівлю у зв’язку зі зміною ставок податків і зборів та/або зміною умов щодо надання пільг з оподаткування - пропорційно до зміни таких ставок та/або пільг з оподаткування",
+      "title_uk": "Пункт 6 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "thirdParty": {
+      "description_en": "Changes in the consumer price index established in accordance with the legislation by state statistics bodies, changes in foreign currency exchange rates, changes in stock market quotes or Platts, ARGUS indicators of regulated prices (tariffs) and standards applied in the procurement contract, if the procurement contract establishes the procedure for changing the price",
+      "title_en": "Clause 7, Part 5, Article 41",
+      "description_uk": "Зміни встановленого згідно із законодавством органами державної статистики індексу споживчих цін, зміни курсу іноземної валюти, зміни біржових котирувань або показників Platts, ARGUS регульованих цін (тарифів) і нормативів, що застосовуються в договорі про закупівлю, у разі встановлення в договорі про закупівлю порядку зміни ціни",
+      "title_uk": "Пункт 7 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    },
+    "volumeCuts": {
+      "description_en": "Reduction of the procurement's volume, particularly taking into account the actual expenditures of the procuring entity",
+      "title_en": "Clause 1, Part 5, Article 41",
+      "description_uk": "Зменшення обсягів закупівлі, зокрема з урахуванням фактичного обсягу видатків замовника",
+      "title_uk": "Пункт 1 частини 5 статті 41",
+      "uri": "https://zakon.rada.gov.ua/laws/show/922-19/ed20241023#n1760",
+      "scheme": "LAW922"
+    }
+  },
+  "items": [
+    {
+      "id": "95df19d7cb51419890c5afa9c42a06e1",
+      "description": "Поточний ремонт водопроводу по вул.Стуса (від вул.Чайковського), м.Долина\n",
+      "unit": {
+        "name": "послуга",
+        "code": "E48"
+      },
+      "quantity": 1.0,
+      "classification": {
+        "description": "Водопровідні та санітарно-технічні роботи",
+        "scheme": "ДК021",
+        "id": "45330000-9"
+      },
+      "deliveryDate": {
+        "startDate": "2026-12-18T00:00:00+02:00",
+        "endDate": "2026-12-31T00:00:00+02:00"
+      },
+      "deliveryAddress": {
+        "streetAddress": "вулиця Стуса",
+        "locality": "Долина",
+        "region": "Івано-Франківська область",
+        "postalCode": "77500",
+        "countryName": "Україна"
+      }
+    }
+  ],
+  "procurementMethodType": "reporting",
+  "procuringEntity": {
+    "name": "УПРАВЛІННЯ ЖИТЛОВО-КОМУНАЛЬНОГО ГОСПОДАРСТВА ДОЛИНСЬКОЇ МІСЬКОЇ РАДИ",
+    "identifier": {
+      "scheme": "UA-EDR",
+      "id": "43432902",
+      "legalName": "УПРАВЛІННЯ ЖИТЛОВО-КОМУНАЛЬНОГО ГОСПОДАРСТВА ДОЛИНСЬКОЇ МІСЬКОЇ РАДИ"
+    },
+    "address": {
+      "streetAddress": "вулиця Чорновола, будинок 10",
+      "locality": "Долина",
+      "region": "Івано-Франківська область",
+      "postalCode": "77500",
+      "countryName": "Україна"
+    },
+    "contactPoint": {
+      "name": "Сметаняк Мар'яна Ярославівна",
+      "email": "y.gkh@ukr.net",
+      "telephone": "380950400149"
+    },
+    "kind": "general"
+  },
+  "value": {
+    "amount": 99000.0,
+    "currency": "UAH",
+    "valueAddedTaxIncluded": true
+  },
+  "documents": [
+    {
+      "confidentiality": "public",
+      "hash": "md5:be1917ae05ceb7c51daa17b21f2a2a9b",
+      "title": "План фінансування.docx",
+      "format": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "url": "https://public-docs.prozorro.gov.ua/get/8f42dc8fcd3a4dcfa37f7bb5a4d1f7d8?Signature=e7tk6PvK7tTiP%2FjnKXF4aS5jUBBpJoKZkvLBWxw1On0Nl9rZlsdjdDrJagvy0xuCmpLsxRH6HENgBteEkVHyDA%3D%3D&KeyID=52462340",
+      "documentOf": "tender",
+      "language": "uk",
+      "id": "aecadddd1cea4226bb3abddec24f44f6",
+      "datePublished": "2026-12-22T17:01:34.355238+02:00",
+      "dateModified": "2026-12-22T17:01:34.355238+02:00",
+      "author": "tender_owner"
+    },
+    {
+      "confidentiality": "public",
+      "hash": "md5:c5de2c1ca36ab41b144bf7e98abf5bd0",
+      "title": "Інформація  про ціни.docx",
+      "format": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "url": "https://public-docs.prozorro.gov.ua/get/42b34c4f3b78472ba9dd5402978e9614?Signature=vXgYHZ9W6stsNvQ89CIWRNLY1ok1S5WJosom2Gn3djFisJ%2FiycUfIMowetIuRDXqRoQA993c4ALvTRGucJF%2BBQ%3D%3D&KeyID=52462340",
+      "documentOf": "tender",
+      "language": "uk",
+      "id": "c26e889fc5c5475f90fc18e8e6f38df9",
+      "datePublished": "2026-12-22T17:01:34.355238+02:00",
+      "dateModified": "2026-12-22T17:01:34.355238+02:00",
+      "author": "tender_owner"
+    },
+    {
+      "confidentiality": "public",
+      "hash": "md5:7ece6a4c421f823b4e2ae25dfb291bd1",
+      "title": "Календарний графік.docx",
+      "format": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "url": "https://public-docs.prozorro.gov.ua/get/b3ecb4d6b4ad4e64934a0bf96f535845?Signature=0jm4KeMaiXih2t7FOBASM%2BAMwGzjwtkECvNboGzmcEQWonp34p3z5IhNmoWe3zMTaZJuOEpHaFYdvSJLjV%2BrDA%3D%3D&KeyID=52462340",
+      "documentOf": "tender",
+      "language": "uk",
+      "id": "e96e1114f54645099a150185fc2e34d2",
+      "datePublished": "2026-12-22T17:01:34.355238+02:00",
+      "dateModified": "2026-12-22T17:01:34.355238+02:00",
+      "author": "tender_owner"
+    },
+    {
+      "confidentiality": "public",
+      "hash": "md5:1bf020923ae1b30191a65eedc39552db",
+      "title": "Договір.docx",
+      "format": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "url": "https://public-docs.prozorro.gov.ua/get/57b5faf4a19a49d8b5bfa74e27ee0820?Signature=18QSv57lziBGt0%2FxDo2alL4E1ey728HR%2FX9VGyzrE7SlQy8nU02nnsUHVo2viuyBV8OzdmVHUS7UXvXmX6tpAA%3D%3D&KeyID=52462340",
+      "documentOf": "tender",
+      "language": "uk",
+      "id": "7339758bd3d548ccb80fb5a3f62f6976",
+      "datePublished": "2026-12-22T17:01:34.355238+02:00",
+      "dateModified": "2026-12-22T17:01:34.355238+02:00",
+      "author": "tender_owner"
+    },
+    {
+      "confidentiality": "public",
+      "documentType": "notice",
+      "hash": "md5:6ee09b5f4b690465e48f6d470d92f596",
+      "title": "sign.p7s",
+      "format": "application/pkcs7-signature",
+      "url": "https://public-docs.prozorro.gov.ua/get/6d21c144f3ed4edf9d2add1bfeb7277a?Signature=DueyPIwCZDHu0TiP8p1vfsW%2Fqir2lsYyL%2BN2am0j%2FGbBiBQtNhT56qq4xcHeSMpcnwq4qb%2B5TH00Z1HXlEQ4Cw%3D%3D&KeyID=52462340",
+      "documentOf": "tender",
+      "language": "uk",
+      "id": "a1025356dce04445a13bbb76faabfdaa",
+      "datePublished": "2026-12-22T17:02:05.084747+02:00",
+      "dateModified": "2026-12-22T17:02:05.084747+02:00",
+      "author": "tender_owner"
+    }
+  ],
+  "awards": [
+    {
+      "id": "3ea23113ef5846a994e9054e29cf32ae",
+      "status": "active",
+      "date": "2026-12-22T17:01:35.806531+02:00",
+      "qualified": true,
+      "suppliers": [
+        {
+          "name": "Комунальне підприємство \"Водоканал\" Долинської міської ради",
+          "identifier": {
+            "scheme": "UA-EDR",
+            "id": "03361626",
+            "legalName": "Комунальне підприємство \"Водоканал\" Долинської міської ради"
+          },
+          "address": {
+            "streetAddress": "вул. Б.Хмельницького, 57",
+            "locality": "м.Долина",
+            "region": "Івано-Франківська область",
+            "postalCode": "77500",
+            "countryName": "Україна"
+          },
+          "scale": "mid",
+          "contactPoint": {
+            "name": "Яремків Сергій Данилович",
+            "telephone": "380347725257"
+          }
+        }
+      ],
+      "value": {
+        "amount": 99000.0,
+        "currency": "UAH",
+        "valueAddedTaxIncluded": true
+      }
+    }
+  ],
+  "contracts": [
+    {
+      "id": "f70c9c25176a4da7bab7fcfb8649c4ee",
+      "status": "active",
+      "awardID": "3ea23113ef5846a994e9054e29cf32ae",
+      "date": "2026-12-22T17:02:09.078358+02:00",
+      "contractID": "UA-2026-12-22-022359-a-a1",
+      "title": "Поточний ремонт водопроводу по вул.Стуса (від вул.Чайковського), м.Долина",
+      "value": {
+        "amount": 99000.0,
+        "currency": "UAH",
+        "valueAddedTaxIncluded": true,
+        "amountNet": 82500.0
+      }
+    }
+  ],
+  "id": "63c0f1a18bfa408eac75ba15742b93e8"
+}
